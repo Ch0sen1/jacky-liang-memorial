@@ -36,3 +36,6 @@ fi
 git commit -q -m "$MSG"
 git push -q origin "HEAD:$PAGES_BRANCH"
 echo "✓ pushed $(git rev-parse --short HEAD). Live in about a minute at https://jiecailiang.me"
+
+cd ..
+bash scripts/indexnow.sh || true
