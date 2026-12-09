@@ -36,6 +36,12 @@ describe("timeline entries", () => {
     }
   });
 
+  it("marks a minority of entries as key events", () => {
+    const n = ENTRIES.filter((e) => e.highlight).length;
+    expect(n).toBeGreaterThanOrEqual(6);
+    expect(n).toBeLessThan(ENTRIES.length / 2);
+  });
+
   it("Chinese text uses 梁杰财 (not 梁杰才)", () => {
     const zh = [
       ...ENTRIES.flatMap((e) => [e.title.zh, e.body.zh, ...(e.media ?? []).map((m) => m.titleZh ?? "")]),

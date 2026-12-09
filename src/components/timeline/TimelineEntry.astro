@@ -19,7 +19,7 @@ const media = entry.media ?? [];
 ---
 
 <li
-  class:list={["ev", upcoming ? "upcoming" : "past"]}
+  class:list={["ev", upcoming ? "upcoming" : "past", { hi: entry.highlight }]}
   data-cat={entry.category}
   data-day={entry.date}
   data-added={entry.added}
@@ -32,6 +32,7 @@ const media = entry.media ?? [];
       <span class="new" hidden>
         {tr("new")}
       </span>
+      {entry.highlight && <span class="key">{tr("key")}</span>}
       <span class="tag">{localize(CATEGORIES[entry.category], lang)}</span>
     </summary>
     <div class="body" id={anchor}>

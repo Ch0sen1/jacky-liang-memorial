@@ -23,6 +23,8 @@ export interface Entry {
   category: Category;
   /** ISO timestamp when the entry was published; drives the "New" tag. */
   added: string;
+  /** Marks a key event: stronger row, "Key" tag, larger date-strip dot. */
+  highlight?: boolean;
   title: Localized;
   body: Localized;
   sources: Source[];

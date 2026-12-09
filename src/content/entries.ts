@@ -8,6 +8,7 @@ export const ENTRIES: Entry[] = [
     id: "national-jacky-liang-day",
     date: "2026-12-12",
     category: "community",
+    highlight: true,
     added: "2026-12-08T21:00:00-08:00",
     title: {
       en: "Upcoming: National Jacky Liang Day rallies",
@@ -100,6 +101,7 @@ export const ENTRIES: Entry[] = [
     id: "house-moment-of-silence",
     date: "2026-12-08",
     category: "officials",
+    highlight: true,
     added: "2026-12-08T21:00:00-08:00",
     title: {
       en: "U.S. House holds a moment of silence",
@@ -155,6 +157,7 @@ export const ENTRIES: Entry[] = [
     id: "murder-indictment",
     date: "2026-12-07",
     category: "case",
+    highlight: true,
     added: "2026-12-08T12:00:00-08:00",
     title: {
       en: "Grand jury indicts the 17-year-old for murder",
@@ -346,6 +349,7 @@ export const ENTRIES: Entry[] = [
     id: "judge-petition",
     date: "2026-12-06",
     category: "community",
+    highlight: true,
     added: "2026-12-08T21:00:00-08:00",
     title: {
       en: "Petition asks for a different judge",
@@ -370,6 +374,7 @@ export const ENTRIES: Entry[] = [
     id: "march",
     date: "2026-12-05",
     category: "community",
+    highlight: true,
     added: "2026-12-08T12:00:00-08:00",
     title: {
       en: "Thousands march across the Brooklyn Bridge",
@@ -450,6 +455,7 @@ export const ENTRIES: Entry[] = [
     id: "passing",
     date: "2026-12-04",
     category: "life",
+    highlight: true,
     added: "2026-12-08T12:00:00-08:00",
     title: {
       en: "Jacky passes away",
@@ -573,6 +579,7 @@ export const ENTRIES: Entry[] = [
     id: "judge-just-charges",
     date: "2026-12-02",
     category: "case",
+    highlight: true,
     added: "2026-12-08T21:00:00-08:00",
     title: {
       en: "Judge’s “just charges” remark to the 17-year-old",
@@ -617,6 +624,7 @@ export const ENTRIES: Entry[] = [
     id: "attack",
     date: "2026-11-25",
     category: "life",
+    highlight: true,
     added: "2026-12-08T12:00:00-08:00",
     title: {
       en: "Attacked on the way home",

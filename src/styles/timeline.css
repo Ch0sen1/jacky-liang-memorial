@@ -60,6 +60,14 @@
 .sdot.upcoming::after {
   background: var(--cream);
 }
+.sdot.hi::after {
+  width: 10px;
+  height: 10px;
+  left: 3px;
+  top: 10px;
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
 .sdot:hover::after {
   transform: scale(1.4);
 }
@@ -134,6 +142,21 @@ ol.tl::before {
 .ev.upcoming::before {
   background: var(--cream);
 }
+.ev.hi {
+  border-color: var(--ink-40);
+  background: var(--ink-03);
+}
+.ev.hi .title {
+  font-weight: 600;
+}
+.ev.hi::before {
+  width: 11px;
+  height: 11px;
+  left: -24px;
+  top: 18px;
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
 .ev summary {
   list-style: none;
   display: flex;
@@ -178,7 +201,8 @@ details[open] .arrow {
   font-size: 16px;
 }
 .ev .tag,
-.ev .new {
+.ev .new,
+.ev .key {
   flex: none;
   font-size: 12px;
   line-height: 1.5;
@@ -187,6 +211,11 @@ details[open] .arrow {
   padding: 1px 9px;
 }
 .ev .new {
+  background: var(--ink);
+  color: var(--offwhite);
+  border-color: var(--ink);
+}
+.ev .key {
   background: var(--ink);
   color: var(--offwhite);
   border-color: var(--ink);
@@ -213,12 +242,24 @@ details[open] .arrow {
 .ev:has(.body:target) {
   animation: flash 1.6s ease-out;
 }
+.ev.hi.flash,
+.ev.hi:has(.body:target) {
+  animation: flash-hi 1.6s ease-out;
+}
 @keyframes flash {
   from {
     background: var(--ink-06);
   }
   to {
     background: var(--cream);
+  }
+}
+@keyframes flash-hi {
+  from {
+    background: var(--ink-06);
+  }
+  to {
+    background: var(--ink-03);
   }
 }
 
@@ -251,6 +292,9 @@ li.today .up-note {
   .ev .tag {
     font-size: 11px;
     padding: 1px 7px;
+  }
+  .ev.hi .tag {
+    display: none;
   }
   .ev .body {
     padding-left: 12px;

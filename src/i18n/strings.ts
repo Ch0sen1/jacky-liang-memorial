@@ -254,6 +254,10 @@ export const strings = {
     en: "New",
     zh: "新",
   },
+  key: {
+    en: "Key",
+    zh: "重点",
+  },
   tl_fine: {
     en: "The legal process is ongoing, and every defendant is presumed innocent until proven guilty. The minors have not been named. Dates are as reported; sources are listed in each entry.",
     zh: "司法程序仍在进行中，所有被告在被证明有罪之前均推定无罪。涉案未成年人均未公开姓名。日期以报道为准，每条均列出来源。",

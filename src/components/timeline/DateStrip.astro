@@ -17,15 +17,19 @@ const separator = lang === "zh" ? "：" : ": ";
 const todayPos = `${stripPosition(today, STRIP_RANGE)}%`;
 const yearEntry = entries.find((e) => isYearOnly(e.date));
 
-const dots = groupByDay(entries).map(({ day, entries: group }) => ({
-  day,
-  href: `#${group[0]?.id}-d`,
-  cats: [...new Set(group.map((e) => e.category))].sort().join(" "),
-  label: formatLong(day, lang) + separator + group.map((e) => localize(e.title, lang)).join("; "),
-  state: isUpcoming(day, today) ? "upcoming" : "past",
-  pre: isYearOnly(day),
-  left: isYearOnly(day) ? undefined : `left:${stripPosition(day, STRIP_RANGE)}%`,
-}));
+const dots = groupByDay(entries).map(({ day, entries: group }) => {
+  const primary = group.find((e) => e.highlight) ?? group[0];
+  return {
+    day,
+    href: `#${primary?.id}-d`,
+    cats: [...new Set(group.map((e) => e.category))].sort().join(" "),
+    label: formatLong(day, lang) + separator + group.map((e) => localize(e.title, lang)).join("; "),
+    state: isUpcoming(day, today) ? "upcoming" : "past",
+    hi: group.some((e) => e.highlight),
+    pre: isYearOnly(day),
+    left: isYearOnly(day) ? undefined : `left:${stripPosition(day, STRIP_RANGE)}%`,
+  };
+});
 ---
 
 <div class="strip" aria-label={tr("strip_aria")} data-start={STRIP_RANGE.start} data-end={STRIP_RANGE.end}>
@@ -36,7 +40,7 @@ const dots = groupByDay(entries).map(({ day, entries: group }) => ({
   <div class="zone">
     {dots.map((d) => (
       <a
-        class:list={["sdot", d.state, { pre: d.pre }]}
+        class:list={["sdot", d.state, { pre: d.pre, hi: d.hi }]}
         style={d.left}
         href={d.href}
         data-day={d.day}
