@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In Memory of Jacky Jie Cai Liang · 梁杰才</title>
+<meta name="description" content="In memory of Jacky Jie Cai Liang, 42, a chef, father, husband and son.">
+<script>try{if(localStorage.getItem('jl-theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+<style>
+/* Design language: DESIGN.md (warm cream, opacity-derived charcoal, bordered depth) */
+/* Dark is the default theme. Same system inverted: warm charcoal paper, cream ink,
+   every gray derived from the ink colour at an opacity. */
+:root{
+  color-scheme:dark;
+  --cream:#1b1a18; --ink:#f2efe8; --offwhite:#1c1c1c;
+  --ink-83:rgba(242,239,232,.83); --muted:#a29e96; --ink-40:rgba(242,239,232,.4);
+  --ink-06:rgba(242,239,232,.08); --ink-04:rgba(242,239,232,.05); --ink-03:rgba(242,239,232,.03);
+  --line:#2f2d29; --nav:rgba(27,26,24,.9);
+  --inset:rgba(255,255,255,.35) 0 .5px 0 0 inset, rgba(0,0,0,.25) 0 0 0 .5px inset, rgba(0,0,0,.3) 0 1px 2px 0;
+  --focus:rgba(0,0,0,.55) 0 4px 12px;
+  --wash-a:rgba(240,190,170,.07); --wash-b:rgba(176,196,228,.07); --wash-c:rgba(240,206,160,.06);
+  }
+:root[data-theme="light"]{
+  color-scheme:light;
+  --cream:#f7f4ed; --ink:#1c1c1c; --offwhite:#fcfbf8;
+  --ink-83:rgba(28,28,28,.83); --muted:#5f5f5d; --ink-40:rgba(28,28,28,.4);
+  --ink-06:rgba(28,28,28,.06); --ink-04:rgba(28,28,28,.04); --ink-03:rgba(28,28,28,.03);
+  --line:#eceae4; --nav:rgba(247,244,237,.92);
+  --inset:rgba(255,255,255,.2) 0 .5px 0 0 inset, rgba(0,0,0,.2) 0 0 0 .5px inset, rgba(0,0,0,.05) 0 1px 2px 0;
+  --focus:rgba(0,0,0,.1) 0 4px 12px;
+  --wash-a:rgba(240,190,170,.22); --wash-b:rgba(176,196,228,.22); --wash-c:rgba(240,206,160,.18);
+}
+:root{
+  --font:"Camera Plain Variable",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{background:var(--cream);color:var(--muted);font:400 16px/1.5 var(--font)}
+a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px;margin:0 auto}
+h1,h2,h3{color:var(--ink);font-weight:600}
+h1{font-size:36px;line-height:1.1;letter-spacing:-.9px}
+h2{font-size:32px;line-height:1.1;letter-spacing:-.8px}
+h3{font-size:20px;line-height:1.25;font-weight:400;letter-spacing:normal}
+.eyebrow{font-size:14px;color:var(--muted);margin-bottom:12px}
+.lead{font-size:18px;line-height:1.38;color:var(--muted)}
+p+p{margin-top:12px}
+section{padding:64px 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font:400 16px/1.5 var(--font);padding:8px 16px;border-radius:6px;text-decoration:none;cursor:pointer;border:0;transition:opacity .1s}
+.btn:active{opacity:.8}
+.btn:focus-visible{outline:none;box-shadow:var(--focus)}
+.btn.dark{background:var(--ink);color:var(--offwhite);box-shadow:var(--inset)}
+.btn.dark:focus-visible{box-shadow:var(--inset),var(--focus)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink-40)}
+.btn.ghost:hover{background:var(--ink-04)}
+.btn.sm{font-size:14px;padding:6px 12px}
+.chip{display:inline-block;font-size:14px;line-height:1.5;color:var(--ink);background:var(--cream);border:1px solid var(--line);border-radius:9999px;padding:6px 14px;cursor:pointer;user-select:none}
+.chip:hover{background:var(--ink-04)}
+.chip:active{opacity:.8}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:var(--nav);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .container{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.wordmark{color:var(--ink);font-weight:600;letter-spacing:-.3px;text-decoration:none;white-space:nowrap}
+.wordmark span{font-weight:400;color:var(--muted);margin-left:6px}
+.navlinks{display:none;gap:28px;list-style:none}
+.navlinks a{text-decoration:none;font-size:15px}
+.navlinks a:hover{text-decoration:underline}
+.navright{display:flex;align-items:center;gap:8px}
+.menu{position:relative}
+.menu summary{list-style:none;cursor:pointer;width:38px;height:38px;border:1px solid var(--ink-40);border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary:focus-visible{outline:none;box-shadow:var(--focus)}
+.menu ul{position:absolute;right:0;top:46px;list-style:none;background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:8px;min-width:190px}
+.menu li a{display:block;padding:8px 12px;border-radius:6px;text-decoration:none}
+.menu li a:hover{background:var(--ink-04)}
+@media(min-width:768px){.navlinks{display:flex}.menu{display:none}}
+
+/* theme toggle (pill icon button) */
+.theme{width:38px;height:38px;border-radius:9999px;border:0;background:var(--cream);color:var(--ink);box-shadow:var(--inset);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.theme:hover{background:var(--ink-04)}
+.theme:active{opacity:.8}
+.theme:focus-visible{outline:none;box-shadow:var(--inset),var(--focus)}
+.theme .sun{display:none}
+:root[data-theme="light"] .theme .sun{display:block}
+:root[data-theme="light"] .theme .moon{display:none}
+
+/* flower */
+.flower{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.flower-btn{display:inline-flex;align-items:center;gap:10px;font:400 16px/1.5 var(--font);color:var(--ink);background:var(--cream);border:1px solid var(--ink-40);border-radius:9999px;padding:8px 20px 8px 14px;cursor:pointer}
+.flower-btn:hover{background:var(--ink-04)}
+.flower-btn:active{opacity:.8}
+.flower-btn:focus-visible{outline:none;box-shadow:var(--focus)}
+.flower-btn[aria-pressed="true"]{background:var(--ink);color:var(--offwhite);border-color:var(--ink);cursor:default;box-shadow:var(--inset)}
+.flower-btn svg{flex:none}
+.flower-count{font-size:14px;color:var(--muted);min-height:21px}
+.flower-count b{color:var(--ink);font-weight:600}
+
+/* hero */
+.hero{position:relative;text-align:center;padding:72px 0 64px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(45% 55% at 18% 18%,var(--wash-a),transparent 70%),
+    radial-gradient(40% 50% at 82% 12%,var(--wash-b),transparent 70%),
+    radial-gradient(50% 45% at 50% 95%,var(--wash-c),transparent 70%)}
+.portrait{width:200px;aspect-ratio:4/5;margin:0 auto 32px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--ink-03);display:flex;align-items:center;justify-content:center}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);display:block}
+.portrait .ph{font-size:44px;font-weight:600;color:var(--ink-40)}
+.hero h1{font-size:36px}
+.hero .zh{font-size:20px;color:var(--ink);margin-top:8px;letter-spacing:.3em;padding-left:.3em}
+.hero .dates{margin-top:12px;font-size:14px}
+.hero .lead{max-width:34em;margin:24px auto 0}
+.hero .ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:32px 24px;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat b{display:block;color:var(--ink);font-weight:600;font-size:36px;line-height:1;letter-spacing:-.9px}
+.stat span{display:block;margin-top:8px;font-size:14px}
+
+/* life */
+.life{display:grid;gap:32px}
+.life .text p{font-size:16px}
+.life blockquote{color:var(--ink);font-size:20px;line-height:1.35;letter-spacing:-.2px;border-left:2px solid var(--ink);padding-left:16px;margin:20px 0}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:24px}
+dl.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+dl.facts div:first-child{border-top:0;padding-top:0}
+dl.facts div:last-child{padding-bottom:0}
+dl.facts dd{color:var(--ink);text-align:right}
+
+/* ---------- timeline ---------- */
+.tl-head{margin-bottom:32px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+{{FILTER_CSS}}
+
+.strip{position:relative;height:60px;margin:0 0 32px;padding-left:44px;border:1px solid var(--line);border-radius:12px;background:var(--cream)}
+.strip .track{position:absolute;left:56px;right:18px;top:24px;border-top:1px solid var(--ink-40)}
+.strip .brk{position:absolute;left:30px;top:14px;font-size:12px}
+.strip .zone{position:absolute;left:56px;right:18px;top:0;bottom:0}
+.sdot{position:absolute;top:24px;width:16px;height:30px;margin:-15px 0 0 -8px;display:block}
+.sdot::after{content:"";position:absolute;left:4px;top:11px;width:8px;height:8px;border-radius:50%;background:var(--ink);border:1px solid var(--ink)}
+.sdot.upcoming::after{background:var(--cream)}
+.sdot:hover::after{transform:scale(1.4)}
+.sdot:focus-visible{outline:none}
+.sdot:focus-visible::after{transform:scale(1.4);box-shadow:var(--focus)}
+.sdot.pre{left:-38px}
+.strip .tick{position:absolute;top:10px;height:28px;border-left:1px dashed var(--ink)}
+.strip .lbl{position:absolute;top:38px;font-size:11px;white-space:nowrap}
+.strip .lbl.e{right:12px}
+.strip .lbl.t{transform:translateX(-50%);color:var(--ink)}
+.strip .lbl.y{left:12px}
+
+ol.tl{list-style:none;position:relative;padding-left:24px}
+ol.tl::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;border-left:1px solid var(--line)}
+.ev{position:relative;margin-bottom:8px;background:var(--cream);border:1px solid var(--line);border-radius:12px;scroll-margin-top:80px}
+.ev:hover{border-color:var(--ink-40)}
+.ev::before{content:"";position:absolute;left:-23px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--ink);border:1px solid var(--ink)}
+.ev.upcoming::before{background:var(--cream)}
+.ev summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;white-space:nowrap;border-radius:12px}
+.ev summary::-webkit-details-marker{display:none}
+.ev summary:focus-visible{outline:none;box-shadow:var(--focus)}
+.arrow{flex:none;width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(-45deg);transition:transform .15s ease}
+details[open] .arrow{transform:rotate(45deg)}
+.ev time{flex:none;width:3.4em;font-size:14px;font-variant-numeric:tabular-nums}
+.ev .title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;color:var(--ink);font-size:16px}
+.ev .tag,.ev .new{flex:none;font-size:12px;line-height:1.5;border:1px solid var(--line);border-radius:9999px;padding:1px 9px}
+.ev .new{background:var(--ink);color:var(--offwhite);border-color:var(--ink)}
+.ev .body{padding:0 16px 18px 47px;font-size:16px;scroll-margin-top:120px}
+.ev .when{font-size:14px}
+.ev .when+p{margin-top:6px;color:var(--ink-83)}
+.ev .src{font-size:14px}
+.ev .copy{margin-top:16px}
+.ev.flash,.ev:has(.body:target){animation:flash 1.6s ease-out}
+@keyframes flash{from{background:var(--ink-06)}to{background:var(--cream)}}
+
+li.today{display:flex;justify-content:space-between;gap:12px;margin:16px 0 16px -24px;padding-top:8px;border-top:1px dashed var(--ink-40);font-size:14px;color:var(--ink)}
+li.today .up-note{color:var(--muted)}
+.fine{font-size:14px;margin-top:24px}
+
+/* case */
+.cases{display:grid;gap:16px;margin-top:32px}
+.case .eyebrow{margin-bottom:8px}
+.case h3{margin-bottom:8px}
+.case p{font-size:14px}
+.case .next{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink)}
+
+/* help + footer */
+.help{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:48px 24px;text-align:center}
+.help::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(60% 80% at 50% 120%,var(--wash-c),transparent 70%),radial-gradient(40% 60% at 90% 0%,var(--wash-b),transparent 70%)}
+.help h2{margin-bottom:12px}
+.help .lead{max-width:32em;margin:0 auto}
+.uses{display:grid;gap:8px;max-width:520px;margin:28px auto;list-style:none;text-align:left}
+.uses li{border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:14px;color:var(--ink);background:var(--cream)}
+.help .small{font-size:14px;margin-top:16px}
+footer{padding:48px 0 40px}
+.cols{display:grid;gap:32px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+.cols h4{color:var(--ink);font-weight:600;font-size:14px;margin-bottom:12px}
+.cols ul{list-style:none}
+.cols li{font-size:14px;padding:3px 0}
+.colophon{padding-top:24px;font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+@media(min-width:640px){
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .cases{grid-template-columns:repeat(3,1fr)}
+  .cols{grid-template-columns:2fr 1fr 1fr}
+  .uses{grid-template-columns:1fr 1fr}
+}
+@media(min-width:768px){
+  .container{padding:0 32px}
+  section{padding:96px 0}
+  .hero{padding:112px 0 96px}
+  .hero h1{font-size:48px;letter-spacing:-1.2px}
+  h2{font-size:48px;letter-spacing:-1.2px;line-height:1}
+  .life{grid-template-columns:1.4fr 1fr;gap:56px;align-items:start}
+  .help{padding:80px 56px}
+}
+@media(min-width:1024px){.hero h1{font-size:60px;letter-spacing:-1.5px}}
+@media(max-width:420px){
+  .ev summary{gap:8px;padding:12px}
+  .ev .tag{font-size:11px;padding:1px 7px}
+  .ev .body{padding-left:12px}
+}
+@media print{nav,.chips,.strip,.copy,.btn,.menu{display:none}.hero::before,.help::before{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a class="wordmark" href="#top">Jacky Liang<span>梁杰才</span></a>
+    <ul class="navlinks">
+      <li><a href="#life">His life</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#case">The case</a></li>
+    </ul>
+    <div class="navright">
+      <button class="theme" id="theme" type="button" aria-label="Switch to light mode" title="Switch theme" hidden>
+        <svg class="moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        <svg class="sun" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+      </button>
+      <a class="btn dark sm" href="#help">How to help</a>
+      <details class="menu">
+        <summary aria-label="Menu"><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 1h16M0 6h16M0 11h16" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+        <ul>
+          <li><a href="#life">His life</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#case">The case</a></li>
+          <li><a href="#help">How to help</a></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="container">
+    <div class="eyebrow">In memoriam</div>
+    <div class="portrait">
+      <img src="portrait.jpg" alt="Portrait of Jacky Jie Cai Liang" onerror="this.parentNode.innerHTML='<span class=&quot;ph&quot;>梁</span>'">
+    </div>
+    <h1>Jacky Jie Cai Liang</h1>
+    <div class="zh">梁杰才</div>
+    <div class="dates">1984 – December 4, 2026 · Age 42</div>
+    <div class="flower" id="flower" hidden>
+      <button class="flower-btn" type="button" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(0 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(45 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(90 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(135 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(180 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(225 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(270 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(315 12 12)"/><circle cx="12" cy="12" r="2.2"/></g></svg><span class="flower-label">Lay a flower</span></button>
+      <div class="flower-count" aria-live="polite"></div>
+    </div>
+    <p class="lead">A hardworking chef, a loving father, a devoted husband, and a responsible son.</p>
+    <div class="ctas">
+      <a class="btn dark" href="#help">Support his family</a>
+      <a class="btn ghost" href="#timeline">Read the timeline</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="stats">
+    <div class="stat"><b>42</b><span>Years of life</span></div>
+    <div class="stat"><b>11 hrs</b><span>A day in the kitchen</span></div>
+    <div class="stat"><b>$8M+</b><span>Raised for his family, as of Dec 8</span></div>
+    <div class="stat"><b>110K+</b><span>Donations from strangers and friends</span></div>
+  </div>
+</div>
+
+<section id="life">
+  <div class="container life">
+    <div class="text">
+      <div class="eyebrow">His life</div>
+      <h2>He worked for the people he loved</h2>
+      <p class="lead" style="margin-top:20px">Jacky was from Enping, Guangdong, and was head chef at a Cantonese restaurant in Brooklyn.</p>
+      <p>Around 2022 he moved to New York to build a better life for his family, and in his spare time he was learning English. His cousin, Jiming Wu, wrote that Jacky worked more than eleven hours a day in a kitchen, leaving home before sunrise and coming back long after dark.</p>
+      <blockquote>“Behind every dish he served was a man working tirelessly to provide for the people he loved.”</blockquote>
+      <p>He leaves behind his wife, his eleven-year-old son, and his seventy-five-year-old mother in China.</p>
+    </div>
+    <div class="card">
+      <dl class="facts">
+        <div><dt>Hometown</dt><dd>Enping, Guangdong</dd></div>
+        <div><dt>Profession</dt><dd>Head chef, Cantonese cuisine</dd></div>
+        <div><dt>Lived in</dt><dd>Brooklyn, New York</dd></div>
+        <div><dt>Family</dt><dd>Wife, son (11), mother (75)</dd></div>
+        <div><dt>Passed</dt><dd>December 4, 2026</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="container"><div class="narrow">
+    <div class="tl-head">
+      <div class="eyebrow">Timeline</div>
+      <h2>What happened, and what follows</h2>
+      <p class="lead" style="margin-top:16px">Newest first. Open an entry for details and sources, or tap a day on the strip to jump to it.</p>
+    </div>
+
+    {{RADIOS}}
+    <div class="chips" role="group" aria-label="Show category">
+      {{CHIPS}}
+    </div>
+
+    <div class="strip" aria-label="Dates" data-start="{{STRIP_START}}" data-end="{{STRIP_END}}">
+      <span class="brk" aria-hidden="true">⋯</span>
+      <div class="track"></div>
+      <div class="zone">
+        {{DOTS}}
+        <span class="tick" style="left:{{TODAY_POS}}%" aria-hidden="true"></span>
+        <span class="lbl t" style="left:{{TODAY_POS}}%">Today</span>
+      </div>
+      <span class="lbl y">2022</span>
+      <span class="lbl e">{{END_LABEL}}</span>
+    </div>
+
+    <ol class="tl">
+      {{ROWS}}
+    </ol>
+    <p class="fine">The legal process is ongoing, and every defendant is presumed innocent until proven guilty. The minors have not been named. Dates are as reported; sources are listed in each entry.</p>
+  </div></div>
+</section>
+
+<section id="case">
+  <div class="container">
+    <div class="eyebrow">The case</div>
+    <h2>Where the legal process stands</h2>
+    <p class="lead" style="margin-top:16px;max-width:36em">Three minors were arrested. Because of their ages, their cases are heard in different courts.</p>
+    <div class="cases">
+      <div class="card case"><div class="eyebrow">17-year-old boy</div><h3>Brooklyn Supreme Court, Youth Part</h3><p>Indicted for second-degree murder, manslaughter, attempted murder and assault. The maximum for second-degree murder is 25 years to life.</p><div class="next">Next: Dec 14 · arraignment and hearing on keeping the case in adult court</div></div>
+      <div class="card case"><div class="eyebrow">13-year-old boy · 12 at the time</div><h3>Family Court</h3><p>Faces a petition with a top count of second-degree murder and has entered a denial. Remains in custody. The District Attorney says the maximum is about 18 months in juvenile detention.</p><div class="next">Next: Dec 10 · Family Court</div></div>
+      <div class="card case"><div class="eyebrow">15-year-old girl</div><h3>Family Court</h3><p>Charged with assault. Officials said she was involved on the train but not on the platform. Remains in custody.</p><div class="next">Next: Dec 10 · Family Court</div></div>
+    </div>
+    <p class="fine">The District Attorney has said there is not yet enough evidence for a hate-crime charge.</p>
+  </div>
+</section>
+
+<section id="help" style="padding-top:0">
+  <div class="container">
+    <div class="help">
+      <div class="eyebrow">How to help</div>
+      <h2>Support Jacky’s family</h2>
+      <p class="lead">His cousin, Jiming Wu, organized a fundraiser for Jacky’s wife, son and mother.</p>
+      <ul class="uses">
+        <li>Medical and hospital costs</li>
+        <li>Visas and travel for family from China</li>
+        <li>Living and caregiving expenses</li>
+        <li>Other costs caused by this tragedy</li>
+      </ul>
+      <a class="btn dark" href="{{GOFUNDME}}" target="_blank" rel="noopener noreferrer">Donate on GoFundMe</a>
+      <p class="small">If you can’t give, sharing his story helps. Please donate only through the official link.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h4>In loving memory</h4>
+        <p style="font-size:14px;max-width:28em">Jacky Jie Cai Liang · 梁杰才. An unofficial tribute, not run by the family. Please follow verified news and official sources for case updates.</p>
+      </div>
+      <div>
+        <h4>On this page</h4>
+        <ul><li><a href="#life">His life</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#case">The case</a></li><li><a href="#help">How to help</a></li></ul>
+      </div>
+      <div>
+        <h4>Official sources</h4>
+        <ul><li><a href="https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/" target="_blank" rel="noopener noreferrer">Brooklyn DA</a></li><li><a href="{{GOFUNDME}}" target="_blank" rel="noopener noreferrer">Family fundraiser</a></li></ul>
+      </div>
+    </div>
+    <div class="colophon"><span>Rest in peace, Jacky.</span><span>Last updated December 8, 2026</span></div>
+  </div>
+</footer>
+
+<script>
+{{SCRIPT}}
+</script>
+<script>
+(() => {
+  // ---- theme toggle (dark by default) ----
+  const root = document.documentElement, tbtn = document.getElementById('theme');
+  const sync = () => tbtn.setAttribute('aria-label', root.dataset.theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode');
+  tbtn.hidden = false; sync();
+  tbtn.addEventListener('click', () => {
+    if (root.dataset.theme === 'light') delete root.dataset.theme; else root.dataset.theme = 'light';
+    try { localStorage.setItem('jl-theme', root.dataset.theme || 'dark'); } catch (e) {}
+    sync();
+  });
+
+  // ---- lay a flower: shared counter, one flower per visitor per day ----
+  const API = 'https://abacus.jasoncameron.dev', KEY = '{{FLOWER_KEY}}';
+  const box = document.getElementById('flower'), btn = box.querySelector('button');
+  const label = box.querySelector('.flower-label'), out = box.querySelector('.flower-count');
+  const fmt = n => new Intl.NumberFormat().format(n);
+  const show = n => out.innerHTML = n === 1 ? '<b>1</b> flower laid for Jacky' : `<b>${fmt(n)}</b> flowers laid for Jacky`;
+  const d = new Date(), today = `${d.getFullYear()}-${d.getMonth()+1}-${d.getDate()}`;
+  let laid = false;
+  try { laid = localStorage.getItem('jl-flower-day') === today; } catch (e) {}
+  const markLaid = () => { btn.setAttribute('aria-pressed', 'true'); label.textContent = 'You laid a flower today'; };
+  box.hidden = false;
+  if (laid) markLaid();
+
+  fetch(`${API}/get/${KEY}`).then(r => r.status === 404 ? {value: 0} : r.json())
+    .then(j => show(j.value)).catch(() => out.textContent = 'Flowers laid by visitors');
+
+  btn.addEventListener('click', async () => {
+    if (btn.getAttribute('aria-pressed') === 'true' || btn.disabled) return;
+    btn.disabled = true;
+    try {
+      const j = await (await fetch(`${API}/hit/${KEY}`)).json();
+      try { localStorage.setItem('jl-flower-day', today); } catch (e) {}
+      markLaid(); show(j.value);
+    } catch (e) {
+      out.textContent = 'Couldn’t reach the flower counter. Please try again.';
+    } finally { btn.disabled = false; }
+  });
+})();
+</script>
+</body>
+</html>

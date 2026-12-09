@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>In Memory of Jacky Jie Cai Liang (梁杰才)</title>
+<meta name="description" content="A memorial to Jacky Jie Cai Liang, 42, a chef, father, husband and son.">
+<style>
+:root{
+  --bg:#0f1115; --bg2:#161a21; --card:#1b2029; --line:#2a313d;
+  --text:#e9e6df; --muted:#9aa3b2; --accent:#d9b86c; --accent2:#b8924a;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Georgia,"Times New Roman","Songti SC","SimSun",serif;line-height:1.75}
+a{color:var(--accent)}
+.wrap{max-width:980px;margin:0 auto;padding:0 24px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(15,17,21,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:22px;align-items:center;justify-content:space-between;height:54px}
+nav b{font-weight:normal;letter-spacing:.12em;font-size:.9rem;color:var(--accent)}
+nav ul{display:flex;gap:20px;list-style:none;font-family:system-ui,sans-serif;font-size:.85rem}
+nav a{color:var(--muted);text-decoration:none}
+nav a:hover{color:var(--text)}
+@media(max-width:600px){nav ul li:nth-child(n+3){display:none}}
+
+/* hero */
+.hero{min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;
+  background:radial-gradient(ellipse at 50% 30%,#232a38 0%,var(--bg) 70%);position:relative;overflow:hidden}
+.candle{width:14px;height:34px;margin:0 auto 28px;position:relative}
+.candle::before{content:"";position:absolute;left:3px;bottom:0;width:8px;height:20px;background:#efe7d3;border-radius:2px}
+.flame{position:absolute;left:3px;top:-6px;width:8px;height:16px;border-radius:50% 50% 50% 50%/60% 60% 40% 40%;
+  background:radial-gradient(circle at 50% 70%,#fff3b0,#f7b733 60%,transparent 72%);
+  box-shadow:0 0 22px 8px rgba(247,183,51,.45);animation:flick 2.2s infinite ease-in-out;transform-origin:50% 100%}
+@keyframes flick{0%,100%{transform:scale(1) rotate(-1deg);opacity:.95}30%{transform:scale(1.08,1.15) rotate(2deg);opacity:1}60%{transform:scale(.95,.92) rotate(-2deg);opacity:.85}}
+.hero h1{font-weight:normal;font-size:clamp(2.2rem,6vw,4rem);letter-spacing:.04em}
+.hero .zh{font-size:1.6rem;color:var(--accent);margin-top:4px;letter-spacing:.3em}
+.hero .dates{font-family:system-ui,sans-serif;color:var(--muted);margin-top:18px;letter-spacing:.15em;font-size:.95rem}
+.hero .quote{max-width:560px;margin:34px auto 0;color:var(--muted);font-style:italic}
+.btn{display:inline-block;font-family:system-ui,sans-serif;font-size:.9rem;padding:12px 26px;border:1px solid var(--accent);
+  color:var(--accent);border-radius:999px;text-decoration:none;margin-top:34px;transition:.2s}
+.btn:hover,.btn.solid{background:var(--accent);color:#14161b}
+.btn.solid:hover{background:var(--accent2)}
+
+section{padding:88px 0;border-top:1px solid var(--line)}
+section h2{font-weight:normal;font-size:2rem;margin-bottom:8px}
+section .kicker{font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:.25em;font-size:.72rem;color:var(--accent);margin-bottom:10px}
+.lead{color:var(--muted);max-width:680px;margin-bottom:34px}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:760px){.about-grid{grid-template-columns:1fr}}
+.about p{margin-bottom:16px}
+.facts{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;font-family:system-ui,sans-serif;font-size:.92rem}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.facts div:last-child{border:0}
+.facts span:first-child{color:var(--muted)}
+.facts span:last-child{text-align:right}
+
+/* timeline */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px;font-family:system-ui,sans-serif}
+.chip{background:transparent;border:1px solid var(--line);color:var(--muted);padding:6px 16px;border-radius:999px;cursor:pointer;font-size:.82rem;transition:.2s}
+.chip:hover{color:var(--text);border-color:var(--muted)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#14161b}
+.rail{position:relative;padding-left:34px}
+.rail::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--accent),var(--line))}
+.ev{position:relative;margin-bottom:18px;transition:opacity .3s}
+.ev.hide{display:none}
+.ev .dot{position:absolute;left:-34px;top:20px;width:20px;height:20px;border-radius:50%;background:var(--bg);border:2px solid var(--accent);transition:.2s}
+.ev.open .dot{background:var(--accent);box-shadow:0 0 0 6px rgba(217,184,108,.18)}
+.ev.cat-loss .dot{border-color:#c46a6a}.ev.cat-loss.open .dot{background:#c46a6a;box-shadow:0 0 0 6px rgba(196,106,106,.2)}
+.ev button{all:unset;display:block;width:100%;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;transition:.2s}
+.ev button:hover,.ev button:focus-visible{border-color:var(--accent)}
+.ev .date{font-family:system-ui,sans-serif;font-size:.76rem;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.ev h3{font-weight:normal;font-size:1.2rem;margin-top:2px;display:flex;justify-content:space-between;gap:12px}
+.ev h3::after{content:"+";color:var(--muted);transition:.2s}
+.ev.open h3::after{transform:rotate(45deg)}
+.ev .body{max-height:0;overflow:hidden;transition:max-height .4s ease;color:var(--muted);font-size:.97rem}
+.ev .body p{padding-top:12px}
+.ev .body small{display:block;margin-top:10px;font-family:system-ui,sans-serif;font-size:.75rem;color:#6f7889}
+.tl-tools{font-family:system-ui,sans-serif;font-size:.82rem;margin-bottom:18px}
+.tl-tools button{all:unset;cursor:pointer;color:var(--accent);margin-right:18px}
+.tl-tools button:hover{text-decoration:underline}
+
+/* case + support */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;font-family:system-ui,sans-serif;font-size:.92rem}
+.card h4{font-family:Georgia,serif;font-weight:normal;font-size:1.15rem;margin-bottom:6px}
+.card .tag{display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.card p{color:var(--muted)}
+.note{margin-top:22px;font-family:system-ui,sans-serif;font-size:.82rem;color:#6f7889;max-width:720px}
+
+/* footer */
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:70px 0 40px}
+.help{background:linear-gradient(135deg,#222834,#1a1f28);border:1px solid var(--accent2);border-radius:18px;padding:40px;text-align:center;margin-bottom:46px}
+.help h2{font-weight:normal;font-size:1.9rem;margin-bottom:10px}
+.help p{color:var(--muted);max-width:620px;margin:0 auto 6px}
+.help ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin:20px 0 4px;font-family:system-ui,sans-serif;font-size:.88rem;color:var(--text)}
+.help ul li::before{content:"♡ ";color:var(--accent)}
+.legal{font-family:system-ui,sans-serif;font-size:.78rem;color:#6f7889;text-align:center;max-width:720px;margin:0 auto}
+.legal p+p{margin-top:8px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <b>JACKY LIANG · 梁杰才</b>
+    <ul>
+      <li><a href="#about">His Life</a></li>
+      <li><a href="#timeline">Timeline</a></li>
+      <li><a href="#case">The Case</a></li>
+      <li><a href="#help">How to Help</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="candle"><div class="flame"></div></div>
+    <h1>Jacky Jie Cai Liang</h1>
+    <div class="zh">梁 杰 才</div>
+    <div class="dates">1984 – DECEMBER 4, 2026 &nbsp;·&nbsp; AGE 42</div>
+    <p class="quote">A hardworking chef, a loving father, a devoted husband, and a responsible son.</p>
+    <a class="btn" href="#timeline">View the timeline</a>
+    <a class="btn solid" href="#help" style="margin-left:10px">How to help</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="kicker">His Life</div>
+    <h2>A man who worked for the people he loved</h2>
+    <p class="lead">Remembered by his family as someone who gave everything for them.</p>
+    <div class="about-grid">
+      <div>
+        <p>Jacky Liang was born in Enping, Guangdong, China, and became a head chef cooking Cantonese food. Around 2022 he moved to New York City to build a better life for his family.</p>
+        <p>His cousin, Jiming Wu, wrote that Jacky worked more than 11 hours a day in a kitchen, leaving home before sunrise and returning long after dark. In his spare time he was learning English.</p>
+        <p>"Behind every dish he served was a man working tirelessly to provide for the people he loved."</p>
+        <p>He leaves behind his wife, his 11-year-old son, and his 75-year-old mother, who live in China.</p>
+      </div>
+      <div class="facts">
+        <div><span>Born</span><span>Enping, Guangdong, China</span></div>
+        <div><span>Age</span><span>42</span></div>
+        <div><span>Profession</span><span>Chef, Cantonese cuisine</span></div>
+        <div><span>Lived in</span><span>Brooklyn, New York</span></div>
+        <div><span>Family</span><span>Wife, son (11), mother (75)</span></div>
+        <div><span>Passed</span><span>December 4, 2026</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="kicker">Interactive Timeline</div>
+    <h2>What happened, and what followed</h2>
+    <p class="lead">Click any event to read more. Use the filters to focus on one part of the story.</p>
+
+    <div class="filters" id="filters">
+      <button class="chip on" data-f="all">All</button>
+      <button class="chip" data-f="loss">The attack &amp; his passing</button>
+      <button class="chip" data-f="legal">Legal</button>
+      <button class="chip" data-f="community">Community &amp; support</button>
+    </div>
+    <div class="tl-tools"><button id="expand">Expand all</button><button id="collapse">Collapse all</button></div>
+
+    <div class="rail" id="rail"></div>
+    <p class="note">Details are drawn from reporting by AP/PBS, BBC, ABC7 New York, The National Desk, TMZ and the family's GoFundMe page, as of December 8, 2026. The legal process is ongoing and every defendant is presumed innocent until proven guilty in a court of law.</p>
+  </div>
+</section>
+
+<section id="case">
+  <div class="wrap">
+    <div class="kicker">The Case</div>
+    <h2>Where the legal process stands</h2>
+    <p class="lead">Three minors were arrested. Because of their ages, they are handled in different courts.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">17-year-old boy</span><h4>Adult court</h4><p>Indicted by a grand jury on a murder charge (including second-degree murder). Brooklyn DA Eric Gonzalez said he faces up to life in prison.</p></div>
+      <div class="card"><span class="tag">13-year-old boy (12 at the time)</span><h4>Family Court</h4><p>Charges were upgraded to murder after the death. Under New York law a conviction could carry a maximum of about 18 months in juvenile detention, according to the DA.</p></div>
+      <div class="card"><span class="tag">15-year-old girl</span><h4>Family Court</h4><p>Charged with assault. Law enforcement sources said she kneed Liang on the train but did not join the platform attack.</p></div>
+    </div>
+    <p class="note">The DA said there was not yet sufficient evidence for a hate-crime charge. China's Foreign Ministry has asked U.S. authorities to handle the case fairly and punish those responsible. Names of the minors have not been released.</p>
+  </div>
+</section>
+
+<footer id="help">
+  <div class="wrap">
+    <div class="help">
+      <div class="kicker" style="font-family:system-ui,sans-serif;text-transform:uppercase;letter-spacing:.25em;font-size:.72rem;color:var(--accent);margin-bottom:10px">How to Help</div>
+      <h2>Support Jacky's family</h2>
+      <p>The fundraiser was organized by his cousin, Jiming Wu, on behalf of Jacky's wife, son and mother. Funds are intended for:</p>
+      <ul>
+        <li>Medical &amp; hospital costs</li>
+        <li>Family visas &amp; travel to the U.S.</li>
+        <li>Living &amp; caregiving expenses</li>
+        <li>Other urgent costs from this tragedy</li>
+      </ul>
+      <a class="btn solid" href="https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway" target="_blank" rel="noopener noreferrer">Donate on GoFundMe →</a>
+      <p style="margin-top:18px;font-size:.88rem">Can't donate? Sharing Jacky's story helps too. Please give only through the official link above.</p>
+    </div>
+    <div class="legal">
+      <p>In loving memory of Jacky Jie Cai Liang (梁杰才) · 1984 – 2026</p>
+      <p>This is an unofficial tribute page and is not run by the family. Please follow verified news and official sources for case updates.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+const EVENTS = [
+  {d:"2022", t:"Arrives in New York", c:"community", cat:"Life",
+   b:"Jacky moves from Guangdong, China to the United States to work as a chef and support his family. He works long kitchen shifts and studies English in his free time."},
+  {d:"Nov 25, 2026 · ~9:30 PM", t:"Attacked after work", c:"loss", cat:"loss",
+   b:"Coming home from his shift at a Cantonese restaurant, Jacky is confronted by three teenagers on a Coney Island-bound D train in Brooklyn. The altercation spills onto the Fort Hamilton Parkway station platform, where he is beaten and suffers a severe head injury.",
+   s:"Sources: BBC, AP. The family's GoFundMe page gives the date as Nov 24."},
+  {d:"Nov 26 – Dec 3", t:"Emergency surgery and life support", c:"loss",
+   b:"Jacky undergoes emergency brain surgery and is kept on life support at Maimonides Medical Center. Doctors tell the family that further surgery is not an option. His cousin Jiming Wu launches a GoFundMe to help the family reach him from China.",
+   s:"Exact fundraiser launch date is not given in the sources reviewed."},
+  {d:"Early December", t:"Three minors arrested", c:"legal",
+   b:"Police arrest and charge a 17-year-old boy, a 15-year-old girl and a 12-year-old boy. Names are withheld because they are minors. Video of the attack spreads widely and public outrage grows."},
+  {d:"Dec 4, 2026", t:"Jacky passes away", c:"loss",
+   b:"After being declared brain dead, Jacky dies, nine days after the attack. His cousin writes: \"Although we have lost Jacky, we will continue to fight for justice for him and his family.\""},
+  {d:"Dec 5, 2026", t:"Death ruled a homicide", c:"legal",
+   b:"The New York City Medical Examiner rules the death a homicide, caused by blunt force injuries to the head. The Brooklyn DA says he will seek upgraded charges. Thousands march across the Brooklyn Bridge calling for justice, and a vigil is held in San Francisco."},
+  {d:"Dec 6, 2026", t:"Visas for his family", c:"community",
+   b:"NYC Mayor Zohran Mamdani says he spoke with President Trump about approving visas so Jacky's relatives can travel from China to the United States."},
+  {d:"Dec 7, 2026", t:"Murder indictment", c:"legal",
+   b:"A grand jury indicts the 17-year-old on murder charges; he will be tried as an adult. The youngest suspect, now 13, appears in Brooklyn Family Court on a second-degree murder charge. China's Foreign Ministry says its New York consulate has lodged a protest and will assist the family. About 50 people gather outside the courthouse. Vigils are held, including in Fort Lee, New Jersey."},
+  {d:"Dec 7 – 8, 2026", t:"A wave of support", c:"community",
+   b:"The GoFundMe passes $5 million on Dec 7 and keeps climbing, passing $8 million from more than 110,000 donations on Dec 8, with the goal raised to $9.5 million. Donors include public figures such as Michelle Yeoh, Jackson Wang and Liu Yifei, along with many ordinary people.",
+   s:"Totals change quickly. See the GoFundMe page for the current amount."},
+  {d:"Ahead", t:"Court proceedings continue", c:"legal",
+   b:"The 17-year-old is expected to be arraigned on the upgraded indictment in adult court. The Family Court cases continue. Jacky's family continues to ask for justice and accountability."}
+];
+
+const rail = document.getElementById('rail');
+EVENTS.forEach((e,i)=>{
+  const el = document.createElement('div');
+  el.className = 'ev cat-'+e.c;
+  el.dataset.cat = e.c;
+  el.innerHTML = `<span class="dot"></span>
+    <button aria-expanded="false">
+      <div class="date">${e.d}</div>
+      <h3>${e.t}</h3>
+      <div class="body"><p>${e.b}</p>${e.s?`<small>${e.s}</small>`:''}</div>
+    </button>`;
+  rail.appendChild(el);
+});
+
+function setOpen(el, open){
+  el.classList.toggle('open', open);
+  const btn = el.querySelector('button'), body = el.querySelector('.body');
+  btn.setAttribute('aria-expanded', open);
+  body.style.maxHeight = open ? body.scrollHeight + 'px' : 0;
+}
+rail.addEventListener('click', ev=>{
+  const el = ev.target.closest('.ev'); if(!el) return;
+  setOpen(el, !el.classList.contains('open'));
+});
+document.getElementById('expand').onclick = ()=> rail.querySelectorAll('.ev:not(.hide)').forEach(e=>setOpen(e,true));
+document.getElementById('collapse').onclick = ()=> rail.querySelectorAll('.ev').forEach(e=>setOpen(e,false));
+
+document.getElementById('filters').addEventListener('click', ev=>{
+  const chip = ev.target.closest('.chip'); if(!chip) return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on', c===chip));
+  const f = chip.dataset.f;
+  rail.querySelectorAll('.ev').forEach(e=> e.classList.toggle('hide', f!=='all' && e.dataset.cat!==f));
+});
+window.addEventListener('resize', ()=> rail.querySelectorAll('.ev.open').forEach(e=>{
+  const b=e.querySelector('.body'); b.style.maxHeight=b.scrollHeight+'px';
+}));
+</script>
+</body>
+</html>

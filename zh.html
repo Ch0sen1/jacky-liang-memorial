@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>悼念梁杰财 · Jacky Jie Cai Liang</title>
+<meta name="description" content="悼念梁杰财（Jacky），42岁，厨师、父亲、丈夫和儿子。">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<script>
+try{
+  if(localStorage.getItem('jl-theme')==='light')document.documentElement.dataset.theme='light';
+  var pref=localStorage.getItem('jl-lang');
+  if(pref&&pref!=='zh')location.replace('index.html'+location.hash);
+}catch(e){}
+</script>
+<style>
+/* Design language: DESIGN.md (warm cream, opacity-derived charcoal, bordered depth) */
+/* Dark is the default theme. Same system inverted: warm charcoal paper, cream ink,
+   every gray derived from the ink colour at an opacity. */
+:root{
+  color-scheme:dark;
+  --cream:#1b1a18; --ink:#f2efe8; --offwhite:#1c1c1c;
+  --ink-83:rgba(242,239,232,.83); --muted:#a29e96; --ink-40:rgba(242,239,232,.4);
+  --ink-06:rgba(242,239,232,.08); --ink-04:rgba(242,239,232,.05); --ink-03:rgba(242,239,232,.03);
+  --line:#2f2d29; --nav:rgba(27,26,24,.9);
+  --inset:rgba(255,255,255,.35) 0 .5px 0 0 inset, rgba(0,0,0,.25) 0 0 0 .5px inset, rgba(0,0,0,.3) 0 1px 2px 0;
+  --focus:rgba(0,0,0,.55) 0 4px 12px;
+  --wash-a:rgba(240,190,170,.07); --wash-b:rgba(176,196,228,.07); --wash-c:rgba(240,206,160,.06);
+  }
+:root[data-theme="light"]{
+  color-scheme:light;
+  --cream:#f7f4ed; --ink:#1c1c1c; --offwhite:#fcfbf8;
+  --ink-83:rgba(28,28,28,.83); --muted:#5f5f5d; --ink-40:rgba(28,28,28,.4);
+  --ink-06:rgba(28,28,28,.06); --ink-04:rgba(28,28,28,.04); --ink-03:rgba(28,28,28,.03);
+  --line:#eceae4; --nav:rgba(247,244,237,.92);
+  --inset:rgba(255,255,255,.2) 0 .5px 0 0 inset, rgba(0,0,0,.2) 0 0 0 .5px inset, rgba(0,0,0,.05) 0 1px 2px 0;
+  --focus:rgba(0,0,0,.1) 0 4px 12px;
+  --wash-a:rgba(240,190,170,.22); --wash-b:rgba(176,196,228,.22); --wash-c:rgba(240,206,160,.18);
+}
+:root{
+  --font:"Camera Plain Variable",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:72px}
+body{background:var(--cream);color:var(--muted);font:400 16px/1.5 var(--font)}
+a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+.narrow{max-width:760px;margin:0 auto}
+h1,h2,h3{color:var(--ink);font-weight:600}
+h1{font-size:36px;line-height:1.1;letter-spacing:-.9px}
+h2{font-size:32px;line-height:1.1;letter-spacing:-.8px}
+h3{font-size:20px;line-height:1.25;font-weight:400;letter-spacing:normal}
+.eyebrow{font-size:14px;color:var(--muted);margin-bottom:12px}
+.lead{font-size:18px;line-height:1.38;color:var(--muted)}
+p+p{margin-top:12px}
+section{padding:64px 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;font:400 16px/1.5 var(--font);padding:8px 16px;border-radius:6px;text-decoration:none;cursor:pointer;border:0;transition:opacity .1s}
+.btn:active{opacity:.8}
+.btn:focus-visible{outline:none;box-shadow:var(--focus)}
+.btn.dark{background:var(--ink);color:var(--offwhite);box-shadow:var(--inset)}
+.btn.dark:focus-visible{box-shadow:var(--inset),var(--focus)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink-40)}
+.btn.ghost:hover{background:var(--ink-04)}
+.btn.sm{font-size:14px;padding:6px 12px}
+.chip{display:inline-block;font-size:14px;line-height:1.5;color:var(--ink);background:var(--cream);border:1px solid var(--line);border-radius:9999px;padding:6px 14px;cursor:pointer;user-select:none}
+.chip:hover{background:var(--ink-04)}
+.chip:active{opacity:.8}
+
+/* nav */
+nav{position:sticky;top:0;z-index:10;background:var(--nav);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .container{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.wordmark{color:var(--ink);font-weight:600;letter-spacing:-.3px;text-decoration:none;white-space:nowrap}
+.wordmark span{font-weight:400;color:var(--muted);margin-left:6px}
+.navlinks{display:none;gap:28px;list-style:none}
+.navlinks a{text-decoration:none;font-size:15px}
+.navlinks a:hover{text-decoration:underline}
+.navright{display:flex;align-items:center;gap:8px}
+.menu{position:relative}
+.menu summary{list-style:none;cursor:pointer;width:38px;height:38px;border:1px solid var(--ink-40);border-radius:6px;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.menu summary::-webkit-details-marker{display:none}
+.menu summary:focus-visible{outline:none;box-shadow:var(--focus)}
+.menu ul{position:absolute;right:0;top:46px;list-style:none;background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:8px;min-width:190px}
+.menu li a{display:block;padding:8px 12px;border-radius:6px;text-decoration:none}
+.menu li a:hover{background:var(--ink-04)}
+@media(min-width:768px){.navlinks{display:flex}.menu{display:none}}
+
+/* theme toggle (pill icon button) */
+.theme{width:38px;height:38px;border-radius:9999px;border:0;background:var(--cream);color:var(--ink);box-shadow:var(--inset);display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.theme:hover{background:var(--ink-04)}
+.theme:active{opacity:.8}
+.theme:focus-visible{outline:none;box-shadow:var(--inset),var(--focus)}
+.theme .sun{display:none}
+:root[data-theme="light"] .theme .sun{display:block}
+:root[data-theme="light"] .theme .moon{display:none}
+
+/* flower */
+.flower{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.flower-btn{display:inline-flex;align-items:center;gap:10px;font:400 16px/1.5 var(--font);color:var(--ink);background:var(--cream);border:1px solid var(--ink-40);border-radius:9999px;padding:8px 20px 8px 14px;cursor:pointer}
+.flower-btn:hover{background:var(--ink-04)}
+.flower-btn:active{opacity:.8}
+.flower-btn:focus-visible{outline:none;box-shadow:var(--focus)}
+.flower-btn[aria-pressed="true"]{background:var(--ink);color:var(--offwhite);border-color:var(--ink);cursor:default;box-shadow:var(--inset)}
+.flower-btn svg{flex:none}
+.flower-btn{position:relative}
+.flower-float{position:absolute;left:14px;top:8px;pointer-events:none;color:var(--ink);animation:rise 1.6s ease-out both}
+@keyframes rise{0%{transform:translateY(0) rotate(0) scale(.6);opacity:0}15%{opacity:1}100%{transform:translateY(-70px) rotate(70deg) scale(1.15);opacity:0}}
+.flower-btn.bloom>svg:not(.flower-float){animation:bloom .6s ease-out}
+@keyframes bloom{0%{transform:scale(1)}40%{transform:scale(1.35) rotate(25deg)}100%{transform:scale(1) rotate(45deg)}}
+.flower-count b{display:inline-block}
+.flower-count b.bump{animation:bump .5s ease-out}
+@keyframes bump{40%{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.flower-btn.bloom>svg:not(.flower-float),.flower-count b.bump{animation:none!important}.flower-float{display:none}}
+.visits{color:var(--muted)}
+.flower-count{font-size:14px;color:var(--muted);min-height:21px}
+.flower-count b{color:var(--ink);font-weight:600}
+
+/* hero */
+.hero{position:relative;text-align:center;padding:72px 0 64px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    radial-gradient(45% 55% at 18% 18%,var(--wash-a),transparent 70%),
+    radial-gradient(40% 50% at 82% 12%,var(--wash-b),transparent 70%),
+    radial-gradient(50% 45% at 50% 95%,var(--wash-c),transparent 70%)}
+.portrait{width:200px;aspect-ratio:4/5;margin:0 auto 32px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--ink-03);display:flex;align-items:center;justify-content:center}
+.portrait img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);display:block}
+.portrait .ph{font-size:44px;font-weight:600;color:var(--ink-40)}
+.hero h1{font-size:36px}
+.hero .subname{font-size:20px;color:var(--ink);margin-top:8px}
+.hero .subname.cjk{letter-spacing:.3em;padding-left:.3em}
+.hero .dates{margin-top:12px;font-size:14px}
+.hero .lead{max-width:34em;margin:24px auto 0}
+.hero .ctas{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:32px 24px;padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat b{display:block;color:var(--ink);font-weight:600;font-size:36px;line-height:1;letter-spacing:-.9px}
+.stat span{display:block;margin-top:8px;font-size:14px}
+
+/* life */
+.life{display:grid;gap:32px}
+.life .text p{font-size:16px}
+.life blockquote{color:var(--ink);font-size:20px;line-height:1.35;letter-spacing:-.2px;border-left:2px solid var(--ink);padding-left:16px;margin:20px 0}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:24px}
+dl.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+dl.facts div:first-child{border-top:0;padding-top:0}
+dl.facts div:last-child{padding-bottom:0}
+dl.facts dd{color:var(--ink);text-align:right}
+
+/* ---------- timeline ---------- */
+.tl-head{margin-bottom:32px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+#f-life:checked~.tl .ev:not([data-cat=life]){display:none}
+#f-life:checked~.strip .sdot:not([data-cats~=life]){opacity:.25;pointer-events:none}
+#f-case:checked~.tl .ev:not([data-cat=case]){display:none}
+#f-case:checked~.strip .sdot:not([data-cats~=case]){opacity:.25;pointer-events:none}
+#f-community:checked~.tl .ev:not([data-cat=community]){display:none}
+#f-community:checked~.strip .sdot:not([data-cats~=community]){opacity:.25;pointer-events:none}
+#f-officials:checked~.tl .ev:not([data-cat=officials]){display:none}
+#f-officials:checked~.strip .sdot:not([data-cats~=officials]){opacity:.25;pointer-events:none}
+#f-all:checked~.chips label[for=f-all]{background:var(--ink);border-color:var(--ink);color:var(--offwhite)}
+#f-all:focus-visible~.chips label[for=f-all]{box-shadow:var(--focus);border-color:var(--ink-40)}
+#f-life:checked~.chips label[for=f-life]{background:var(--ink);border-color:var(--ink);color:var(--offwhite)}
+#f-life:focus-visible~.chips label[for=f-life]{box-shadow:var(--focus);border-color:var(--ink-40)}
+#f-case:checked~.chips label[for=f-case]{background:var(--ink);border-color:var(--ink);color:var(--offwhite)}
+#f-case:focus-visible~.chips label[for=f-case]{box-shadow:var(--focus);border-color:var(--ink-40)}
+#f-community:checked~.chips label[for=f-community]{background:var(--ink);border-color:var(--ink);color:var(--offwhite)}
+#f-community:focus-visible~.chips label[for=f-community]{box-shadow:var(--focus);border-color:var(--ink-40)}
+#f-officials:checked~.chips label[for=f-officials]{background:var(--ink);border-color:var(--ink);color:var(--offwhite)}
+#f-officials:focus-visible~.chips label[for=f-officials]{box-shadow:var(--focus);border-color:var(--ink-40)}
+
+.strip{position:relative;height:60px;margin:0 0 32px;padding-left:44px;border:1px solid var(--line);border-radius:12px;background:var(--cream)}
+.strip .track{position:absolute;left:56px;right:18px;top:24px;border-top:1px solid var(--ink-40)}
+.strip .brk{position:absolute;left:30px;top:14px;font-size:12px}
+.strip .zone{position:absolute;left:56px;right:18px;top:0;bottom:0}
+.sdot{position:absolute;top:24px;width:16px;height:30px;margin:-15px 0 0 -8px;display:block}
+.sdot::after{content:"";position:absolute;left:4px;top:11px;width:8px;height:8px;border-radius:50%;background:var(--ink);border:1px solid var(--ink)}
+.sdot.upcoming::after{background:var(--cream)}
+.sdot:hover::after{transform:scale(1.4)}
+.sdot:focus-visible{outline:none}
+.sdot:focus-visible::after{transform:scale(1.4);box-shadow:var(--focus)}
+.sdot.pre{left:-38px}
+.strip .tick{position:absolute;top:10px;height:28px;border-left:1px dashed var(--ink)}
+.strip .lbl{position:absolute;top:38px;font-size:11px;white-space:nowrap}
+.strip .lbl.e{right:12px}
+.strip .lbl.t{transform:translateX(-50%);color:var(--ink)}
+.strip .lbl.y{left:12px}
+
+ol.tl{list-style:none;position:relative;padding-left:24px}
+ol.tl::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;border-left:1px solid var(--line)}
+.ev{position:relative;margin-bottom:8px;background:var(--cream);border:1px solid var(--line);border-radius:12px;scroll-margin-top:80px}
+.ev:hover{border-color:var(--ink-40)}
+.ev::before{content:"";position:absolute;left:-23px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--ink);border:1px solid var(--ink)}
+.ev.upcoming::before{background:var(--cream)}
+.ev summary{list-style:none;display:flex;align-items:center;gap:12px;padding:12px 16px;cursor:pointer;white-space:nowrap;border-radius:12px}
+.ev summary::-webkit-details-marker{display:none}
+.ev summary:focus-visible{outline:none;box-shadow:var(--focus)}
+.arrow{flex:none;width:7px;height:7px;border-right:1.5px solid var(--muted);border-bottom:1.5px solid var(--muted);transform:rotate(-45deg);transition:transform .15s ease}
+details[open] .arrow{transform:rotate(45deg)}
+.ev time{flex:none;width:3.4em;font-size:14px;font-variant-numeric:tabular-nums}
+.ev .title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;color:var(--ink);font-size:16px}
+.ev .tag,.ev .new{flex:none;font-size:12px;line-height:1.5;border:1px solid var(--line);border-radius:9999px;padding:1px 9px}
+.ev .new{background:var(--ink);color:var(--offwhite);border-color:var(--ink)}
+.ev .body{padding:0 16px 18px 47px;font-size:16px;scroll-margin-top:120px}
+.ev .when{font-size:14px}
+.ev .when+p{margin-top:6px;color:var(--ink-83)}
+.ev .src{font-size:14px}
+.ev .copy{margin-top:16px}
+.ev.flash,.ev:has(.body:target){animation:flash 1.6s ease-out}
+@keyframes flash{from{background:var(--ink-06)}to{background:var(--cream)}}
+
+li.today{display:flex;justify-content:space-between;gap:12px;margin:16px 0 16px -24px;padding-top:8px;border-top:1px dashed var(--ink-40);font-size:14px;color:var(--ink)}
+li.today .up-note{color:var(--muted)}
+.fine{font-size:14px;margin-top:24px}
+
+/* case */
+.cases{display:grid;gap:16px;margin-top:32px}
+.case .eyebrow{margin-bottom:8px}
+.case h3{margin-bottom:8px}
+.case p{font-size:14px}
+.case .next{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:14px;color:var(--ink)}
+
+/* help + footer */
+.help{position:relative;overflow:hidden;border:1px solid var(--line);border-radius:16px;padding:48px 24px;text-align:center}
+.help::before{content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(60% 80% at 50% 120%,var(--wash-c),transparent 70%),radial-gradient(40% 60% at 90% 0%,var(--wash-b),transparent 70%)}
+.help h2{margin-bottom:12px}
+.help .lead{max-width:32em;margin:0 auto}
+.uses{display:grid;gap:8px;max-width:520px;margin:28px auto;list-style:none;text-align:left}
+.uses li{border:1px solid var(--line);border-radius:8px;padding:10px 14px;font-size:14px;color:var(--ink);background:var(--cream)}
+.help .small{font-size:14px;margin-top:16px}
+footer{padding:48px 0 40px}
+.cols{display:grid;gap:32px;padding-bottom:32px;border-bottom:1px solid var(--line)}
+.cols h4{color:var(--ink);font-weight:600;font-size:14px;margin-bottom:12px}
+.cols ul{list-style:none}
+.cols li{font-size:14px;padding:3px 0}
+.colophon{padding-top:24px;font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+
+.petition{margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
+.petition h3{margin-bottom:8px}
+.petition p{font-size:15px;max-width:36em;margin:0 auto 16px}
+
+/* language */
+.lang{font-size:14px;padding:6px 12px}
+.navright .btn{white-space:nowrap}
+:lang(zh) body,:lang(zh){line-height:1.7}
+:lang(zh) h1,:lang(zh) h2,:lang(zh) .stat b,:lang(zh) .wordmark{letter-spacing:0}
+:lang(zh) .ev time{width:4.9em}
+
+/* media cards */
+.media-list{display:grid;gap:10px;margin-top:16px}
+.mcard{display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--cream)}
+.mcard .thumb{flex:none;position:relative;display:block;width:132px;aspect-ratio:16/9;background:var(--ink-03);align-self:flex-start;margin:12px 0 12px 12px;border-radius:8px;overflow:hidden}
+.mcard .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.mcard .play{position:absolute;left:50%;top:50%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:9999px;background:rgba(20,20,20,.72)}
+.mcard .play::after{content:"";position:absolute;left:13px;top:10px;border-left:11px solid #fcfbf8;border-top:7px solid transparent;border-bottom:7px solid transparent}
+.mcard .minfo{flex:1;min-width:0;padding:12px 14px;display:flex;flex-direction:column;gap:4px}
+.mkind{font-size:12px;color:var(--muted)}
+.mtitle{color:var(--ink);text-decoration:none;font-size:15px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.mtitle:hover{text-decoration:underline}
+.mby{font-size:12px;color:var(--muted)}
+.mquote{color:var(--ink-83);font-size:15px;line-height:1.45;border-left:2px solid var(--line);padding-left:12px;margin:4px 0;white-space:pre-line}
+.mcaption{color:var(--ink);font-size:15px}
+.mlink{font-size:13px;margin-top:4px}
+.mcard.playing{flex-direction:column}
+.mcard.playing .thumb{width:auto;margin:12px 12px 0}
+.mcard iframe{width:100%;height:100%;border:0;display:block}
+.cov{display:grid;gap:16px;margin-top:32px}
+.cov .mcard{flex-direction:column}
+.cov .mcard .thumb{width:auto;margin:12px 12px 0}
+.cov .mcard .minfo{padding:12px 16px 16px}
+.cov .mwhen{font-size:12px;color:var(--muted)}
+
+@media(min-width:640px){
+  .cov{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .cases{grid-template-columns:repeat(3,1fr)}
+  .cols{grid-template-columns:2fr 1fr 1fr}
+  .uses{grid-template-columns:1fr 1fr}
+}
+@media(min-width:768px){
+  .container{padding:0 32px}
+  section{padding:96px 0}
+  .hero{padding:112px 0 96px}
+  .hero h1{font-size:48px;letter-spacing:-1.2px}
+  h2{font-size:48px;letter-spacing:-1.2px;line-height:1}
+  .life{grid-template-columns:1.4fr 1fr;gap:56px;align-items:start}
+  .help{padding:80px 56px}
+}
+@media(min-width:1024px){.hero h1{font-size:60px;letter-spacing:-1.5px}.cov{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:420px){
+  .mcard .thumb{width:104px}
+  .wordmark span{display:none}
+  .navright>.btn.dark{display:none}
+  .ev summary{gap:8px;padding:12px}
+  .ev .tag{font-size:11px;padding:1px 7px}
+  .ev .body{padding-left:12px}
+}
+@media print{nav,.chips,.strip,.copy,.btn,.menu{display:none}.hero::before,.help::before{display:none}}
+
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a class="wordmark" href="#top">梁杰财<span>Jacky Liang</span></a>
+    <ul class="navlinks">
+      <li><a href="#life">他的一生</a></li>
+      <li><a href="#timeline">时间线</a></li>
+      <li><a href="#case">案件</a></li>
+      <li><a href="#coverage">报道</a></li>
+    </ul>
+    <div class="navright">
+      <a class="btn ghost lang" id="lang" href="index.html" hreflang="en" lang="en" aria-label="Read in English">EN</a>
+      <button class="theme" id="theme" type="button" aria-label="切换到浅色模式" hidden>
+        <svg class="moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        <svg class="sun" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+      </button>
+      <a class="btn dark sm" href="#help">如何帮助</a>
+      <details class="menu">
+        <summary aria-label="菜单"><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 1h16M0 6h16M0 11h16" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+        <ul>
+          <li><a href="#life">他的一生</a></li>
+          <li><a href="#timeline">时间线</a></li>
+          <li><a href="#case">案件</a></li>
+          <li><a href="#coverage">报道</a></li>
+          <li><a href="#help">如何帮助</a></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="container">
+    <div class="eyebrow">永远怀念</div>
+    <div class="portrait">
+      <img src="portrait.jpg" alt="梁杰财遗像" onerror="this.parentNode.innerHTML='<span class=&quot;ph&quot;>梁</span>'">
+    </div>
+    <h1>梁杰财</h1>
+    <div class="subname latin">Jacky Jie Cai Liang</div>
+    <div class="dates">1984 – 2026年12月4日 · 享年42岁</div>
+    <div class="flower" id="flower" hidden>
+      <button class="flower-btn" type="button" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.2"><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(0 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(45 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(90 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(135 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(180 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(225 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(270 12 12)"/><ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform="rotate(315 12 12)"/><circle cx="12" cy="12" r="2.2"/></g></svg><span class="flower-label">献一朵花</span></button>
+      <div class="flower-count" aria-live="polite"></div>
+    </div>
+    <p class="lead">勤劳的厨师，慈爱的父亲，忠诚的丈夫，孝顺的儿子。</p>
+    <div class="ctas">
+      <a class="btn dark" href="#help">支持他的家人</a>
+      <a class="btn ghost" href="#timeline">查看时间线</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="stats">
+    <div class="stat"><b>42</b><span>岁的人生</span></div>
+    <div class="stat"><b>11小时</b><span>每天在厨房工作</span></div>
+    <div class="stat"><b>800万+</b><span>美元善款，截至12月8日</span></div>
+    <div class="stat"><b>11万+</b><span>笔来自陌生人和朋友的捐款</span></div>
+  </div>
+</div>
+
+<section id="life">
+  <div class="container life">
+    <div class="text">
+      <div class="eyebrow">他的一生</div>
+      <h2>他为所爱的人而努力</h2>
+      <p class="lead" style="margin-top:20px">梁杰财来自广东恩平，是布鲁克林一家粤菜馆的主厨。</p>
+      <p>2022年前后，他来到纽约，为家人打拼更好的生活，业余时间学习英语。他的表弟吴继明写道，杰财每天在厨房工作超过十一个小时，天未亮就出门，天黑很久才回家。</p>
+      <blockquote>“在他做的每一道菜背后，都是一个为所爱之人不知疲倦地付出的人。”</blockquote>
+      <p>他身后留下了在中国的妻子、十一岁的儿子和七十五岁的母亲。</p>
+    </div>
+    <div class="card">
+      <dl class="facts">
+        <div><dt>家乡</dt><dd>广东恩平</dd></div>
+        <div><dt>职业</dt><dd>粤菜主厨</dd></div>
+        <div><dt>居住地</dt><dd>纽约布鲁克林</dd></div>
+        <div><dt>家人</dt><dd>妻子、儿子（11岁）、母亲（75岁）</dd></div>
+        <div><dt>离世</dt><dd>2026年12月4日</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="container"><div class="narrow">
+    <div class="tl-head">
+      <div class="eyebrow">时间线</div>
+      <h2>事件经过与后续</h2>
+      <p class="lead" style="margin-top:16px">最新的在最上面。展开条目可查看详情和来源，也可以点击日期条上的圆点跳到当天。</p>
+    </div>
+
+    <input type="radio" name="tlf" id="f-all" class="vh" checked>
+    <input type="radio" name="tlf" id="f-life" class="vh">
+    <input type="radio" name="tlf" id="f-case" class="vh">
+    <input type="radio" name="tlf" id="f-community" class="vh">
+    <input type="radio" name="tlf" id="f-officials" class="vh">
+    <div class="chips" role="group" aria-label="按类别显示">
+      <label for="f-all" class="chip">全部</label>
+      <label for="f-life" class="chip">他的一生</label>
+      <label for="f-case" class="chip">案件</label>
+      <label for="f-community" class="chip">社区</label>
+      <label for="f-officials" class="chip">官方</label>
+    </div>
+
+    <div class="strip" aria-label="日期" data-start="2026-11-24" data-end="2026-12-15">
+      <span class="brk" aria-hidden="true">⋯</span>
+      <div class="track"></div>
+      <div class="zone">
+        <a class="sdot past pre" href="#arrival-d" data-day="2022" data-cats="life" title="2022年：来到纽约" aria-label="2022年：来到纽约"></a>
+        <a class="sdot past" style="left:4.76%" href="#attack-d" data-day="2026-11-25" data-cats="life" title="2026年11月25日：下班途中遇袭" aria-label="2026年11月25日：下班途中遇袭"></a>
+        <a class="sdot past" style="left:14.29%" href="#first-arrest-d" data-day="2026-11-27" data-cats="case" title="2026年11月27日：12岁男孩被捕" aria-label="2026年11月27日：12岁男孩被捕"></a>
+        <a class="sdot past" style="left:33.33%" href="#second-arrest-d" data-day="2026-12-01" data-cats="case" title="2026年12月1日：17岁少年被捕" aria-label="2026年12月1日：17岁少年被捕"></a>
+        <a class="sdot past" style="left:47.62%" href="#passing-d" data-day="2026-12-04" data-cats="case life officials" title="2026年12月4日：梁杰财离世; 首份起诉书：谋杀未遂; 市长探望家属" aria-label="2026年12月4日：梁杰财离世; 首份起诉书：谋杀未遂; 市长探望家属"></a>
+        <a class="sdot past" style="left:52.38%" href="#march-d" data-day="2026-12-05" data-cats="case community" title="2026年12月5日：数千人走过布鲁克林大桥; 死因裁定为他杀" aria-label="2026年12月5日：数千人走过布鲁克林大桥; 死因裁定为他杀"></a>
+        <a class="sdot past" style="left:57.14%" href="#visas-d" data-day="2026-12-06" data-cats="officials" title="2026年12月6日：家属签证获批" aria-label="2026年12月6日：家属签证获批"></a>
+        <a class="sdot past" style="left:61.9%" href="#murder-indictment-d" data-day="2026-12-07" data-cats="case community officials" title="2026年12月7日：大陪审团以谋杀罪起诉17岁被告; 最年幼的被告在家事法庭面临谋杀指控; 中国政府提出交涉; 纽约以外的悼念活动" aria-label="2026年12月7日：大陪审团以谋杀罪起诉17岁被告; 最年幼的被告在家事法庭面临谋杀指控; 中国政府提出交涉; 纽约以外的悼念活动"></a>
+        <a class="sdot past" style="left:66.67%" href="#subway-security-d" data-day="2026-12-08" data-cats="community officials" title="2026年12月8日：地铁增派国民警卫队和警力; 家属筹款突破800万美元" aria-label="2026年12月8日：地铁增派国民警卫队和警力; 家属筹款突破800万美元"></a>
+        <a class="sdot upcoming" style="left:76.19%" href="#family-court-dec10-d" data-day="2026-12-10" data-cats="case" title="2026年12月10日：13岁与15岁被告的家事法庭开庭日" aria-label="2026年12月10日：13岁与15岁被告的家事法庭开庭日"></a>
+        <a class="sdot upcoming" style="left:95.24%" href="#arraignment-d" data-day="2026-12-14" data-cats="case" title="2026年12月14日：17岁被告的提审及保留聆讯" aria-label="2026年12月14日：17岁被告的提审及保留聆讯"></a>
+        <span class="tick" style="left:66.67%" aria-hidden="true"></span>
+        <span class="lbl t" style="left:66.67%">今天</span>
+      </div>
+      <span class="lbl y">2022年</span>
+      <span class="lbl e">12月15日</span>
+    </div>
+
+    <ol class="tl">
+      <li class="ev upcoming" data-cat="case" data-day="2026-12-14" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-14">12月14日</time><span class="title">17岁被告的提审及保留聆讯</span><span class="new" hidden>新</span><span class="tag">案件</span></summary>
+        <div class="body" id="arraignment-d">
+          <p class="when">2026年12月14日 · 即将发生</p>
+          <p>17岁被告定于在布鲁克林最高法院青少年庭，就升级后的谋杀罪起诉书接受提审。根据纽约州《提高刑责年龄法》（Raise the Age），法官还将举行保留聆讯，决定此案留在成人法院审理，还是移交家事法庭。检方表示将争取把案件留在成人法院。</p>
+          
+          <p class="src">来源：<a href="https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/" target="_blank" rel="noopener noreferrer">Brooklyn DA</a>, <a href="https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/" target="_blank" rel="noopener noreferrer">NBC New York</a></p>
+          <a class="btn ghost sm copy" href="#arraignment-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev upcoming" data-cat="case" data-day="2026-12-10" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-10">12月10日</time><span class="title">13岁与15岁被告的家事法庭开庭日</span><span class="new" hidden>新</span><span class="tag">案件</span></summary>
+        <div class="body" id="family-court-dec10-d">
+          <p class="when">2026年12月10日 · 即将发生</p>
+          <p>两名较年幼的被告将重返布鲁克林家事法庭。根据州法律，家事法庭程序保密，因此结果可能不会立即公开。</p>
+          
+          <p class="src">来源：<a href="https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/" target="_blank" rel="noopener noreferrer">NBC New York</a>, <a href="https://www.straitstimes.com/world/united-states/17-year-old-boy-indicted-on-murder-charges-in-the-chinese-chefs-new-york-subway-beating-death" target="_blank" rel="noopener noreferrer">The Straits Times / AP</a></p>
+          <a class="btn ghost sm copy" href="#family-court-dec10-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="today" aria-label="今天"><span>今天 · <time class="today-label">2026年12月8日</time></span><span class="up-note">以上为即将发生</span></li>
+      <li class="ev past" data-cat="officials" data-day="2026-12-08" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-08">12月8日</time><span class="title">地铁增派国民警卫队和警力</span><span class="new" hidden>新</span><span class="tag">官方</span></summary>
+        <div class="body" id="subway-security-d">
+          <p class="when">2026年12月8日</p>
+          <p>州长凯西·霍楚尔表示，国民警卫队的部署将扩大到200多个地铁站，至少持续到节日期间。曼达尼市长表示，自梁杰财遇害以来，纽约市警察局每天在地铁增派100名警员。</p>
+          
+          <p class="src">来源：<a href="https://www.bbc.com/news/articles/cj5y175vxe9ko" target="_blank" rel="noopener noreferrer">BBC</a></p>
+          <a class="btn ghost sm copy" href="#subway-security-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="community" data-day="2026-12-08" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-08">12月8日</time><span class="title">家属筹款突破800万美元</span><span class="new" hidden>新</span><span class="tag">社区</span></summary>
+        <div class="body" id="fundraiser-8m-d">
+          <p class="when">2026年12月8日</p>
+          <p>梁杰财的表弟吴继明发起的GoFundMe筹款，收到超过11万笔捐款，金额突破800万美元，目标已上调至950万美元。善款用于照顾他的妻子、11岁的儿子和75岁的母亲，并支付医疗、旅行和生活费用。金额变化很快，请以筹款页面为准。</p>
+          
+          <p class="src">来源：<a href="https://thenationaldesk.com/news/americas-news-now/deadly-beating-gofundme-for-jacky-liangs-family-surpasses-8m-after-fatal-subway-attack-jie-cai-jacky-liang-chinese-immigrant-train-platform-teenagers-teenage-suspects-children-murder-homicide-death-investigation-true-crime-fundraiser-donatations" target="_blank" rel="noopener noreferrer">The National Desk</a>, <a href="https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway" target="_blank" rel="noopener noreferrer">GoFundMe</a></p>
+          <a class="btn ghost sm copy" href="#fundraiser-8m-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="case" data-day="2026-12-07" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-07">12月7日</time><span class="title">大陪审团以谋杀罪起诉17岁被告</span><span class="new" hidden>新</span><span class="tag">案件</span></summary>
+        <div class="body" id="murder-indictment-d">
+          <p class="when">2026年12月7日</p>
+          <p>大陪审团将17岁被告的罪名升级为二级谋杀、一级过失杀人、二级谋杀未遂、一级袭击及相关罪名。他将在成人法院受审，二级谋杀罪最高可判25年至终身监禁。起诉只是指控，并不代表有罪。</p>
+          
+          <p class="src">来源：<a href="https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china" target="_blank" rel="noopener noreferrer">AP via PBS</a>, <a href="https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351" target="_blank" rel="noopener noreferrer">NBC News</a></p>
+          <a class="btn ghost sm copy" href="#murder-indictment-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="case" data-day="2026-12-07" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-07">12月7日</time><span class="title">最年幼的被告在家事法庭面临谋杀指控</span><span class="new" hidden>新</span><span class="tag">案件</span></summary>
+        <div class="body" id="family-court-dec7-d">
+          <p class="when">2026年12月7日</p>
+          <p>这名男孩案发时12岁，12月3日满13岁。他在家事法庭被控以二级谋杀为首的罪名，并通过律师否认指控。法官裁定他和15岁女孩继续羁押。据地区检察官说，家事法庭的最高处罚约为18个月少年拘留。</p>
+          <div class="media-list"><div class="mcard yt" data-yt="KDlT455dMhI"><a class="thumb" href="https://www.youtube.com/watch?v=KDlT455dMhI" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 家属律师谈布鲁克林地铁袭击案中起诉未成年人的法律难题"><img src="media/yt-KDlT455dMhI.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=KDlT455dMhI" target="_blank" rel="noopener noreferrer">家属律师谈布鲁克林地铁袭击案中起诉未成年人的法律难题</a><span class="mby">FOX 5 New York</span></div></div></div>
+          <p class="src">来源：<a href="https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/" target="_blank" rel="noopener noreferrer">ABC7 New York</a>, <a href="https://www.straitstimes.com/world/united-states/17-year-old-boy-indicted-on-murder-charges-in-the-chinese-chefs-new-york-subway-beating-death" target="_blank" rel="noopener noreferrer">The Straits Times / AP</a></p>
+          <a class="btn ghost sm copy" href="#family-court-dec7-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="officials" data-day="2026-12-07" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-07">12月7日</time><span class="title">中国政府提出交涉</span><span class="new" hidden>新</span><span class="tag">官方</span></summary>
+        <div class="body" id="china-protest-d">
+          <p class="when">2026年12月7日</p>
+          <p>外交部发言人毛宁表示，中国驻纽约总领馆已向美方提出交涉，并将为梁杰财的家属提供协助，希望此案依法得到公正处理。</p>
+          
+          <p class="src">来源：<a href="https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china" target="_blank" rel="noopener noreferrer">AP via PBS</a></p>
+          <a class="btn ghost sm copy" href="#china-protest-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="community" data-day="2026-12-07" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-07">12月7日</time><span class="title">纽约以外的悼念活动</span><span class="new" hidden>新</span><span class="tag">社区</span></summary>
+        <div class="body" id="vigils-d">
+          <p class="when">2026年12月7日</p>
+          <p>人们手捧他的照片聚集在布鲁克林法院外。新泽西州李堡举行了烛光悼念会，加州山景城也有人设立了街头纪念点。</p>
+          <div class="media-list"><div class="mcard yt" data-yt="FP-FRZzVeMw"><a class="thumb" href="https://www.youtube.com/watch?v=FP-FRZzVeMw" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 华裔厨师遭殴打身亡，引发要求公义和地铁安全的抗议"><img src="media/yt-FP-FRZzVeMw.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=FP-FRZzVeMw" target="_blank" rel="noopener noreferrer">华裔厨师遭殴打身亡，引发要求公义和地铁安全的抗议</a><span class="mby">PBS NewsHour</span></div></div><div class="mcard yt" data-yt="ILgGqYWtW_w"><a class="thumb" href="https://www.youtube.com/watch?v=ILgGqYWtW_w" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 梁杰财之死引发悲痛与愤怒"><img src="media/yt-ILgGqYWtW_w.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=ILgGqYWtW_w" target="_blank" rel="noopener noreferrer">梁杰财之死引发悲痛与愤怒</a><span class="mby">South China Morning Post</span></div></div></div>
+          <p class="src">来源：<a href="https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china" target="_blank" rel="noopener noreferrer">AP via PBS</a>, <a href="https://abc7news.com/post/bay-area-memorial-mountain-view-honors-chef-jacky-liang-killed-brooklyn-new-york-city-subway-attack/20128665/" target="_blank" rel="noopener noreferrer">ABC7 San Francisco</a></p>
+          <a class="btn ghost sm copy" href="#vigils-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="officials" data-day="2026-12-06" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-06">12月6日</time><span class="title">家属签证获批</span><span class="new" hidden>新</span><span class="tag">官方</span></summary>
+        <div class="body" id="visas-d">
+          <p class="when">2026年12月6日</p>
+          <p>纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。</p>
+          
+          <p class="src">来源：<a href="https://nwasianweekly.com/2026/12/trump-approves-visa-requests-for-family-of-jacky-liang-subway-assault-victim/" target="_blank" rel="noopener noreferrer">Northwest Asian Weekly</a>, <a href="https://www.fox5ny.com/news/murder-charges-expected-fatal-brooklyn-subway-beating-trump-grants-visas-victims-family" target="_blank" rel="noopener noreferrer">FOX 5 New York</a></p>
+          <a class="btn ghost sm copy" href="#visas-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="community" data-day="2026-12-05" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-05">12月5日</time><span class="title">数千人走过布鲁克林大桥</span><span class="new" hidden>新</span><span class="tag">社区</span></summary>
+        <div class="body" id="march-d">
+          <p class="when">2026年12月5日</p>
+          <p>集会从卡德曼广场开始，人们走过布鲁克林大桥前往市政厅，并为梁杰财默哀。他的表弟在声明中说：“我们不要仇恨，不要报复。我们要的是爱，是公义。我们希望每一个普通人都能平安回家。”</p>
+          <div class="media-list"><div class="mcard yt" data-yt="em50awY6m4A"><a class="thumb" href="https://www.youtube.com/watch?v=em50awY6m4A" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 数千人走过布鲁克林大桥悼念梁杰财"><img src="media/yt-em50awY6m4A.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=em50awY6m4A" target="_blank" rel="noopener noreferrer">数千人走过布鲁克林大桥悼念梁杰财</a><span class="mby">PIX11 News</span></div></div><div class="mcard ig"><a class="thumb" href="https://www.instagram.com/p/DgnqohzS9_O/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="media/ig-www-instagram-com-p-DgnqohzS9-O.jpg" alt="" loading="lazy"></a><div class="minfo"><span class="mkind">帖子 · Instagram</span><span class="mcaption">欧阳靖：每个人都应该能平安回家。#我们都是Jacky</span><blockquote class="mquote">Everyone deserves to make it home. #WeAreJacky</blockquote><span class="mby">MC Jin @iammcjin · December 6, 2026</span><a class="mlink" href="https://www.instagram.com/p/DgnqohzS9_O/" target="_blank" rel="noopener noreferrer">在 Instagram 上查看</a></div></div><div class="mcard yt" data-yt="P4TBIrWL4mk"><a class="thumb" href="https://www.youtube.com/watch?v=P4TBIrWL4mk" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 数千人走过布鲁克林大桥，为地铁遇袭身亡者讨公道"><img src="media/yt-P4TBIrWL4mk.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=P4TBIrWL4mk" target="_blank" rel="noopener noreferrer">数千人走过布鲁克林大桥，为地铁遇袭身亡者讨公道</a><span class="mby">FOX 5 New York</span></div></div></div>
+          <p class="src">来源：<a href="https://pix11.com/news/local-news/thousands-march-across-brooklyn-bridge-in-memory-of-jacky-liang" target="_blank" rel="noopener noreferrer">PIX11</a>, <a href="https://abc30.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561/" target="_blank" rel="noopener noreferrer">ABC7</a></p>
+          <a class="btn ghost sm copy" href="#march-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="case" data-day="2026-12-05" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-05">12月5日</time><span class="title">死因裁定为他杀</span><span class="new" hidden>新</span><span class="tag">案件</span></summary>
+        <div class="body" id="homicide-ruling-d">
+          <p class="when">2026年12月5日</p>
+          <p>纽约市首席法医裁定此案为他杀，死因是头部钝器伤引起的并发症。地区检察官表示，目前尚无足够证据提出仇恨犯罪指控，调查人员仍在审查。</p>
+          <div class="media-list"><div class="mcard x"><div class="minfo"><span class="mkind">帖子 · X</span><span class="mcaption">ABC7记者专访布鲁克林地区检察官冈萨雷斯</span><blockquote class="mquote">CeFaan Kim sat down with Brooklyn District Attorney Eric Gonzalez for an exclusive interview after 42-year-old Jacky Jie Cai Liang died on Friday, nine days after the attack a vicious attack in Brooklyn. Gonzalez said prosecutors will seek upgraded charges against one of the…</blockquote><span class="mby">Eyewitness News @ABC7NY · December 5, 2026</span><a class="mlink" href="https://x.com/ABC7NY/status/2129004533250478283" target="_blank" rel="noopener noreferrer">在 X 上查看</a></div></div></div>
+          <p class="src">来源：<a href="https://www.bbc.com/news/articles/cj5y175vxe9ko" target="_blank" rel="noopener noreferrer">BBC</a>, <a href="https://abc30.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561/" target="_blank" rel="noopener noreferrer">ABC7</a></p>
+          <a class="btn ghost sm copy" href="#homicide-ruling-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="life" data-day="2026-12-04" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-04">12月4日</time><span class="title">梁杰财离世</span><span class="new" hidden>新</span><span class="tag">他的一生</span></summary>
+        <div class="body" id="passing-d">
+          <p class="when">2026年12月4日</p>
+          <p>在依靠生命维持系统九天后，梁杰财被宣布脑死亡。家人决定捐献他的器官，“让他继续帮助他人，传递生命”。</p>
+          
+          <p class="src">来源：<a href="https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/" target="_blank" rel="noopener noreferrer">CBS New York</a>, <a href="https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway" target="_blank" rel="noopener noreferrer">GoFundMe</a></p>
+          <a class="btn ghost sm copy" href="#passing-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="case" data-day="2026-12-04" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-04">12月4日</time><span class="title">首份起诉书：谋杀未遂</span><span class="new" hidden>新</span><span class="tag">案件</span></summary>
+        <div class="body" id="first-indictment-d">
+          <p class="when">2026年12月4日</p>
+          <p>同一天，大陪审团以二级谋杀未遂为首要罪名起诉17岁被告。地区检察官表示，法医报告完成后，检方将寻求谋杀罪指控。</p>
+          
+          <p class="src">来源：<a href="https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/" target="_blank" rel="noopener noreferrer">Brooklyn DA</a></p>
+          <a class="btn ghost sm copy" href="#first-indictment-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="officials" data-day="2026-12-04" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-04">12月4日</time><span class="title">市长探望家属</span><span class="new" hidden>新</span><span class="tag">官方</span></summary>
+        <div class="body" id="mayor-visit-d">
+          <p class="when">2026年12月4日</p>
+          <p>曼达尼市长到梁杰财家中探望，代表全市致以慰问。“许多纽约人深夜下班后搭地铁回家，就像梁杰财那天一样。他们应该能够毫无恐惧地踏上归途。”</p>
+          
+          <p class="src">来源：<a href="https://pix11.com/news/local-news/thousands-march-across-brooklyn-bridge-in-memory-of-jacky-liang" target="_blank" rel="noopener noreferrer">PIX11</a>, <a href="https://6abc.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561/" target="_blank" rel="noopener noreferrer">6abc</a></p>
+          <a class="btn ghost sm copy" href="#mayor-visit-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="case" data-day="2026-12-01" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-12-01">12月1日</time><span class="title">17岁少年被捕</span><span class="new" hidden>新</span><span class="tag">案件</span></summary>
+        <div class="body" id="second-arrest-d">
+          <p class="when">2026年12月1日</p>
+          <p>警方拘捕17岁少年，控以谋杀未遂和袭击罪。一名15岁女孩也被控袭击罪；官员称她参与了列车上的冲突，但没有参与站台上的殴打。</p>
+          <div class="media-list"><div class="mcard yt" data-yt="D7l3ruiGcCI"><a class="thumb" href="https://www.youtube.com/watch?v=D7l3ruiGcCI" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 15岁被告的母亲称女儿无辜，称是受害者先推倒她"><img src="media/yt-D7l3ruiGcCI.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=D7l3ruiGcCI" target="_blank" rel="noopener noreferrer">15岁被告的母亲称女儿无辜，称是受害者先推倒她</a><span class="mby">New York Post</span></div></div></div>
+          <p class="src">来源：<a href="https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/" target="_blank" rel="noopener noreferrer">CBS New York</a>, <a href="https://www.bbc.com/news/articles/cj5y175vxe9ko" target="_blank" rel="noopener noreferrer">BBC</a></p>
+          <a class="btn ghost sm copy" href="#second-arrest-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="case" data-day="2026-11-27" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-11-27">11月27日</time><span class="title">12岁男孩被捕</span><span class="new" hidden>新</span><span class="tag">案件</span></summary>
+        <div class="body" id="first-arrest-d">
+          <p class="when">2026年11月27日</p>
+          <p>警方逮捕一名12岁男孩，控以谋杀未遂和袭击罪。所有涉案未成年人均未公开姓名。</p>
+          
+          <p class="src">来源：<a href="https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/" target="_blank" rel="noopener noreferrer">CBS New York</a></p>
+          <a class="btn ghost sm copy" href="#first-arrest-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="life" data-day="2026-11-25" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2026-11-25">11月25日</time><span class="title">下班途中遇袭</span><span class="new" hidden>新</span><span class="tag">他的一生</span></summary>
+        <div class="body" id="attack-d">
+          <p class="when">2026年11月25日</p>
+          <p>感恩节前夜晚上约九点半，梁杰财从粤菜馆下班回家，在布鲁克林的D线地铁上与几名青少年发生冲突。冲突延续到汉密尔顿堡公园道站的站台，他在那里遭到殴打，头部受重伤。他接受了紧急开颅手术，并在迈蒙尼德医疗中心依靠生命维持系统维生。</p>
+          <div class="media-list"><div class="mcard art"><a class="thumb" href="https://www.bbc.com/news/videos/cwy7r14edlv7o" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="media/pg-www-bbc-com-news-videos-cwy7r14edlv7o.jpg" alt="" loading="lazy"></a><div class="minfo"><span class="mkind">文章 · bbc.com</span><a class="mtitle" href="https://www.bbc.com/news/videos/cwy7r14edlv7o" target="_blank" rel="noopener noreferrer">纽约地铁致命袭击事件经过</a></div></div></div>
+          <p class="src">来源：<a href="https://www.bbc.com/news/articles/cj5y175vxe9ko" target="_blank" rel="noopener noreferrer">BBC</a>, <a href="https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china" target="_blank" rel="noopener noreferrer">AP via PBS</a></p>
+          <a class="btn ghost sm copy" href="#attack-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+      <li class="ev past" data-cat="life" data-day="2022" data-added="2026-12-08T12:00:00-08:00">
+      <details>
+        <summary><span class="arrow" aria-hidden="true"></span><time datetime="2022">2022年</time><span class="title">来到纽约</span><span class="new" hidden>新</span><span class="tag">他的一生</span></summary>
+        <div class="body" id="arrival-d">
+          <p class="when">2022年</p>
+          <p>梁杰财离开广东恩平，来到纽约当厨师养家。他每天工作超过十一个小时，业余时间学习英语。</p>
+          <div class="media-list"><div class="mcard yt" data-yt="MrsRZ0f9q7w"><a class="thumb" href="https://www.youtube.com/shorts/MrsRZ0f9q7w" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 梁杰财的表弟发声：他一直在自学，准备成为美国公民"><img src="media/yt-MrsRZ0f9q7w.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/shorts/MrsRZ0f9q7w" target="_blank" rel="noopener noreferrer">梁杰财的表弟发声：他一直在自学，准备成为美国公民</a><span class="mby">FOX 5 New York</span></div></div></div>
+          <p class="src">来源：<a href="https://www.bbc.com/news/articles/cj5y175vxe9ko" target="_blank" rel="noopener noreferrer">BBC</a></p>
+          <a class="btn ghost sm copy" href="#arrival-d">本条链接</a>
+        </div>
+      </details>
+    </li>
+    </ol>
+    <p class="fine">司法程序仍在进行中，所有被告在被证明有罪之前均推定无罪。涉案未成年人均未公开姓名。日期以报道为准，每条均列出来源。</p>
+  </div></div>
+</section>
+
+<section id="case">
+  <div class="container">
+    <div class="eyebrow">案件</div>
+    <h2>司法程序进展</h2>
+    <p class="lead" style="margin-top:16px;max-width:36em">三名未成年人被捕。由于年龄不同，他们的案件由不同的法院审理。</p>
+    <div class="cases">
+      <div class="card case"><div class="eyebrow">17岁男孩</div><h3>布鲁克林最高法院青少年庭</h3><p>被控二级谋杀、过失杀人、谋杀未遂和袭击罪。二级谋杀罪最高可判25年至终身监禁。</p><div class="next">下次开庭：12月14日 · 提审，并聆讯是否留在成人法院审理</div></div>
+      <div class="card case"><div class="eyebrow">13岁男孩 · 案发时12岁</div><h3>家事法庭</h3><p>面临以二级谋杀为首的指控，已否认指控，目前仍被羁押。地区检察官表示，最高处罚约为18个月少年拘留。</p><div class="next">下次开庭：12月10日 · 家事法庭</div></div>
+      <div class="card case"><div class="eyebrow">15岁女孩</div><h3>家事法庭</h3><p>被控袭击罪。官员称她参与了列车上的冲突，但没有参与站台上的殴打。目前仍被羁押。</p><div class="next">下次开庭：12月10日 · 家事法庭</div></div>
+    </div>
+    <p class="fine">地区检察官表示，目前尚无足够证据提出仇恨犯罪指控。</p>
+  </div>
+</section>
+
+<section id="coverage" style="padding-top:0">
+  <div class="container">
+    <div class="eyebrow">报道</div>
+    <h2>视频与帖子</h2>
+    <p class="lead" style="margin-top:16px;max-width:36em">部分新闻报道和帖子。视频只有在点击播放后才会加载。</p>
+    <div class="cov">
+      <div class="mcard art"><a class="thumb" href="https://www.bbc.com/news/videos/cwy7r14edlv7o" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="media/pg-www-bbc-com-news-videos-cwy7r14edlv7o.jpg" alt="" loading="lazy"></a><div class="minfo"><span class="mwhen">2026年12月8日</span><span class="mkind">文章 · bbc.com</span><a class="mtitle" href="https://www.bbc.com/news/videos/cwy7r14edlv7o" target="_blank" rel="noopener noreferrer">纽约地铁致命袭击事件经过</a></div></div>
+      <div class="mcard yt" data-yt="KDlT455dMhI"><a class="thumb" href="https://www.youtube.com/watch?v=KDlT455dMhI" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 家属律师谈布鲁克林地铁袭击案中起诉未成年人的法律难题"><img src="media/yt-KDlT455dMhI.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mwhen">2026年12月7日</span><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=KDlT455dMhI" target="_blank" rel="noopener noreferrer">家属律师谈布鲁克林地铁袭击案中起诉未成年人的法律难题</a><span class="mby">FOX 5 New York</span></div></div>
+      <div class="mcard yt" data-yt="FP-FRZzVeMw"><a class="thumb" href="https://www.youtube.com/watch?v=FP-FRZzVeMw" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 华裔厨师遭殴打身亡，引发要求公义和地铁安全的抗议"><img src="media/yt-FP-FRZzVeMw.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mwhen">2026年12月7日</span><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=FP-FRZzVeMw" target="_blank" rel="noopener noreferrer">华裔厨师遭殴打身亡，引发要求公义和地铁安全的抗议</a><span class="mby">PBS NewsHour</span></div></div>
+      <div class="mcard yt" data-yt="ILgGqYWtW_w"><a class="thumb" href="https://www.youtube.com/watch?v=ILgGqYWtW_w" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 梁杰财之死引发悲痛与愤怒"><img src="media/yt-ILgGqYWtW_w.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mwhen">2026年12月7日</span><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=ILgGqYWtW_w" target="_blank" rel="noopener noreferrer">梁杰财之死引发悲痛与愤怒</a><span class="mby">South China Morning Post</span></div></div>
+      <div class="mcard ig"><a class="thumb" href="https://www.instagram.com/p/DgnqohzS9_O/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><img src="media/ig-www-instagram-com-p-DgnqohzS9-O.jpg" alt="" loading="lazy"></a><div class="minfo"><span class="mwhen">2026年12月6日</span><span class="mkind">帖子 · Instagram</span><span class="mcaption">欧阳靖：每个人都应该能平安回家。#我们都是Jacky</span><blockquote class="mquote">Everyone deserves to make it home. #WeAreJacky</blockquote><span class="mby">MC Jin @iammcjin · December 6, 2026</span><a class="mlink" href="https://www.instagram.com/p/DgnqohzS9_O/" target="_blank" rel="noopener noreferrer">在 Instagram 上查看</a></div></div>
+      <div class="mcard yt" data-yt="em50awY6m4A"><a class="thumb" href="https://www.youtube.com/watch?v=em50awY6m4A" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 数千人走过布鲁克林大桥悼念梁杰财"><img src="media/yt-em50awY6m4A.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mwhen">2026年12月5日</span><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=em50awY6m4A" target="_blank" rel="noopener noreferrer">数千人走过布鲁克林大桥悼念梁杰财</a><span class="mby">PIX11 News</span></div></div>
+      <div class="mcard yt" data-yt="P4TBIrWL4mk"><a class="thumb" href="https://www.youtube.com/watch?v=P4TBIrWL4mk" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 数千人走过布鲁克林大桥，为地铁遇袭身亡者讨公道"><img src="media/yt-P4TBIrWL4mk.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mwhen">2026年12月5日</span><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=P4TBIrWL4mk" target="_blank" rel="noopener noreferrer">数千人走过布鲁克林大桥，为地铁遇袭身亡者讨公道</a><span class="mby">FOX 5 New York</span></div></div>
+      <div class="mcard x"><div class="minfo"><span class="mwhen">2026年12月5日</span><span class="mkind">帖子 · X</span><span class="mcaption">ABC7记者专访布鲁克林地区检察官冈萨雷斯</span><blockquote class="mquote">CeFaan Kim sat down with Brooklyn District Attorney Eric Gonzalez for an exclusive interview after 42-year-old Jacky Jie Cai Liang died on Friday, nine days after the attack a vicious attack in Brooklyn. Gonzalez said prosecutors will seek upgraded charges against one of the…</blockquote><span class="mby">Eyewitness News @ABC7NY · December 5, 2026</span><a class="mlink" href="https://x.com/ABC7NY/status/2129004533250478283" target="_blank" rel="noopener noreferrer">在 X 上查看</a></div></div>
+      <div class="mcard yt" data-yt="D7l3ruiGcCI"><a class="thumb" href="https://www.youtube.com/watch?v=D7l3ruiGcCI" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 15岁被告的母亲称女儿无辜，称是受害者先推倒她"><img src="media/yt-D7l3ruiGcCI.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mwhen">2026年12月3日</span><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/watch?v=D7l3ruiGcCI" target="_blank" rel="noopener noreferrer">15岁被告的母亲称女儿无辜，称是受害者先推倒她</a><span class="mby">New York Post</span></div></div>
+      <div class="mcard yt" data-yt="MrsRZ0f9q7w"><a class="thumb" href="https://www.youtube.com/shorts/MrsRZ0f9q7w" target="_blank" rel="noopener noreferrer" aria-label="播放视频: 梁杰财的表弟发声：他一直在自学，准备成为美国公民"><img src="media/yt-MrsRZ0f9q7w.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true"></span></a><div class="minfo"><span class="mwhen">2026年12月1日</span><span class="mkind">视频 · YouTube</span><a class="mtitle" href="https://www.youtube.com/shorts/MrsRZ0f9q7w" target="_blank" rel="noopener noreferrer">梁杰财的表弟发声：他一直在自学，准备成为美国公民</a><span class="mby">FOX 5 New York</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="help" style="padding-top:0">
+  <div class="container">
+    <div class="help">
+      <div class="eyebrow">如何帮助</div>
+      <h2>支持梁杰财的家人</h2>
+      <p class="lead">他的表弟吴继明为杰财的妻子、儿子和母亲发起了筹款。</p>
+      <ul class="uses">
+        <li>医疗和住院费用</li>
+        <li>家人从中国赴美的签证和旅费</li>
+        <li>生活和护理开支</li>
+        <li>这场悲剧带来的其他费用</li>
+      </ul>
+      <a class="btn dark" href="https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway" target="_blank" rel="noopener noreferrer">在 GoFundMe 捐款</a>
+      <p class="small">如果无法捐款，转发他的故事也是一种帮助。请只通过官方链接捐款。</p>
+      <div class="petition">
+        <h3>联署请愿</h3>
+        <p>Change.org 上的一份社区请愿书，要求布鲁克林法院领导层独立审查法官对17岁被告案件的处理，并将案件改派给另一位法官。请愿由公众发起，并非家属发起，截至12月8日已超过10万人联署。</p>
+        <a class="btn ghost" href="https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge" target="_blank" rel="noopener noreferrer">在 Change.org 联署</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h4>永远怀念</h4>
+        <p style="font-size:14px;max-width:28em">梁杰财 · Jacky Jie Cai Liang。本页为非官方悼念页面，并非由家属运营。案件进展请以经核实的新闻和官方消息为准。</p>
+      </div>
+      <div>
+        <h4>本页内容</h4>
+        <ul><li><a href="#life">他的一生</a></li><li><a href="#timeline">时间线</a></li><li><a href="#case">案件</a></li><li><a href="#coverage">报道</a></li><li><a href="#help">如何帮助</a></li></ul>
+      </div>
+      <div>
+        <h4>官方来源</h4>
+        <ul><li><a href="https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/" target="_blank" rel="noopener noreferrer">布鲁克林地区检察官办公室</a></li><li><a href="https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway" target="_blank" rel="noopener noreferrer">家属筹款页面</a></li></ul>
+      </div>
+    </div>
+    <div class="colophon"><span>杰财，安息。</span><span class="visits" id="visits" hidden></span><span>最后更新：2026年12月8日</span></div>
+  </div>
+</footer>
+
+<script>
+window.I18N = Object.assign({"copy": "复制链接", "copied": "已复制链接", "inbar": "链接已在地址栏中", "upcoming": " · 即将发生", "fl_laid": "你今天已献花", "fl_one": "已为杰财献上 <b>1</b> 朵花", "fl_many": "已为杰财献上 <b>{n}</b> 朵花", "fl_na": "访客献花", "fl_err": "暂时无法连接献花计数，请稍后再试。", "visits_one": "本纪念页已有 1 次访问", "visits_many": "本纪念页已有 {n} 次访问", "th_to_light": "切换到浅色模式", "th_to_dark": "切换到深色模式", "locale": "zh-CN", "other": "en", "flower_key": "jacky-liang-memorial/flowers", "visit_key": "jacky-liang-memorial/visits"}, {date: (y, m, d) => `${y}年${m}月${d}日`});
+</script>
+<script>
+(() => {
+  const L = window.I18N;
+  const tl = document.querySelector('ol.tl');
+  const evs = [...tl.querySelectorAll('.ev')];
+  const strip = document.querySelector('.strip');
+
+  // ---- today line, past/upcoming (recomputed from the visitor's clock) ----
+  const pad = n => String(n).padStart(2, '0');
+  const now = new Date();
+  const today = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`;
+  const dayKey = d => d.length === 4 ? d + '-01-01' : d;
+  const todayRow = tl.querySelector('li.today');
+  let firstPast = null;
+  evs.forEach(li => {
+    const up = dayKey(li.dataset.day) > today;
+    li.classList.toggle('upcoming', up); li.classList.toggle('past', !up);
+    const w = li.querySelector('.when');
+    const base = w.textContent.endsWith(L.upcoming) ? w.textContent.slice(0, -L.upcoming.length) : w.textContent;
+    w.textContent = base + (up ? L.upcoming : '');
+    if (!up && !firstPast) firstPast = li;
+  });
+  tl.insertBefore(todayRow, firstPast);
+  todayRow.querySelector('.today-label').textContent = L.date(now.getFullYear(), now.getMonth() + 1, now.getDate());
+  todayRow.querySelector('.up-note').hidden = !tl.querySelector('.ev.upcoming');
+
+  const t0 = Date.parse(strip.dataset.start), t1 = Date.parse(strip.dataset.end), tt = Date.parse(today);
+  const pos = Math.max(0, Math.min(100, (tt - t0) / (t1 - t0) * 100)).toFixed(2) + '%';
+  strip.querySelectorAll('.tick, .lbl.t').forEach(el => el.style.left = pos);
+  strip.querySelectorAll('.sdot').forEach(a => {
+    const up = dayKey(a.dataset.day) > today;
+    a.classList.toggle('upcoming', up); a.classList.toggle('past', !up);
+  });
+
+  // ---- "New" since last visit (baseline is kept for the whole browser session) ----
+  try {
+    let base = sessionStorage.getItem('jl-baseline');
+    if (base === null) {
+      base = localStorage.getItem('jl-last-visit') || '';
+      sessionStorage.setItem('jl-baseline', base);
+    }
+    localStorage.setItem('jl-last-visit', new Date().toISOString());
+    if (base) evs.forEach(li => {
+      if (Date.parse(li.dataset.added) > Date.parse(base)) li.querySelector('.new').hidden = false;
+    });
+  } catch (e) {}
+
+  // ---- open + briefly highlight ----
+  const flash = li => { li.classList.remove('flash'); void li.offsetWidth; li.classList.add('flash'); };
+  const li_open = (li) => { li.querySelector('details').open = true; flash(li); };
+  const showAll = () => { document.getElementById('f-all').checked = true; };
+  const visible = li => getComputedStyle(li).display !== 'none';
+
+  strip.addEventListener('click', e => {
+    const a = e.target.closest('.sdot'); if (!a) return;
+    e.preventDefault();
+    let day = evs.filter(li => li.dataset.day === a.dataset.day);
+    if (!day.some(visible)) showAll();
+    day = day.filter(visible);
+    day.forEach(li_open);
+    day[0].scrollIntoView({block: 'start'});
+    history.replaceState(null, '', a.getAttribute('href'));
+  });
+
+  // ---- copy link ----
+  tl.querySelectorAll('.copy').forEach(a => {
+    a.textContent = L.copy;
+    a.addEventListener('click', async e => {
+      e.preventDefault();
+      const url = location.href.split('#')[0] + a.getAttribute('href');
+      try { await navigator.clipboard.writeText(url); a.textContent = L.copied; }
+      catch { history.replaceState(null, '', a.getAttribute('href')); a.textContent = L.inbar; }
+      setTimeout(() => a.textContent = L.copy, 2000);
+    });
+  });
+
+  // ---- arriving with a link ----
+  const openHash = () => {
+    const t = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    const li = t && t.closest('.ev'); if (!li) return;
+    if (!visible(li)) showAll();
+    li_open(li); li.scrollIntoView({block: 'start'});
+  };
+  openHash(); addEventListener('hashchange', openHash);
+})();
+</script>
+<script>
+(() => {
+  const L = window.I18N, root = document.documentElement;
+  const store = {
+    get: (k, s = localStorage) => { try { return s.getItem(k); } catch (e) { return null; } },
+    set: (k, v, s = localStorage) => { try { s.setItem(k, v); } catch (e) {} },
+  };
+  const fmt = n => new Intl.NumberFormat(L.locale).format(n);
+  const counter = (path, hit) => fetch(`https://abacus.jasoncameron.dev/${hit ? 'hit' : 'get'}/${path}`)
+    .then(r => r.status === 404 ? {value: 0} : r.json()).then(j => j.value);
+
+  // ---- language switch: remember the choice, keep the current anchor ----
+  const lang = document.getElementById('lang');
+  lang.addEventListener('click', e => {
+    store.set('jl-lang', L.other);
+    lang.href = lang.getAttribute('href').split('#')[0] + location.hash;
+  });
+
+  // ---- theme toggle (dark by default) ----
+  const tbtn = document.getElementById('theme');
+  const sync = () => tbtn.setAttribute('aria-label', root.dataset.theme === 'light' ? L.th_to_dark : L.th_to_light);
+  tbtn.hidden = false; sync();
+  tbtn.addEventListener('click', () => {
+    if (root.dataset.theme === 'light') delete root.dataset.theme; else root.dataset.theme = 'light';
+    store.set('jl-theme', root.dataset.theme || 'dark');
+    sync();
+  });
+
+  // ---- lay a flower: shared counter, one flower per visitor per day ----
+  const box = document.getElementById('flower'), btn = box.querySelector('button');
+  const label = box.querySelector('.flower-label'), out = box.querySelector('.flower-count');
+  const show = (n, bump) => {
+    out.innerHTML = (n === 1 ? L.fl_one : L.fl_many).replace('{n}', fmt(n));
+    if (bump) out.querySelector('b').classList.add('bump');
+  };
+  const d = new Date(), today = `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+  const markLaid = () => { btn.setAttribute('aria-pressed', 'true'); label.textContent = L.fl_laid; };
+  const animate = () => {
+    btn.classList.remove('bloom'); void btn.offsetWidth; btn.classList.add('bloom');
+    const icon = btn.querySelector('svg');
+    for (let i = 0; i < 3; i++) {
+      const f = icon.cloneNode(true);
+      f.classList.add('flower-float');
+      f.style.left = [14, 30, 0][i] + 'px'; f.style.animationDelay = (i * 0.12) + 's';
+      f.addEventListener('animationend', () => f.remove());
+      btn.appendChild(f);
+    }
+  };
+  box.hidden = false;
+  if (store.get('jl-flower-day') === today) markLaid();
+  counter(L.flower_key).then(n => show(n)).catch(() => out.textContent = L.fl_na);
+
+  btn.addEventListener('click', async () => {
+    if (btn.getAttribute('aria-pressed') === 'true' || btn.disabled) return;
+    btn.disabled = true;
+    animate();
+    try {
+      const n = await counter(L.flower_key, true);
+      store.set('jl-flower-day', today);
+      markLaid(); show(n, true);
+    } catch (e) {
+      out.textContent = L.fl_err;
+    } finally { btn.disabled = false; }
+  });
+
+  // ---- visit counter: one visit per browser session ----
+  const visits = document.getElementById('visits');
+  const first = !store.get('jl-visited', sessionStorage);
+  counter(L.visit_key, first).then(n => {
+    if (first) store.set('jl-visited', '1', sessionStorage);
+    visits.textContent = (n === 1 ? L.visits_one : L.visits_many).replace('{n}', fmt(n));
+    visits.hidden = false;
+  }).catch(() => {});
+
+  // ---- YouTube: load the player only when someone presses play ----
+  document.addEventListener('click', e => {
+    const a = e.target.closest('.mcard.yt .thumb'); if (!a) return;
+    e.preventDefault();
+    const card = a.closest('.mcard'), id = card.dataset.yt;
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+    f.title = card.querySelector('.mtitle').textContent;
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.allowFullscreen = true;
+    a.replaceWith(Object.assign(document.createElement('div'), {className: 'thumb'}));
+    card.querySelector('.thumb').appendChild(f);
+    card.classList.add('playing');
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="{{t:html_lang}}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{t:title}}</title>
+<meta name="description" content="{{t:desc}}">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="zh-CN" href="zh.html">
+<script>
+try{
+  if(localStorage.getItem('jl-theme')==='light')document.documentElement.dataset.theme='light';
+  var pref=localStorage.getItem('jl-lang');
+  if(pref&&pref!=='{{LANG}}')location.replace('{{OTHER_PAGE}}'+location.hash);
+}catch(e){}
+</script>
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a class="wordmark" href="#top">{{t:wm_main}}<span>{{t:wm_sub}}</span></a>
+    <ul class="navlinks">
+      <li><a href="#life">{{t:nav_life}}</a></li>
+      <li><a href="#timeline">{{t:nav_timeline}}</a></li>
+      <li><a href="#case">{{t:nav_case}}</a></li>
+      <li><a href="#coverage">{{t:nav_coverage}}</a></li>
+    </ul>
+    <div class="navright">
+      <a class="btn ghost lang" id="lang" href="{{OTHER_PAGE}}" hreflang="{{t:other_hreflang}}" lang="{{t:other_hreflang}}" aria-label="{{t:lang_aria}}">{{t:lang_label}}</a>
+      <button class="theme" id="theme" type="button" aria-label="{{t:th_to_light}}" hidden>
+        <svg class="moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+        <svg class="sun" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.3"/><path d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+      </button>
+      <a class="btn dark sm" href="#help">{{t:nav_help}}</a>
+      <details class="menu">
+        <summary aria-label="{{t:menu}}"><svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 1h16M0 6h16M0 11h16" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+        <ul>
+          <li><a href="#life">{{t:nav_life}}</a></li>
+          <li><a href="#timeline">{{t:nav_timeline}}</a></li>
+          <li><a href="#case">{{t:nav_case}}</a></li>
+          <li><a href="#coverage">{{t:nav_coverage}}</a></li>
+          <li><a href="#help">{{t:nav_help}}</a></li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="container">
+    <div class="eyebrow">{{t:in_memoriam}}</div>
+    <div class="portrait">
+      <img src="portrait.jpg" alt="{{t:portrait_alt}}" onerror="this.parentNode.innerHTML='<span class=&quot;ph&quot;>梁</span>'">
+    </div>
+    <h1>{{t:h1}}</h1>
+    <div class="subname {{t:subname_class}}">{{t:subname}}</div>
+    <div class="dates">{{t:dates}}</div>
+    <div class="flower" id="flower" hidden>
+      <button class="flower-btn" type="button" aria-pressed="false">{{FLOWER_SVG}}<span class="flower-label">{{t:flower}}</span></button>
+      <div class="flower-count" aria-live="polite"></div>
+    </div>
+    <p class="lead">{{t:hero_lead}}</p>
+    <div class="ctas">
+      <a class="btn dark" href="#help">{{t:cta_support}}</a>
+      <a class="btn ghost" href="#timeline">{{t:cta_timeline}}</a>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="stats">
+    <div class="stat"><b>{{t:stat1_v}}</b><span>{{t:stat1_l}}</span></div>
+    <div class="stat"><b>{{t:stat2_v}}</b><span>{{t:stat2_l}}</span></div>
+    <div class="stat"><b>{{t:stat3_v}}</b><span>{{t:stat3_l}}</span></div>
+    <div class="stat"><b>{{t:stat4_v}}</b><span>{{t:stat4_l}}</span></div>
+  </div>
+</div>
+
+<section id="life">
+  <div class="container life">
+    <div class="text">
+      <div class="eyebrow">{{t:life_eyebrow}}</div>
+      <h2>{{t:life_h2}}</h2>
+      <p class="lead" style="margin-top:20px">{{t:life_lead}}</p>
+      <p>{{t:life_p1}}</p>
+      <blockquote>{{t:life_quote}}</blockquote>
+      <p>{{t:life_p2}}</p>
+    </div>
+    <div class="card">
+      <dl class="facts">
+        <div><dt>{{t:f_home}}</dt><dd>{{t:f_home_v}}</dd></div>
+        <div><dt>{{t:f_job}}</dt><dd>{{t:f_job_v}}</dd></div>
+        <div><dt>{{t:f_city}}</dt><dd>{{t:f_city_v}}</dd></div>
+        <div><dt>{{t:f_family}}</dt><dd>{{t:f_family_v}}</dd></div>
+        <div><dt>{{t:f_passed}}</dt><dd>{{t:f_passed_v}}</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="container"><div class="narrow">
+    <div class="tl-head">
+      <div class="eyebrow">{{t:tl_eyebrow}}</div>
+      <h2>{{t:tl_h2}}</h2>
+      <p class="lead" style="margin-top:16px">{{t:tl_lead}}</p>
+    </div>
+
+    {{RADIOS}}
+    <div class="chips" role="group" aria-label="{{t:chips_aria}}">
+      {{CHIPS}}
+    </div>
+
+    <div class="strip" aria-label="{{t:strip_aria}}" data-start="{{STRIP_START}}" data-end="{{STRIP_END}}">
+      <span class="brk" aria-hidden="true">⋯</span>
+      <div class="track"></div>
+      <div class="zone">
+        {{DOTS}}
+        <span class="tick" style="left:{{TODAY_POS}}%" aria-hidden="true"></span>
+        <span class="lbl t" style="left:{{TODAY_POS}}%">{{t:today}}</span>
+      </div>
+      <span class="lbl y">{{YEAR_LABEL}}</span>
+      <span class="lbl e">{{END_LABEL}}</span>
+    </div>
+
+    <ol class="tl">
+      {{ROWS}}
+    </ol>
+    <p class="fine">{{t:tl_fine}}</p>
+  </div></div>
+</section>
+
+<section id="case">
+  <div class="container">
+    <div class="eyebrow">{{t:case_eyebrow}}</div>
+    <h2>{{t:case_h2}}</h2>
+    <p class="lead" style="margin-top:16px;max-width:36em">{{t:case_lead}}</p>
+    <div class="cases">
+      <div class="card case"><div class="eyebrow">{{t:c1_who}}</div><h3>{{t:c1_court}}</h3><p>{{t:c1_text}}</p><div class="next">{{t:c1_next}}</div></div>
+      <div class="card case"><div class="eyebrow">{{t:c2_who}}</div><h3>{{t:c2_court}}</h3><p>{{t:c2_text}}</p><div class="next">{{t:c2_next}}</div></div>
+      <div class="card case"><div class="eyebrow">{{t:c3_who}}</div><h3>{{t:c3_court}}</h3><p>{{t:c3_text}}</p><div class="next">{{t:c3_next}}</div></div>
+    </div>
+    <p class="fine">{{t:case_fine}}</p>
+  </div>
+</section>
+
+<section id="coverage" style="padding-top:0">
+  <div class="container">
+    <div class="eyebrow">{{t:cov_eyebrow}}</div>
+    <h2>{{t:cov_h2}}</h2>
+    <p class="lead" style="margin-top:16px;max-width:36em">{{t:cov_lead}}</p>
+    <div class="cov">
+      {{COVERAGE}}
+    </div>
+  </div>
+</section>
+
+<section id="help" style="padding-top:0">
+  <div class="container">
+    <div class="help">
+      <div class="eyebrow">{{t:help_eyebrow}}</div>
+      <h2>{{t:help_h2}}</h2>
+      <p class="lead">{{t:help_lead}}</p>
+      <ul class="uses">
+        <li>{{t:use1}}</li>
+        <li>{{t:use2}}</li>
+        <li>{{t:use3}}</li>
+        <li>{{t:use4}}</li>
+      </ul>
+      <a class="btn dark" href="{{GOFUNDME}}" target="_blank" rel="noopener noreferrer">{{t:donate}}</a>
+      <p class="small">{{t:help_small}}</p>
+      <div class="petition">
+        <h3>{{t:pet_h}}</h3>
+        <p>{{t:pet_text}}</p>
+        <a class="btn ghost" href="https://www.change.org/p/justice-for-jie-cai-liang-request-a-different-presiding-judge" target="_blank" rel="noopener noreferrer">{{t:pet_btn}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h4>{{t:ft_memory}}</h4>
+        <p style="font-size:14px;max-width:28em">{{t:ft_text}}</p>
+      </div>
+      <div>
+        <h4>{{t:ft_page}}</h4>
+        <ul><li><a href="#life">{{t:nav_life}}</a></li><li><a href="#timeline">{{t:nav_timeline}}</a></li><li><a href="#case">{{t:nav_case}}</a></li><li><a href="#coverage">{{t:nav_coverage}}</a></li><li><a href="#help">{{t:nav_help}}</a></li></ul>
+      </div>
+      <div>
+        <h4>{{t:ft_official}}</h4>
+        <ul><li><a href="https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/" target="_blank" rel="noopener noreferrer">{{t:ft_da}}</a></li><li><a href="{{GOFUNDME}}" target="_blank" rel="noopener noreferrer">{{t:ft_fund}}</a></li></ul>
+      </div>
+    </div>
+    <div class="colophon"><span>{{t:ft_rip}}</span><span class="visits" id="visits" hidden></span><span>{{t:ft_updated}}</span></div>
+  </div>
+</footer>
+
+<script>
+window.I18N = {{I18N}};
+</script>
+<script>
+{{TIMELINE_JS}}
+</script>
+<script>
+{{SITE_JS}}
+</script>
+</body>
+</html>
