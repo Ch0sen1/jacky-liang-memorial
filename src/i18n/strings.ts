@@ -107,12 +107,12 @@ export const strings = {
     zh: "岁的人生",
   },
   stat2_v: {
-    en: "11 hrs",
-    zh: "11小时",
+    en: "6+",
+    zh: "6+",
   },
   stat2_l: {
-    en: "A day in the kitchen",
-    zh: "每天在厨房工作",
+    en: "Gatherings held as of Dec 8",
+    zh: "场已举行的悼念与集会，截至12月8日",
   },
   stat3_v: {
     en: "$8M+",

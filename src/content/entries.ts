@@ -1,9 +1,33 @@
 // Content data. Edit freely; `npm run check` validates types and translations.
-import { GOFUNDME_URL } from "../config";
+import { GOFUNDME_URL, PETITION_URL } from "../config";
 import type { Entry } from "./types";
 
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
+  {
+    id: "national-jacky-liang-day",
+    date: "2026-12-12",
+    category: "community",
+    added: "2026-12-08T21:00:00-08:00",
+    title: {
+      en: "Upcoming: National Jacky Liang Day rallies",
+      zh: "预告：全美梁杰财纪念日集会",
+    },
+    body: {
+      en: "United Chinese Americans and local groups call for peaceful rallies and memorials on Saturday, December 12, in cities across the United States. Organizers have named the day National Jacky Liang Day. Reported lists range from 17 cities to about 40 as more events are added; the current count is on the organizers’ pages.",
+      zh: "美国华人联盟（UCA）及各地社团号召12月12日（周六）在全美多座城市举行和平集会和悼念活动，并将这一天称为“全美梁杰财纪念日”。公开名单从17城到约40城不等，随着活动增加仍在变化，请以主办方页面为准。",
+    },
+    sources: [
+      {
+        name: "United Chinese Americans",
+        url: "https://ucausa.org/national-rally",
+      },
+      {
+        name: "GSM Global",
+        url: "https://gsmglobalnews.com/article/d20261207-sfliangrally1.html",
+      },
+    ],
+  },
   {
     id: "arraignment",
     date: "2026-12-14",
@@ -73,6 +97,37 @@ export const ENTRIES: Entry[] = [
     ],
   },
   {
+    id: "house-moment-of-silence",
+    date: "2026-12-08",
+    category: "officials",
+    added: "2026-12-08T21:00:00-08:00",
+    title: {
+      en: "U.S. House holds a moment of silence",
+      zh: "美国众议院为梁杰财默哀",
+    },
+    body: {
+      en: "Rep. Grace Meng, chair of the Congressional Asian Pacific American Caucus, leads a bipartisan moment of silence for Jacky on the House floor. The chairs of the Asian, Black and Hispanic caucuses issue a joint statement calling for justice and rejecting attempts to divide communities.",
+      zh: "国会亚太裔美国人核心小组主席孟昭文在众议院议事厅主持跨党派默哀，悼念梁杰财。亚裔、非裔和拉丁裔国会核心小组主席发表联合声明，呼吁伸张正义，并反对分化各族裔社区。",
+    },
+    sources: [
+      {
+        name: "CAPAC",
+        url: "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+      },
+      {
+        name: "CNN",
+        url: "https://www.cnn.com/2026/12/08/politics/video/liang-jie-cai-jacky-chef-subway-attack-silence-vrtc",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.youtube.com/watch?v=06-zzBf0354",
+        date: "2026-12-08",
+        titleZh: "C-SPAN：众议院为梁杰财默哀",
+      },
+    ],
+  },
+  {
     id: "fundraiser-8m",
     date: "2026-12-08",
     category: "community",
@@ -130,8 +185,8 @@ export const ENTRIES: Entry[] = [
       zh: "最年幼的被告在家事法庭面临谋杀指控",
     },
     body: {
-      en: "The boy, who was 12 at the time of the attack and turned 13 on December 3, is charged in Family Court with a top count of second-degree murder and enters a denial through his lawyer. The judge keeps him and the 15-year-old girl in custody. According to the District Attorney, the maximum in Family Court is about 18 months in juvenile detention.",
-      zh: "这名男孩案发时12岁，12月3日满13岁。他在家事法庭被控以二级谋杀为首的罪名，并通过律师否认指控。法官裁定他和15岁女孩继续羁押。据地区检察官说，家事法庭的最高处罚约为18个月少年拘留。",
+      en: "The boy, who was 12 at the time of the attack and turned 13 on December 3, is charged in Family Court with a top count of second-degree murder and enters a denial through his lawyer. The judge denies the city’s request to move him to a secure facility, so he stays in non-secure ACS custody. A first placement is capped at about 18 months, but ACS can ask each year to keep him until age 21. The 15-year-old girl’s charges are reduced to attempted assault, theft of services and menacing; police say she took part in the confrontation on the train but not the beating on the platform. The judge denies her lawyer’s request to release her to her mother. Both are due back on December 10. An indictment or petition is an accusation, not proof of guilt.",
+      zh: "这名男孩案发时12岁，12月3日满13岁。他在家事法庭被控以二级谋杀为首的罪名，并通过律师否认指控。法官驳回市府将他转至封闭式羁押的请求，他继续由儿童服务局（ACS）非封闭式看管。首次安置上限约为18个月，但ACS可逐年申请，直至其年满21岁。15岁女孩的指控降为企图袭击、逃票（盗用服务）和恐吓；警方称她参与了列车上的冲突，但没有参与站台上的殴打。法官驳回律师要求将她交由母亲看管的申请。两人定于12月10日再出庭。起诉或呈请只是指控，并不代表有罪。",
     },
     sources: [
       {
@@ -139,8 +194,12 @@ export const ENTRIES: Entry[] = [
         url: "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
       },
       {
-        name: "The Straits Times / AP",
-        url: "https://www.straitstimes.com/world/united-states/17-year-old-boy-indicted-on-murder-charges-in-the-chinese-chefs-new-york-subway-beating-death",
+        name: "CBS New York",
+        url: "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+      },
+      {
+        name: "TIME",
+        url: "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
       },
     ],
     media: [
@@ -168,6 +227,54 @@ export const ENTRIES: Entry[] = [
       {
         name: "AP via PBS",
         url: "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china",
+      },
+    ],
+  },
+  {
+    id: "federal-review-request",
+    date: "2026-12-07",
+    category: "officials",
+    added: "2026-12-08T21:00:00-08:00",
+    title: {
+      en: "Congresswoman asks for a federal investigation",
+      zh: "国会议员要求联邦调查",
+    },
+    body: {
+      en: "Rep. Nicole Malliotakis writes to U.S. Attorney Joseph Nocella Jr. asking federal prosecutors to examine whether federal charges, including hate-crime or mass-transit violence charges, are warranted. No federal investigation has been announced.",
+      zh: "联邦众议员马利奥塔基斯（Nicole Malliotakis）致信联邦检察官诺塞拉（Joseph Nocella Jr.），要求联邦检方审查是否应以仇恨犯罪或公共交通暴力等联邦罪名起诉。联邦方面尚未宣布任何调查。",
+    },
+    sources: [
+      {
+        name: "Rep. Malliotakis",
+        url: "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+      },
+      {
+        name: "TIME",
+        url: "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
+      },
+    ],
+  },
+  {
+    id: "trump-remarks",
+    date: "2026-12-07",
+    category: "officials",
+    added: "2026-12-08T21:00:00-08:00",
+    title: {
+      en: "Trump calls for a harsher penalty and offers federal help",
+      zh: "特朗普呼吁加重惩罚并表示愿提供联邦协助",
+    },
+    body: {
+      en: "President Trump says the youngest suspect “should pay a much bigger price.” On Truth Social he says his administration stands ready to help New York City fight crime. Mayor Mamdani does not respond publicly to the offer.",
+      zh: "特朗普总统表示，年龄最小的嫌疑人“应付出大得多的代价”。他在Truth Social上称，联邦政府随时准备协助纽约市打击犯罪。马姆达尼市长未公开回应这一提议。",
+    },
+    sources: [
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+      },
+      {
+        name: "TIME",
+        url: "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
       },
     ],
   },
@@ -217,8 +324,8 @@ export const ENTRIES: Entry[] = [
       zh: "家属签证获批",
     },
     body: {
-      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed.",
-      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。",
+      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed. The next day the family, through its attorney, says: “We are grateful to the mayor and president and thank them for allowing Jacky’s family to be together.”",
+      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。次日，家属通过律师表示：“我们感谢市长和总统，让杰财的家人能够团聚。”",
     },
     sources: [
       {
@@ -228,6 +335,34 @@ export const ENTRIES: Entry[] = [
       {
         name: "FOX 5 New York",
         url: "https://www.fox5ny.com/news/murder-charges-expected-fatal-brooklyn-subway-beating-trump-grants-visas-victims-family",
+      },
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+      },
+    ],
+  },
+  {
+    id: "judge-petition",
+    date: "2026-12-06",
+    category: "community",
+    added: "2026-12-08T21:00:00-08:00",
+    title: {
+      en: "Petition asks for a different judge",
+      zh: "请愿要求更换主审法官",
+    },
+    body: {
+      en: "A Change.org petition started by Lingfang Wang asks court leaders to review Justice Craig Walker’s handling of the case and assign another judge. It says it is asking for fair proceedings, not a set outcome. It is a public petition, not from the family.",
+      zh: "王凌芳在Change.org发起请愿，要求法院管理层独立审查沃克法官对本案的处理，并将案件改派其他法官。请愿书表示，诉求是公正的程序，而不是预设的判决结果。这是公众请愿，并非由家属发起。",
+    },
+    sources: [
+      {
+        name: "Change.org",
+        url: PETITION_URL,
+      },
+      {
+        name: "Fox News",
+        url: "https://www.foxnews.com/us/judge-faces-mounting-calls-step-reportedly-comforting-teen-suspect-fatal-jacky-liang-beating",
       },
     ],
   },
@@ -241,8 +376,8 @@ export const ENTRIES: Entry[] = [
       zh: "数千人走过布鲁克林大桥",
     },
     body: {
-      en: "A rally at Cadman Plaza becomes a march across the Brooklyn Bridge to City Hall, with a moment of silence for Jacky. His cousin’s statement reads: “We do not want hatred. We do not want revenge. We want love. We want justice. And we want every ordinary person to have the right to return home safely.”",
-      zh: "集会从卡德曼广场开始，人们走过布鲁克林大桥前往市政厅，并为梁杰财默哀。他的表弟在声明中说：“我们不要仇恨，不要报复。我们要的是爱，是公义。我们希望每一个普通人都能平安回家。”",
+      en: "A rally at Cadman Plaza becomes a march across the Brooklyn Bridge to City Hall, with a moment of silence for Jacky. His cousin’s statement reads: “We do not want hatred. We do not want revenge. We want love. We want justice. And we want every ordinary person to have the right to return home safely.” The same day, more than 50 people hold a candlelight vigil on the steps of San Francisco City Hall, and a cousin speaks at a rally in Chicago’s Chinatown.",
+      zh: "集会从卡德曼广场开始，人们走过布鲁克林大桥前往市政厅，并为梁杰财默哀。他的表弟在声明中说：“我们不要仇恨，不要报复。我们要的是爱，是公义。我们希望每一个普通人都能平安回家。”同一天，50多人在旧金山市政厅台阶上举行烛光悼念；芝加哥华埠的集会上，梁杰财的一位表亲发言呼吁伸张正义。",
     },
     sources: [
       {
@@ -252,6 +387,14 @@ export const ENTRIES: Entry[] = [
       {
         name: "ABC7",
         url: "https://abc30.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561/",
+      },
+      {
+        name: "San Francisco Chronicle",
+        url: "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php",
+      },
+      {
+        name: "ABC7 Chicago",
+        url: "https://abc7chicago.com/post/cousin-chef-jacky-jie-cai-liang-victim-deadly-new-york-city-subway-attack-speaks-chicagos-chinatown/20123155/",
       },
     ],
     media: [
@@ -381,8 +524,8 @@ export const ENTRIES: Entry[] = [
       zh: "17岁少年被捕",
     },
     body: {
-      en: "Police take the 17-year-old into custody and charge him with attempted murder and assault. A 15-year-old girl is also charged with assault; officials say she was involved on the train but not on the platform.",
-      zh: "警方拘捕17岁少年，控以谋杀未遂和袭击罪。一名15岁女孩也被控袭击罪；官员称她参与了列车上的冲突，但没有参与站台上的殴打。",
+      en: "Police take the 17-year-old into custody and charge him with attempted murder and assault. He is arraigned that night in Criminal Court.",
+      zh: "警方拘捕17岁少年，控以谋杀未遂和袭击罪。当晚他在刑事法院接受提审。",
     },
     sources: [
       {
@@ -394,11 +537,59 @@ export const ENTRIES: Entry[] = [
         url: "https://www.bbc.com/news/articles/cj5y175vxe9ko",
       },
     ],
+  },
+  {
+    id: "girl-surrender",
+    date: "2026-12-02",
+    category: "case",
+    added: "2026-12-08T21:00:00-08:00",
+    title: {
+      en: "15-year-old surrenders",
+      zh: "15岁少女自首",
+    },
+    body: {
+      en: "A 15-year-old girl surrenders to police. She is first charged with attempted murder, gang assault and assault. Officials later say she was involved on the train but not in the beating on the platform; those charges are later reduced (see December 7).",
+      zh: "一名15岁女孩向警方自首。她最初被控谋杀未遂、结伙袭击和袭击罪。官员后来称她参与了列车上的冲突，但没有参与站台上的殴打；这些指控随后被降级（见12月7日）。",
+    },
+    sources: [
+      {
+        name: "New York Post",
+        url: "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/",
+      },
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+      },
+    ],
     media: [
       {
         url: "https://www.youtube.com/watch?v=D7l3ruiGcCI",
         date: "2026-12-03",
         titleZh: "15岁被告的母亲称女儿无辜，称是受害者先推倒她",
+      },
+    ],
+  },
+  {
+    id: "judge-just-charges",
+    date: "2026-12-02",
+    category: "case",
+    added: "2026-12-08T21:00:00-08:00",
+    title: {
+      en: "Judge’s “just charges” remark to the 17-year-old",
+      zh: "法官称“只是指控”引发争议",
+    },
+    body: {
+      en: "At a Youth Part appearance, Supreme Court Justice Craig Walker sends the 17-year-old to juvenile detention. He tells him the allegations are “very serious charges but again, they are just charges,” and urges him to use the programs in detention. The remarks later draw wide public criticism. Defendants are presumed innocent.",
+      zh: "在青少年法庭（Youth Part）出庭时，州最高法院法官克雷格·沃克下令将17岁被告羁押于少年拘留所。他对被告说，这些“是非常严重的指控，但它们只是指控”，并劝他利用拘留所内的课程。这番话后来引发广泛批评。被告在定罪前应被推定无罪。",
+    },
+    sources: [
+      {
+        name: "New York Post",
+        url: "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/",
+      },
+      {
+        name: "Fox News",
+        url: "https://www.foxnews.com/us/judge-faces-mounting-calls-step-reportedly-comforting-teen-suspect-fatal-jacky-liang-beating",
       },
     ],
   },
