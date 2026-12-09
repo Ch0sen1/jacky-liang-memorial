@@ -202,10 +202,6 @@ export const strings = {
     en: "What happened, and what follows",
     zh: "事件经过与后续",
   },
-  tl_lead: {
-    en: "Newest first. Open an entry for details and sources, or tap a day on the strip to jump to it.",
-    zh: "最新的在最上面。展开条目可查看详情和来源，也可以点击日期条上的圆点跳到当天。",
-  },
   chips_aria: {
     en: "Show category",
     zh: "按类别显示",
