@@ -298,6 +298,14 @@ export const strings = {
     en: "Selected news reports and posts. Videos play here only when you press play.",
     zh: "部分新闻报道和帖子。视频只有在点击播放后才会加载。",
   },
+  cov_voices: {
+    en: "Actors, athletes and artists · {n} posts",
+    zh: "演员、运动员与艺术家 · {n} 则",
+  },
+  cov_voices_lead: {
+    en: "Jacky's death reached people far beyond New York. These posts link back to the originals.",
+    zh: "梁杰财的离世，触动了许多纽约以外的人。以下帖子均链接到原文。",
+  },
   case_more: {
     en: "More on this case",
     zh: "更多案情",

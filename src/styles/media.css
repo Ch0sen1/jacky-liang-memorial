@@ -131,6 +131,54 @@
   color: var(--muted);
 }
 
+/* Posts by actors, athletes and artists: folded away under the new reports. */
+.cov-voices {
+  margin-top: 36px;
+  border-top: 1px solid var(--line);
+  padding-top: 4px;
+}
+.cov-voices > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--cream);
+  font-size: 14px;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+}
+.cov-voices > summary::-webkit-details-marker {
+  display: none;
+}
+.cov-voices > summary:hover {
+  background: var(--ink-04);
+}
+.cov-voices > summary:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.cov-voices-lead {
+  margin-top: 16px;
+  max-width: 36em;
+  font-size: 14px;
+  color: var(--muted);
+}
+.cov-voices .cov {
+  margin-top: 16px;
+}
+/* Some captions run past a thousand characters; five lines is what fits a card. */
+.cov-voices .mquote {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
+  overflow: hidden;
+}
+
 @media (min-width: 640px) {
   .cov {
     grid-template-columns: 1fr 1fr;

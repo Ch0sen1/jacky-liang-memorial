@@ -10,6 +10,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { ENTRIES } from "../src/content/entries";
+import { VOICE_POSTS } from "../src/content/voices";
 import { fallbackInfo, kindOf, slug, youtubeId, type MediaCache, type MediaInfo } from "../src/lib/media";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -99,7 +100,11 @@ async function fetchInstagram(url: string): Promise<MediaInfo> {
   return {
     kind: "instagram",
     url,
-    title: caption.trim().replace(/^["“]|["”]$/g, ""),
+    // Captions often use a line holding only a dot as a spacer; it reads as noise here.
+    title: caption
+      .trim()
+      .replace(/^["“]|["”]$/g, "")
+      .replace(/\n\s*[.·]\s*(?=\n)/g, ""),
     author: author.trim(),
     handle: meta?.[1] ?? "",
     posted: meta?.[2] ?? "",
@@ -123,7 +128,9 @@ async function main(): Promise<void> {
   const cache: MediaCache = existsSync(CACHE_FILE)
     ? (JSON.parse(await readFile(CACHE_FILE, "utf8")) as MediaCache)
     : {};
-  const urls = [...new Set(ENTRIES.flatMap((e) => e.media ?? []).map((m) => m.url))];
+  const urls = [
+    ...new Set([...ENTRIES.flatMap((e) => e.media ?? []).map((m) => m.url), ...VOICE_POSTS.map((m) => m.url)]),
+  ];
   let changed = 0;
   let failed = 0;
 

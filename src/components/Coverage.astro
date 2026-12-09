@@ -1,5 +1,5 @@
 ---
-import { coverageList } from "../content/media";
+import { coverageList, voiceList } from "../content/media";
 import type { Entry } from "../content/types";
 import { useTranslations, type Lang } from "../i18n";
 import MediaCard from "./MediaCard.astro";
@@ -12,6 +12,8 @@ interface Props {
 const { entries, lang } = Astro.props;
 const tr = useTranslations(lang);
 const items = coverageList(entries);
+const voices = voiceList();
+const withCount = (template: string, n: number) => template.replace("{n}", String(n));
 ---
 
 <section id="coverage" style="padding-top:0">
@@ -26,5 +28,18 @@ const items = coverageList(entries);
         <MediaCard item={item} lang={lang} coverage />
       ))}
     </div>
+
+    <details class="cov-voices">
+      <summary>
+        <span class="arrow" aria-hidden="true"></span>
+        <span>{withCount(tr("cov_voices"), voices.length)}</span>
+      </summary>
+      <p class="cov-voices-lead">{tr("cov_voices_lead")}</p>
+      <div class="cov">
+        {voices.map((item) => (
+          <MediaCard item={item} lang={lang} coverage />
+        ))}
+      </div>
+    </details>
   </div>
 </section>

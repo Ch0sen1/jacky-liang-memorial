@@ -2,6 +2,7 @@ import { dayKey } from "../lib/dates";
 import { fallbackInfo, type MediaCache, type MediaInfo } from "../lib/media";
 import cache from "./media-cache.json";
 import type { Entry, MediaRef } from "./types";
+import { VOICE_POSTS } from "./voices";
 
 const previews = cache as MediaCache;
 
@@ -16,3 +17,6 @@ export function coverageList(entries: readonly Entry[]): MediaRef[] {
     .sort((a, b) => dayKey(b.date).localeCompare(dayKey(a.date)))
     .filter((m) => !seen.has(m.url) && Boolean(seen.add(m.url)));
 }
+
+/** Posts by actors, athletes and artists, in the curated order of `voices.ts`. */
+export const voiceList = (): readonly MediaRef[] => VOICE_POSTS;
