@@ -62,6 +62,8 @@ legacy/                  the previous Python generator, kept for reference
 
 ## Contributing
 
+Source: **https://github.com/Ch0sen1/jacky-liang-memorial**
+
 Issues and pull requests are welcome — corrections especially. Read `CONTRIBUTING.md`: the
 editorial rules there (a source for every claim, no minor named or pictured, bilingual parity,
 works without JavaScript) are enforced in review, and CI runs `npm run verify` on every pull
