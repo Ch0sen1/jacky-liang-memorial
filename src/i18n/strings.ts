@@ -339,8 +339,8 @@ export const strings = {
     zh: "家事法庭",
   },
   c2_text: {
-    en: "Faces a petition with a top count of second-degree murder and has entered a denial. Remains in custody. The District Attorney says the maximum is about 18 months in juvenile detention.",
-    zh: "面临以二级谋杀为首的指控，已否认指控，目前仍被羁押。地区检察官表示，最高处罚约为18个月少年拘留。",
+    en: "Faces a petition with a top count of second-degree murder and has entered a denial. The judge kept him in non-secure ACS custody, not a locked facility. A first placement is capped at about 18 months, but ACS can ask each year to keep him until age 21.",
+    zh: "面临以二级谋杀为首的指控，已否认指控。法官未将他转至封闭式羁押，他继续由儿童服务局（ACS）非封闭式看管。首次安置上限约为18个月，但ACS可逐年申请，直至其年满21岁。",
   },
   c2_next: {
     en: "Next: Dec 10 · Family Court",
@@ -355,16 +355,16 @@ export const strings = {
     zh: "家事法庭",
   },
   c3_text: {
-    en: "Charged with assault. Officials said she was involved on the train but not on the platform. Remains in custody.",
-    zh: "被控袭击罪。官员称她参与了列车上的冲突，但没有参与站台上的殴打。目前仍被羁押。",
+    en: "Charges were reduced to attempted assault, theft of services and menacing. Police say she took part in the confrontation on the train but not the beating on the platform. The judge denied her lawyer’s request to release her to her mother; she remains in custody.",
+    zh: "指控已降为企图袭击、逃票（盗用服务）和恐吓。警方称她参与了列车上的冲突，但没有参与站台上的殴打。法官驳回律师要求将她交由母亲看管的申请，她目前仍被羁押。",
   },
   c3_next: {
     en: "Next: Dec 10 · Family Court",
     zh: "下次开庭：12月10日 · 家事法庭",
   },
   case_fine: {
-    en: "The District Attorney has said there is not yet enough evidence for a hate-crime charge.",
-    zh: "地区检察官表示，目前尚无足够证据提出仇恨犯罪指控。",
+    en: "An indictment or petition is an accusation, not proof of guilt. The District Attorney has said there is not yet enough evidence for a hate-crime charge. A member of Congress has asked federal prosecutors to look at federal charges; no federal investigation has been announced.",
+    zh: "起诉或呈请只是指控，并不代表有罪。地区检察官表示，目前尚无足够证据提出仇恨犯罪指控。一名联邦议员已要求联邦检方审查是否适用联邦罪名；联邦方面尚未宣布任何调查。",
   },
   help_eyebrow: {
     en: "How to help",
