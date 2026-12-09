@@ -1,0 +1,84 @@
+---
+import { PAGES, otherLang, useTranslations, type Lang, type StringKey } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const links: [href: string, key: StringKey][] = [
+  ["#life", "nav_life"],
+  ["#timeline", "nav_timeline"],
+  ["#case", "nav_case"],
+  ["#coverage", "nav_coverage"],
+];
+---
+
+<nav>
+  <div class="container">
+    <a class="wordmark" href="#top">
+      {tr("wm_main")}
+      <span>{tr("wm_sub")}</span>
+    </a>
+    <ul class="navlinks">
+      {links.map(([href, key]) => (
+        <li>
+          <a href={href}>{tr(key)}</a>
+        </li>
+      ))}
+    </ul>
+    <div class="navright">
+      <a
+        class="btn ghost lang"
+        id="lang"
+        href={PAGES[otherLang(lang)]}
+        hreflang={tr("other_hreflang")}
+        lang={tr("other_hreflang")}
+        aria-label={tr("lang_aria")}
+      >
+        {tr("lang_label")}
+      </a>
+      <button class="theme" id="theme" type="button" aria-label={tr("th_to_light")} hidden>
+        <svg class="moon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+          <path
+            d="M13.5 9.6A5.6 5.6 0 0 1 6.4 2.5a5.6 5.6 0 1 0 7.1 7.1z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.3"
+            stroke-linejoin="round"
+          ></path>
+        </svg>
+        <svg class="sun" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+          <circle cx="8" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.3"></circle>
+          <path
+            d="M8 1v1.6M8 13.4V15M1 8h1.6M13.4 8H15M3 3l1.1 1.1M11.9 11.9 13 13M3 13l1.1-1.1M11.9 4.1 13 3"
+            stroke="currentColor"
+            stroke-width="1.3"
+            stroke-linecap="round"
+          ></path>
+        </svg>
+      </button>
+      <a class="btn dark sm" href="#help">
+        {tr("nav_help")}
+      </a>
+      <details class="menu">
+        <summary aria-label={tr("menu")}>
+          <svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true">
+            <path d="M0 1h16M0 6h16M0 11h16" stroke="currentColor" stroke-width="1.5"></path>
+          </svg>
+        </summary>
+        <ul>
+          {links.map(([href, key]) => (
+            <li>
+              <a href={href}>{tr(key)}</a>
+            </li>
+          ))}
+          <li>
+            <a href="#help">{tr("nav_help")}</a>
+          </li>
+        </ul>
+      </details>
+    </div>
+  </div>
+</nav>

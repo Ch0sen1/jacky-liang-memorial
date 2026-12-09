@@ -1,0 +1,52 @@
+---
+import { COUNTER_KEYS } from "../config";
+import { ENTRIES } from "../content/entries";
+import { clientStrings, otherLang, t, type Lang } from "../i18n";
+import { localToday } from "../lib/dates";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import type { PageData } from "../scripts/page-data";
+import CaseSummary from "./CaseSummary.astro";
+import Coverage from "./Coverage.astro";
+import Help from "./Help.astro";
+import Hero from "./Hero.astro";
+import Life from "./Life.astro";
+import SiteFooter from "./SiteFooter.astro";
+import SiteNav from "./SiteNav.astro";
+import Stats from "./Stats.astro";
+import Timeline from "./timeline/Timeline.astro";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const today = localToday();
+
+const pageData: PageData = {
+  lang,
+  other: otherLang(lang),
+  locale: t(lang, "html_lang"),
+  strings: clientStrings(lang),
+  counters: COUNTER_KEYS,
+};
+// Escape "<" so translated HTML snippets can't close the <script> element.
+const pageDataJson = JSON.stringify(pageData).replace(/</g, "\\u003c");
+---
+
+<BaseLayout lang={lang}>
+  <SiteNav lang={lang} />
+  <Hero lang={lang} />
+  <Stats lang={lang} />
+  <Life lang={lang} />
+  <Timeline entries={ENTRIES} lang={lang} today={today} />
+  <CaseSummary lang={lang} />
+  <Coverage entries={ENTRIES} lang={lang} />
+  <Help lang={lang} />
+  <SiteFooter lang={lang} />
+
+  <script type="application/json" id="page-data" set:html={pageDataJson} />
+  <script>
+    import { main } from "../scripts/main";
+    main();
+  </script>
+</BaseLayout>

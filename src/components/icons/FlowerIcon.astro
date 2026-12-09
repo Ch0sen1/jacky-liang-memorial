@@ -1,0 +1,13 @@
+---
+/** Eight-petal outline flower used on the "Lay a flower" button. */
+const angles = Array.from({ length: 8 }, (_, i) => i * 45);
+---
+
+<svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+  <g fill="none" stroke="currentColor" stroke-width="1.2">
+    {angles.map((a) => (
+      <ellipse cx="12" cy="6.2" rx="2.1" ry="4.2" transform={`rotate(${a} 12 12)`} />
+    ))}
+    <circle cx="12" cy="12" r="2.2" />
+  </g>
+</svg>

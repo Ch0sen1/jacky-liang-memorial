@@ -1,0 +1,38 @@
+---
+import { GOFUNDME_URL, PETITION_URL } from "../config";
+import { useTranslations, type Lang, type StringKey } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const uses: StringKey[] = ["use1", "use2", "use3", "use4"];
+---
+
+<section id="help" style="padding-top:0">
+  <div class="container">
+    <div class="help">
+      <div class="eyebrow">{tr("help_eyebrow")}</div>
+      <h2>{tr("help_h2")}</h2>
+      <p class="lead">{tr("help_lead")}</p>
+      <ul class="uses">
+        {uses.map((k) => (
+          <li>{tr(k)}</li>
+        ))}
+      </ul>
+      <a class="btn dark" href={GOFUNDME_URL} target="_blank" rel="noopener noreferrer">
+        {tr("donate")}
+      </a>
+      <p class="small">{tr("help_small")}</p>
+      <div class="petition">
+        <h3>{tr("pet_h")}</h3>
+        <p>{tr("pet_text")}</p>
+        <a class="btn ghost" href={PETITION_URL} target="_blank" rel="noopener noreferrer">
+          {tr("pet_btn")}
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

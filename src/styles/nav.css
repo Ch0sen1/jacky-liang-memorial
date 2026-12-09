@@ -1,0 +1,145 @@
+/* nav */
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--nav);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+nav .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  gap: 16px;
+}
+.wordmark {
+  color: var(--ink);
+  font-weight: 600;
+  letter-spacing: -0.3px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.wordmark span {
+  font-weight: 400;
+  color: var(--muted);
+  margin-left: 6px;
+}
+.navlinks {
+  display: none;
+  gap: 28px;
+  list-style: none;
+}
+.navlinks a {
+  text-decoration: none;
+  font-size: 15px;
+}
+.navlinks a:hover {
+  text-decoration: underline;
+}
+.navright {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.menu {
+  position: relative;
+}
+.menu summary {
+  list-style: none;
+  cursor: pointer;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--ink-40);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+}
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+.menu summary:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.menu ul {
+  position: absolute;
+  right: 0;
+  top: 46px;
+  list-style: none;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 8px;
+  min-width: 190px;
+}
+.menu li a {
+  display: block;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+.menu li a:hover {
+  background: var(--ink-04);
+}
+@media (min-width: 768px) {
+  .navlinks {
+    display: flex;
+  }
+  .menu {
+    display: none;
+  }
+}
+
+/* theme toggle (pill icon button) */
+.theme {
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  border: 0;
+  background: var(--cream);
+  color: var(--ink);
+  box-shadow: var(--inset);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.theme:hover {
+  background: var(--ink-04);
+}
+.theme:active {
+  opacity: 0.8;
+}
+.theme:focus-visible {
+  outline: none;
+  box-shadow: var(--inset), var(--focus);
+}
+.theme .sun {
+  display: none;
+}
+:root[data-theme="light"] .theme .sun {
+  display: block;
+}
+:root[data-theme="light"] .theme .moon {
+  display: none;
+}
+.lang {
+  font-size: 14px;
+  padding: 6px 12px;
+}
+.navright .btn {
+  white-space: nowrap;
+}
+
+@media (max-width: 420px) {
+  .wordmark span {
+    display: none;
+  }
+  .navright > .btn.dark {
+    display: none;
+  }
+}

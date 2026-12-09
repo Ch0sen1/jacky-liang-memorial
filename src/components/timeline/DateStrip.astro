@@ -1,0 +1,55 @@
+---
+import { STRIP_RANGE } from "../../config";
+import type { Entry } from "../../content/types";
+import { localize, useTranslations, type Lang } from "../../i18n";
+import { formatLong, formatShort, isUpcoming, isYearOnly } from "../../lib/dates";
+import { groupByDay, stripPosition } from "../../lib/timeline";
+
+interface Props {
+  entries: readonly Entry[];
+  lang: Lang;
+  today: string;
+}
+
+const { entries, lang, today } = Astro.props;
+const tr = useTranslations(lang);
+const separator = lang === "zh" ? "：" : ": ";
+const todayPos = `${stripPosition(today, STRIP_RANGE)}%`;
+const yearEntry = entries.find((e) => isYearOnly(e.date));
+
+const dots = groupByDay(entries).map(({ day, entries: group }) => ({
+  day,
+  href: `#${group[0]?.id}-d`,
+  cats: [...new Set(group.map((e) => e.category))].sort().join(" "),
+  label: formatLong(day, lang) + separator + group.map((e) => localize(e.title, lang)).join("; "),
+  state: isUpcoming(day, today) ? "upcoming" : "past",
+  pre: isYearOnly(day),
+  left: isYearOnly(day) ? undefined : `left:${stripPosition(day, STRIP_RANGE)}%`,
+}));
+---
+
+<div class="strip" aria-label={tr("strip_aria")} data-start={STRIP_RANGE.start} data-end={STRIP_RANGE.end}>
+  <span class="brk" aria-hidden="true">
+    ⋯
+  </span>
+  <div class="track"></div>
+  <div class="zone">
+    {dots.map((d) => (
+      <a
+        class:list={["sdot", d.state, { pre: d.pre }]}
+        style={d.left}
+        href={d.href}
+        data-day={d.day}
+        data-cats={d.cats}
+        title={d.label}
+        aria-label={d.label}
+      />
+    ))}
+    <span class="tick" style={`left:${todayPos}`} aria-hidden="true"></span>
+    <span class="lbl t" style={`left:${todayPos}`}>
+      {tr("today")}
+    </span>
+  </div>
+  {yearEntry && <span class="lbl y">{formatShort(yearEntry.date, lang)}</span>}
+  <span class="lbl e">{formatShort(STRIP_RANGE.end, lang)}</span>
+</div>

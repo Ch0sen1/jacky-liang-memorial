@@ -1,0 +1,67 @@
+---
+import { CATEGORIES } from "../../content/categories";
+import type { Entry } from "../../content/types";
+import { localize, useTranslations, type Lang } from "../../i18n";
+import { formatLong, formatShort } from "../../lib/dates";
+import MediaCard from "../MediaCard.astro";
+
+interface Props {
+  entry: Entry;
+  lang: Lang;
+  upcoming: boolean;
+}
+
+const { entry, lang, upcoming } = Astro.props;
+const tr = useTranslations(lang);
+const anchor = `${entry.id}-d`;
+const separator = lang === "zh" ? "：" : ": ";
+const media = entry.media ?? [];
+---
+
+<li
+  class:list={["ev", upcoming ? "upcoming" : "past"]}
+  data-cat={entry.category}
+  data-day={entry.date}
+  data-added={entry.added}
+>
+  <details>
+    <summary>
+      <span class="arrow" aria-hidden="true"></span>
+      <time datetime={entry.date}>{formatShort(entry.date, lang)}</time>
+      <span class="title">{localize(entry.title, lang)}</span>
+      <span class="new" hidden>
+        {tr("new")}
+      </span>
+      <span class="tag">{localize(CATEGORIES[entry.category], lang)}</span>
+    </summary>
+    <div class="body" id={anchor}>
+      <p class="when">
+        {formatLong(entry.date, lang)}
+        {upcoming ? tr("upcoming") : ""}
+      </p>
+      <p>{localize(entry.body, lang)}</p>
+      {media.length > 0 && (
+        <div class="media-list">
+          {media.map((item) => (
+            <MediaCard item={item} lang={lang} />
+          ))}
+        </div>
+      )}
+      <p class="src">
+        {tr("sources")}
+        {separator}
+        {entry.sources.map((s, i) => (
+          <>
+            {i > 0 && ", "}
+            <a href={s.url} target="_blank" rel="noopener noreferrer">
+              {s.name}
+            </a>
+          </>
+        ))}
+      </p>
+      <a class="btn ghost sm copy" href={`#${anchor}`}>
+        {tr("link_to")}
+      </a>
+    </div>
+  </details>
+</li>

@@ -1,0 +1,44 @@
+/* life */
+.life {
+  display: grid;
+  gap: 32px;
+}
+.life .text p {
+  font-size: 16px;
+}
+.life blockquote {
+  color: var(--ink);
+  font-size: 20px;
+  line-height: 1.35;
+  letter-spacing: -0.2px;
+  border-left: 2px solid var(--ink);
+  padding-left: 16px;
+  margin: 20px 0;
+}
+dl.facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+dl.facts div:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+dl.facts div:last-child {
+  padding-bottom: 0;
+}
+dl.facts dd {
+  color: var(--ink);
+  text-align: right;
+}
+
+@media (min-width: 768px) {
+  .life {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 56px;
+    align-items: start;
+  }
+}

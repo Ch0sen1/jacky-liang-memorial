@@ -1,0 +1,487 @@
+// Content data. Edit freely; `npm run check` validates types and translations.
+import type { Localized } from "./types";
+
+export const strings = {
+  html_lang: {
+    en: "en",
+    zh: "zh-CN",
+  },
+  title: {
+    en: "In Memory of Jacky Jie Cai Liang · 梁杰财",
+    zh: "悼念梁杰财 · Jacky Jie Cai Liang",
+  },
+  desc: {
+    en: "In memory of Jacky Jie Cai Liang, 42, a chef, father, husband and son.",
+    zh: "悼念梁杰财（Jacky），42岁，厨师、父亲、丈夫和儿子。",
+  },
+  wm_main: {
+    en: "Jacky Liang",
+    zh: "梁杰财",
+  },
+  wm_sub: {
+    en: "梁杰财",
+    zh: "Jacky Liang",
+  },
+  nav_life: {
+    en: "His life",
+    zh: "他的一生",
+  },
+  nav_timeline: {
+    en: "Timeline",
+    zh: "时间线",
+  },
+  nav_case: {
+    en: "The case",
+    zh: "案件",
+  },
+  nav_coverage: {
+    en: "Coverage",
+    zh: "报道",
+  },
+  nav_help: {
+    en: "How to help",
+    zh: "如何帮助",
+  },
+  menu: {
+    en: "Menu",
+    zh: "菜单",
+  },
+  lang_label: {
+    en: "中文",
+    zh: "EN",
+  },
+  lang_aria: {
+    en: "阅读中文版",
+    zh: "Read in English",
+  },
+  other_hreflang: {
+    en: "zh-CN",
+    zh: "en",
+  },
+  in_memoriam: {
+    en: "In memoriam",
+    zh: "永远怀念",
+  },
+  h1: {
+    en: "Jacky Jie Cai Liang",
+    zh: "梁杰财",
+  },
+  subname: {
+    en: "梁杰财",
+    zh: "Jacky Jie Cai Liang",
+  },
+  subname_class: {
+    en: "cjk",
+    zh: "latin",
+  },
+  dates: {
+    en: "1984 – December 4, 2026 · Age 42",
+    zh: "1984 – 2026年12月4日 · 享年42岁",
+  },
+  flower: {
+    en: "Lay a flower",
+    zh: "献一朵花",
+  },
+  portrait_alt: {
+    en: "Portrait of Jacky Jie Cai Liang",
+    zh: "梁杰财遗像",
+  },
+  hero_lead: {
+    en: "A hardworking chef, a loving father, a devoted husband, and a responsible son.",
+    zh: "勤劳的厨师，慈爱的父亲，忠诚的丈夫，孝顺的儿子。",
+  },
+  cta_support: {
+    en: "Support his family",
+    zh: "支持他的家人",
+  },
+  cta_timeline: {
+    en: "Read the timeline",
+    zh: "查看时间线",
+  },
+  stat1_v: {
+    en: "42",
+    zh: "42",
+  },
+  stat1_l: {
+    en: "Years of life",
+    zh: "岁的人生",
+  },
+  stat2_v: {
+    en: "11 hrs",
+    zh: "11小时",
+  },
+  stat2_l: {
+    en: "A day in the kitchen",
+    zh: "每天在厨房工作",
+  },
+  stat3_v: {
+    en: "$8M+",
+    zh: "800万+",
+  },
+  stat3_l: {
+    en: "Raised for his family, as of Dec 8",
+    zh: "美元善款，截至12月8日",
+  },
+  stat4_v: {
+    en: "110K+",
+    zh: "11万+",
+  },
+  stat4_l: {
+    en: "Donations from strangers and friends",
+    zh: "笔来自陌生人和朋友的捐款",
+  },
+  life_eyebrow: {
+    en: "His life",
+    zh: "他的一生",
+  },
+  life_h2: {
+    en: "He worked for the people he loved",
+    zh: "他为所爱的人而努力",
+  },
+  life_lead: {
+    en: "Jacky was from Enping, Guangdong, and was head chef at a Cantonese restaurant in Brooklyn.",
+    zh: "梁杰财来自广东恩平，是布鲁克林一家粤菜馆的主厨。",
+  },
+  life_p1: {
+    en: "Around 2022 he moved to New York to build a better life for his family, and in his spare time he was learning English. His cousin, Jiming Wu, wrote that Jacky worked more than eleven hours a day in a kitchen, leaving home before sunrise and coming back long after dark.",
+    zh: "2022年前后，他来到纽约，为家人打拼更好的生活，业余时间学习英语。他的表弟吴继明写道，杰财每天在厨房工作超过十一个小时，天未亮就出门，天黑很久才回家。",
+  },
+  life_quote: {
+    en: "“Behind every dish he served was a man working tirelessly to provide for the people he loved.”",
+    zh: "“在他做的每一道菜背后，都是一个为所爱之人不知疲倦地付出的人。”",
+  },
+  life_p2: {
+    en: "He leaves behind his wife, his eleven-year-old son, and his seventy-five-year-old mother in China.",
+    zh: "他身后留下了在中国的妻子、十一岁的儿子和七十五岁的母亲。",
+  },
+  f_home: {
+    en: "Hometown",
+    zh: "家乡",
+  },
+  f_home_v: {
+    en: "Enping, Guangdong",
+    zh: "广东恩平",
+  },
+  f_job: {
+    en: "Profession",
+    zh: "职业",
+  },
+  f_job_v: {
+    en: "Head chef, Cantonese cuisine",
+    zh: "粤菜主厨",
+  },
+  f_city: {
+    en: "Lived in",
+    zh: "居住地",
+  },
+  f_city_v: {
+    en: "Brooklyn, New York",
+    zh: "纽约布鲁克林",
+  },
+  f_family: {
+    en: "Family",
+    zh: "家人",
+  },
+  f_family_v: {
+    en: "Wife, son (11), mother (75)",
+    zh: "妻子、儿子（11岁）、母亲（75岁）",
+  },
+  f_passed: {
+    en: "Passed",
+    zh: "离世",
+  },
+  f_passed_v: {
+    en: "December 4, 2026",
+    zh: "2026年12月4日",
+  },
+  tl_eyebrow: {
+    en: "Timeline",
+    zh: "时间线",
+  },
+  tl_h2: {
+    en: "What happened, and what follows",
+    zh: "事件经过与后续",
+  },
+  tl_lead: {
+    en: "Newest first. Open an entry for details and sources, or tap a day on the strip to jump to it.",
+    zh: "最新的在最上面。展开条目可查看详情和来源，也可以点击日期条上的圆点跳到当天。",
+  },
+  chips_aria: {
+    en: "Show category",
+    zh: "按类别显示",
+  },
+  all: {
+    en: "All",
+    zh: "全部",
+  },
+  strip_aria: {
+    en: "Dates",
+    zh: "日期",
+  },
+  today: {
+    en: "Today",
+    zh: "今天",
+  },
+  upcoming_above: {
+    en: "Upcoming above",
+    zh: "以上为即将发生",
+  },
+  upcoming: {
+    en: " · Upcoming",
+    zh: " · 即将发生",
+  },
+  sources: {
+    en: "Sources",
+    zh: "来源",
+  },
+  link_to: {
+    en: "Link to this update",
+    zh: "本条链接",
+  },
+  copy: {
+    en: "Copy link",
+    zh: "复制链接",
+  },
+  copied: {
+    en: "Link copied",
+    zh: "已复制链接",
+  },
+  inbar: {
+    en: "Link is in the address bar",
+    zh: "链接已在地址栏中",
+  },
+  new: {
+    en: "New",
+    zh: "新",
+  },
+  tl_fine: {
+    en: "The legal process is ongoing, and every defendant is presumed innocent until proven guilty. The minors have not been named. Dates are as reported; sources are listed in each entry.",
+    zh: "司法程序仍在进行中，所有被告在被证明有罪之前均推定无罪。涉案未成年人均未公开姓名。日期以报道为准，每条均列出来源。",
+  },
+  m_video: {
+    en: "Video",
+    zh: "视频",
+  },
+  m_post: {
+    en: "Post",
+    zh: "帖子",
+  },
+  m_article: {
+    en: "Article",
+    zh: "文章",
+  },
+  m_play: {
+    en: "Play video",
+    zh: "播放视频",
+  },
+  m_watch: {
+    en: "Watch on YouTube",
+    zh: "在 YouTube 观看",
+  },
+  m_open_post: {
+    en: "View on X",
+    zh: "在 X 上查看",
+  },
+  m_open_ig: {
+    en: "View on Instagram",
+    zh: "在 Instagram 上查看",
+  },
+  m_read: {
+    en: "Read",
+    zh: "阅读",
+  },
+  cov_eyebrow: {
+    en: "Coverage",
+    zh: "报道",
+  },
+  cov_h2: {
+    en: "Videos and posts",
+    zh: "视频与帖子",
+  },
+  cov_lead: {
+    en: "Selected news reports and posts. Videos play here only when you press play.",
+    zh: "部分新闻报道和帖子。视频只有在点击播放后才会加载。",
+  },
+  case_eyebrow: {
+    en: "The case",
+    zh: "案件",
+  },
+  case_h2: {
+    en: "Where the legal process stands",
+    zh: "司法程序进展",
+  },
+  case_lead: {
+    en: "Three minors were arrested. Because of their ages, their cases are heard in different courts.",
+    zh: "三名未成年人被捕。由于年龄不同，他们的案件由不同的法院审理。",
+  },
+  c1_who: {
+    en: "17-year-old boy",
+    zh: "17岁男孩",
+  },
+  c1_court: {
+    en: "Brooklyn Supreme Court, Youth Part",
+    zh: "布鲁克林最高法院青少年庭",
+  },
+  c1_text: {
+    en: "Indicted for second-degree murder, manslaughter, attempted murder and assault. The maximum for second-degree murder is 25 years to life.",
+    zh: "被控二级谋杀、过失杀人、谋杀未遂和袭击罪。二级谋杀罪最高可判25年至终身监禁。",
+  },
+  c1_next: {
+    en: "Next: Dec 14 · arraignment and hearing on keeping the case in adult court",
+    zh: "下次开庭：12月14日 · 提审，并聆讯是否留在成人法院审理",
+  },
+  c2_who: {
+    en: "13-year-old boy · 12 at the time",
+    zh: "13岁男孩 · 案发时12岁",
+  },
+  c2_court: {
+    en: "Family Court",
+    zh: "家事法庭",
+  },
+  c2_text: {
+    en: "Faces a petition with a top count of second-degree murder and has entered a denial. Remains in custody. The District Attorney says the maximum is about 18 months in juvenile detention.",
+    zh: "面临以二级谋杀为首的指控，已否认指控，目前仍被羁押。地区检察官表示，最高处罚约为18个月少年拘留。",
+  },
+  c2_next: {
+    en: "Next: Dec 10 · Family Court",
+    zh: "下次开庭：12月10日 · 家事法庭",
+  },
+  c3_who: {
+    en: "15-year-old girl",
+    zh: "15岁女孩",
+  },
+  c3_court: {
+    en: "Family Court",
+    zh: "家事法庭",
+  },
+  c3_text: {
+    en: "Charged with assault. Officials said she was involved on the train but not on the platform. Remains in custody.",
+    zh: "被控袭击罪。官员称她参与了列车上的冲突，但没有参与站台上的殴打。目前仍被羁押。",
+  },
+  c3_next: {
+    en: "Next: Dec 10 · Family Court",
+    zh: "下次开庭：12月10日 · 家事法庭",
+  },
+  case_fine: {
+    en: "The District Attorney has said there is not yet enough evidence for a hate-crime charge.",
+    zh: "地区检察官表示，目前尚无足够证据提出仇恨犯罪指控。",
+  },
+  help_eyebrow: {
+    en: "How to help",
+    zh: "如何帮助",
+  },
+  help_h2: {
+    en: "Support Jacky’s family",
+    zh: "支持梁杰财的家人",
+  },
+  help_lead: {
+    en: "His cousin, Jiming Wu, organized a fundraiser for Jacky’s wife, son and mother.",
+    zh: "他的表弟吴继明为杰财的妻子、儿子和母亲发起了筹款。",
+  },
+  use1: {
+    en: "Medical and hospital costs",
+    zh: "医疗和住院费用",
+  },
+  use2: {
+    en: "Visas and travel for family from China",
+    zh: "家人从中国赴美的签证和旅费",
+  },
+  use3: {
+    en: "Living and caregiving expenses",
+    zh: "生活和护理开支",
+  },
+  use4: {
+    en: "Other costs caused by this tragedy",
+    zh: "这场悲剧带来的其他费用",
+  },
+  donate: {
+    en: "Donate on GoFundMe",
+    zh: "在 GoFundMe 捐款",
+  },
+  help_small: {
+    en: "If you can’t give, sharing his story helps. Please donate only through the official link.",
+    zh: "如果无法捐款，转发他的故事也是一种帮助。请只通过官方链接捐款。",
+  },
+  pet_h: {
+    en: "Sign the petition",
+    zh: "联署请愿",
+  },
+  pet_text: {
+    en: "A community petition on Change.org asks Brooklyn court leadership for an independent review of the judge's handling of the 17-year-old's case, and for it to be reassigned to a different judge. It was started by a member of the public, not by the family, and had passed 100,000 signatures as of December 8.",
+    zh: "Change.org 上的一份社区请愿书，要求布鲁克林法院领导层独立审查法官对17岁被告案件的处理，并将案件改派给另一位法官。请愿由公众发起，并非家属发起，截至12月8日已超过10万人联署。",
+  },
+  pet_btn: {
+    en: "Sign on Change.org",
+    zh: "在 Change.org 联署",
+  },
+  ft_memory: {
+    en: "In loving memory",
+    zh: "永远怀念",
+  },
+  ft_text: {
+    en: "Jacky Jie Cai Liang · 梁杰财. An unofficial tribute, not run by the family. Please follow verified news and official sources for case updates.",
+    zh: "梁杰财 · Jacky Jie Cai Liang。本页为非官方悼念页面，并非由家属运营。案件进展请以经核实的新闻和官方消息为准。",
+  },
+  ft_page: {
+    en: "On this page",
+    zh: "本页内容",
+  },
+  ft_official: {
+    en: "Official sources",
+    zh: "官方来源",
+  },
+  ft_da: {
+    en: "Brooklyn DA",
+    zh: "布鲁克林地区检察官办公室",
+  },
+  ft_fund: {
+    en: "Family fundraiser",
+    zh: "家属筹款页面",
+  },
+  ft_rip: {
+    en: "Rest in peace, Jacky.",
+    zh: "杰财，安息。",
+  },
+  ft_updated: {
+    en: "Last updated December 8, 2026",
+    zh: "最后更新：2026年12月8日",
+  },
+  fl_laid: {
+    en: "You laid a flower today",
+    zh: "你今天已献花",
+  },
+  fl_one: {
+    en: "<b>1</b> flower laid for Jacky",
+    zh: "已为杰财献上 <b>1</b> 朵花",
+  },
+  fl_many: {
+    en: "<b>{n}</b> flowers laid for Jacky",
+    zh: "已为杰财献上 <b>{n}</b> 朵花",
+  },
+  fl_na: {
+    en: "Flowers laid by visitors",
+    zh: "访客献花",
+  },
+  fl_err: {
+    en: "Couldn’t reach the flower counter. Please try again.",
+    zh: "暂时无法连接献花计数，请稍后再试。",
+  },
+  visits_one: {
+    en: "1 visit to this memorial",
+    zh: "本纪念页已有 1 次访问",
+  },
+  visits_many: {
+    en: "{n} visits to this memorial",
+    zh: "本纪念页已有 {n} 次访问",
+  },
+  th_to_light: {
+    en: "Switch to light mode",
+    zh: "切换到浅色模式",
+  },
+  th_to_dark: {
+    en: "Switch to dark mode",
+    zh: "切换到深色模式",
+  },
+} as const satisfies Record<string, Localized>;
+
+export type StringKey = keyof typeof strings;

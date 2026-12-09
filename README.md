@@ -1,0 +1,66 @@
+# jiecailiang.me
+
+An unofficial bilingual (English / 简体中文) memorial for Jie Cai "Jacky" Liang (梁杰财), 1984–2026.
+
+Static site built with [Astro](https://astro.build) and TypeScript. Every page works with JavaScript turned off;
+scripts only add enhancements (theme toggle, counters, click-to-play video, copy-link, the live "today" line).
+
+## Quick start
+
+```bash
+npm install
+npm run dev          # http://localhost:4321 with hot reload
+npm run verify       # format check, lint, type check, unit tests, production build
+npm run deploy -- "Add Dec 10 hearing"   # verify, build and publish to https://jiecailiang.me
+```
+
+Requires Node 20+.
+
+## Everyday edits
+
+| Task                         | Where                                                                      |
+| ---------------------------- | -------------------------------------------------------------------------- |
+| Add or edit a timeline entry | `src/content/entries.ts` (English and Chinese side by side)                |
+| Attach a video, post or link | add `{ url, date, titleZh? }` to the entry's `media`, then `npm run media` |
+| Change any other page text   | `src/i18n/strings.ts`                                                      |
+| Links (GoFundMe, petition)   | `src/config.ts`                                                            |
+| Portrait                     | `public/portrait.jpg` (640×800, black and white)                           |
+| Look and feel                | `src/styles/` (design rules in `DESIGN.md`)                                |
+
+`npm test` checks the content: unique ids, valid dates, both languages filled in, every source is `https://`,
+every attached link has a cached preview, and the Chinese name is written 梁杰财.
+
+## Project layout
+
+```
+src/
+  config.ts              URLs, counter keys, date-strip range, storage keys
+  content/               entries.ts, categories.ts, media-cache.json (generated), types
+  i18n/                  strings.ts (all UI text, en + zh), helpers
+  lib/                   pure logic shared by build and browser: dates, timeline, media URLs
+  components/            Astro components, one per page section; timeline/ for the timeline
+  layouts/BaseLayout     <head>, SEO tags, pre-paint theme/language script
+  pages/                 index.astro → index.html (en), zh.astro → zh.html (zh)
+  scripts/               browser TypeScript: main.ts starts each feature in isolation
+  styles/                tokens, base, one file per section
+scripts/
+  fetch-media.ts         link previews via oEmbed / Open Graph; thumbnails saved to public/media
+  deploy.sh              verify → build → push dist/ to the GitHub Pages repo
+tests/                   Vitest unit + content-integrity tests
+legacy/                  the previous Python generator, kept for reference
+```
+
+## Design decisions
+
+- **Two static pages, not a JS language toggle**, so search engines and no-JS visitors get each language.
+  The choice is remembered in `localStorage` and the `<head>` script redirects before paint.
+- **No third-party scripts or trackers.** Link previews are fetched at build time and thumbnails served locally.
+  YouTube loads from `youtube-nocookie.com` only after a click.
+- **Counters** (flowers, visits) use the free abacus.jasoncameron.dev API. `npm run build:test` points them at a
+  throwaway namespace; `deploy.sh` refuses to publish a test build.
+- **Facts**: every entry cites sources; unverified claims are left out; minors are never named.
+
+## Hosting
+
+GitHub Pages (`Ch0sen1/jiecailiang.me`, built files only) with the custom domain `jiecailiang.me` registered at
+GoDaddy (four `A` records to GitHub Pages, `www` CNAME to `ch0sen1.github.io`). HTTPS is enforced.

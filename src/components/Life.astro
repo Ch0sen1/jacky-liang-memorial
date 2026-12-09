@@ -1,0 +1,42 @@
+---
+import { useTranslations, type Lang, type StringKey } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const facts: [label: StringKey, value: StringKey][] = [
+  ["f_home", "f_home_v"],
+  ["f_job", "f_job_v"],
+  ["f_city", "f_city_v"],
+  ["f_family", "f_family_v"],
+  ["f_passed", "f_passed_v"],
+];
+---
+
+<section id="life">
+  <div class="container life">
+    <div class="text">
+      <div class="eyebrow">{tr("life_eyebrow")}</div>
+      <h2>{tr("life_h2")}</h2>
+      <p class="lead" style="margin-top:20px">
+        {tr("life_lead")}
+      </p>
+      <p>{tr("life_p1")}</p>
+      <blockquote>{tr("life_quote")}</blockquote>
+      <p>{tr("life_p2")}</p>
+    </div>
+    <div class="card">
+      <dl class="facts">
+        {facts.map(([label, value]) => (
+          <div>
+            <dt>{tr(label)}</dt>
+            <dd>{tr(value)}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </div>
+</section>

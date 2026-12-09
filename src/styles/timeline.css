@@ -1,0 +1,258 @@
+/* ---------- timeline ---------- */
+.tl-head {
+  margin-bottom: 32px;
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.strip {
+  position: relative;
+  height: 60px;
+  margin: 0 0 32px;
+  padding-left: 44px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--cream);
+}
+.strip .track {
+  position: absolute;
+  left: 56px;
+  right: 18px;
+  top: 24px;
+  border-top: 1px solid var(--ink-40);
+}
+.strip .brk {
+  position: absolute;
+  left: 30px;
+  top: 14px;
+  font-size: 12px;
+}
+.strip .zone {
+  position: absolute;
+  left: 56px;
+  right: 18px;
+  top: 0;
+  bottom: 0;
+}
+.sdot {
+  position: absolute;
+  top: 24px;
+  width: 16px;
+  height: 30px;
+  margin: -15px 0 0 -8px;
+  display: block;
+}
+.sdot::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 11px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 1px solid var(--ink);
+}
+.sdot.upcoming::after {
+  background: var(--cream);
+}
+.sdot:hover::after {
+  transform: scale(1.4);
+}
+.sdot:focus-visible {
+  outline: none;
+}
+.sdot:focus-visible::after {
+  transform: scale(1.4);
+  box-shadow: var(--focus);
+}
+.sdot.pre {
+  left: -38px;
+}
+.strip .tick {
+  position: absolute;
+  top: 10px;
+  height: 28px;
+  border-left: 1px dashed var(--ink);
+}
+.strip .lbl {
+  position: absolute;
+  top: 38px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.strip .lbl.e {
+  right: 12px;
+}
+.strip .lbl.t {
+  transform: translateX(-50%);
+  color: var(--ink);
+}
+.strip .lbl.y {
+  left: 12px;
+}
+
+ol.tl {
+  list-style: none;
+  position: relative;
+  padding-left: 24px;
+}
+ol.tl::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 10px;
+  bottom: 10px;
+  border-left: 1px solid var(--line);
+}
+.ev {
+  position: relative;
+  margin-bottom: 8px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  scroll-margin-top: 80px;
+}
+.ev:hover {
+  border-color: var(--ink-40);
+}
+.ev::before {
+  content: "";
+  position: absolute;
+  left: -23px;
+  top: 19px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 1px solid var(--ink);
+}
+.ev.upcoming::before {
+  background: var(--cream);
+}
+.ev summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  cursor: pointer;
+  white-space: nowrap;
+  border-radius: 12px;
+}
+.ev summary::-webkit-details-marker {
+  display: none;
+}
+.ev summary:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.arrow {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  border-right: 1.5px solid var(--muted);
+  border-bottom: 1.5px solid var(--muted);
+  transform: rotate(-45deg);
+  transition: transform 0.15s ease;
+}
+details[open] .arrow {
+  transform: rotate(45deg);
+}
+.ev time {
+  flex: none;
+  width: 3.4em;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+}
+.ev .title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--ink);
+  font-size: 16px;
+}
+.ev .tag,
+.ev .new {
+  flex: none;
+  font-size: 12px;
+  line-height: 1.5;
+  border: 1px solid var(--line);
+  border-radius: 9999px;
+  padding: 1px 9px;
+}
+.ev .new {
+  background: var(--ink);
+  color: var(--offwhite);
+  border-color: var(--ink);
+}
+.ev .body {
+  padding: 0 16px 18px 47px;
+  font-size: 16px;
+  scroll-margin-top: 120px;
+}
+.ev .when {
+  font-size: 14px;
+}
+.ev .when + p {
+  margin-top: 6px;
+  color: var(--ink-83);
+}
+.ev .src {
+  font-size: 14px;
+}
+.ev .copy {
+  margin-top: 16px;
+}
+.ev.flash,
+.ev:has(.body:target) {
+  animation: flash 1.6s ease-out;
+}
+@keyframes flash {
+  from {
+    background: var(--ink-06);
+  }
+  to {
+    background: var(--cream);
+  }
+}
+
+li.today {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0 16px -24px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--ink-40);
+  font-size: 14px;
+  color: var(--ink);
+}
+li.today .up-note {
+  color: var(--muted);
+}
+.fine {
+  font-size: 14px;
+  margin-top: 24px;
+}
+:lang(zh) .ev time {
+  width: 4.9em;
+}
+
+@media (max-width: 420px) {
+  .ev summary {
+    gap: 8px;
+    padding: 12px;
+  }
+  .ev .tag {
+    font-size: 11px;
+    padding: 1px 7px;
+  }
+  .ev .body {
+    padding-left: 12px;
+  }
+}

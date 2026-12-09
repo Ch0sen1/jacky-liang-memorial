@@ -1,0 +1,60 @@
+---
+import { BROOKLYN_DA_STATEMENT_URL, GOFUNDME_URL } from "../config";
+import { useTranslations, type Lang, type StringKey } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const pageLinks: [href: string, key: StringKey][] = [
+  ["#life", "nav_life"],
+  ["#timeline", "nav_timeline"],
+  ["#case", "nav_case"],
+  ["#coverage", "nav_coverage"],
+  ["#help", "nav_help"],
+];
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
+---
+
+<footer>
+  <div class="container">
+    <div class="cols">
+      <div>
+        <h4>{tr("ft_memory")}</h4>
+        <p style="font-size:14px;max-width:28em">{tr("ft_text")}</p>
+      </div>
+      <div>
+        <h4>{tr("ft_page")}</h4>
+        <ul>
+          {pageLinks.map(([href, key]) => (
+            <li>
+              <a href={href}>{tr(key)}</a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div>
+        <h4>{tr("ft_official")}</h4>
+        <ul>
+          <li>
+            <a href={BROOKLYN_DA_STATEMENT_URL} {...ext}>
+              {tr("ft_da")}
+            </a>
+          </li>
+          <li>
+            <a href={GOFUNDME_URL} {...ext}>
+              {tr("ft_fund")}
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="colophon">
+      <span>{tr("ft_rip")}</span>
+      <span class="visits" id="visits" hidden></span>
+      <span>{tr("ft_updated")}</span>
+    </div>
+  </div>
+</footer>

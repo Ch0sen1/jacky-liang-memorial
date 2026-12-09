@@ -1,0 +1,483 @@
+// Content data. Edit freely; `npm run check` validates types and translations.
+import { GOFUNDME_URL } from "../config";
+import type { Entry } from "./types";
+
+/** Timeline entries. Order does not matter; the page sorts newest first. */
+export const ENTRIES: Entry[] = [
+  {
+    id: "arraignment",
+    date: "2026-12-14",
+    category: "case",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Arraignment and retention hearing for the 17-year-old",
+      zh: "17岁被告的提审及保留聆讯",
+    },
+    body: {
+      en: "The 17-year-old is scheduled to be arraigned on the upgraded murder indictment in the Youth Part of Brooklyn Supreme Court. Under New York’s Raise the Age law, a judge also holds a retention hearing to decide whether the case stays in adult court or moves to Family Court. Prosecutors say they will argue to keep it in adult court.",
+      zh: "17岁被告定于在布鲁克林最高法院青少年庭，就升级后的谋杀罪起诉书接受提审。根据纽约州《提高刑责年龄法》（Raise the Age），法官还将举行保留聆讯，决定此案留在成人法院审理，还是移交家事法庭。检方表示将争取把案件留在成人法院。",
+    },
+    sources: [
+      {
+        name: "Brooklyn DA",
+        url: "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+      },
+      {
+        name: "NBC New York",
+        url: "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+      },
+    ],
+  },
+  {
+    id: "family-court-dec10",
+    date: "2026-12-10",
+    category: "case",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Family Court date for the 13- and 15-year-old",
+      zh: "13岁与15岁被告的家事法庭开庭日",
+    },
+    body: {
+      en: "The younger boy and the girl are due back in Brooklyn Family Court. Family Court proceedings are confidential under state law, so outcomes may not be made public right away.",
+      zh: "两名较年幼的被告将重返布鲁克林家事法庭。根据州法律，家事法庭程序保密，因此结果可能不会立即公开。",
+    },
+    sources: [
+      {
+        name: "NBC New York",
+        url: "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+      },
+      {
+        name: "The Straits Times / AP",
+        url: "https://www.straitstimes.com/world/united-states/17-year-old-boy-indicted-on-murder-charges-in-the-chinese-chefs-new-york-subway-beating-death",
+      },
+    ],
+  },
+  {
+    id: "subway-security",
+    date: "2026-12-08",
+    category: "officials",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "More National Guard and police in the subway",
+      zh: "地铁增派国民警卫队和警力",
+    },
+    body: {
+      en: "Governor Kathy Hochul says the National Guard will expand to more than 200 subway stations through at least the holiday season. Mayor Mamdani says the NYPD has added 100 officers a day to the subway since Jacky’s death.",
+      zh: "州长凯西·霍楚尔表示，国民警卫队的部署将扩大到200多个地铁站，至少持续到节日期间。曼达尼市长表示，自梁杰财遇害以来，纽约市警察局每天在地铁增派100名警员。",
+    },
+    sources: [
+      {
+        name: "BBC",
+        url: "https://www.bbc.com/news/articles/cj5y175vxe9ko",
+      },
+    ],
+  },
+  {
+    id: "fundraiser-8m",
+    date: "2026-12-08",
+    category: "community",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Family fundraiser passes $8 million",
+      zh: "家属筹款突破800万美元",
+    },
+    body: {
+      en: "The GoFundMe started by Jacky’s cousin, Jiming Wu, passes $8 million from more than 110,000 donations, and its goal is raised to $9.5 million. The money is for his wife, his 11-year-old son and his 75-year-old mother, and for medical, travel and living costs. The total changes quickly; the fundraiser page has the current amount.",
+      zh: "梁杰财的表弟吴继明发起的GoFundMe筹款，收到超过11万笔捐款，金额突破800万美元，目标已上调至950万美元。善款用于照顾他的妻子、11岁的儿子和75岁的母亲，并支付医疗、旅行和生活费用。金额变化很快，请以筹款页面为准。",
+    },
+    sources: [
+      {
+        name: "The National Desk",
+        url: "https://thenationaldesk.com/news/americas-news-now/deadly-beating-gofundme-for-jacky-liangs-family-surpasses-8m-after-fatal-subway-attack-jie-cai-jacky-liang-chinese-immigrant-train-platform-teenagers-teenage-suspects-children-murder-homicide-death-investigation-true-crime-fundraiser-donatations",
+      },
+      {
+        name: "GoFundMe",
+        url: GOFUNDME_URL,
+      },
+    ],
+  },
+  {
+    id: "murder-indictment",
+    date: "2026-12-07",
+    category: "case",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Grand jury indicts the 17-year-old for murder",
+      zh: "大陪审团以谋杀罪起诉17岁被告",
+    },
+    body: {
+      en: "A grand jury upgrades the charges against the 17-year-old to second-degree murder, first-degree manslaughter, second-degree attempted murder, first-degree assault and related offenses. He will be prosecuted in adult court, where second-degree murder carries a maximum of 25 years to life. An indictment is an accusation, not proof of guilt.",
+      zh: "大陪审团将17岁被告的罪名升级为二级谋杀、一级过失杀人、二级谋杀未遂、一级袭击及相关罪名。他将在成人法院受审，二级谋杀罪最高可判25年至终身监禁。起诉只是指控，并不代表有罪。",
+    },
+    sources: [
+      {
+        name: "AP via PBS",
+        url: "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china",
+      },
+      {
+        name: "NBC News",
+        url: "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
+      },
+    ],
+  },
+  {
+    id: "family-court-dec7",
+    date: "2026-12-07",
+    category: "case",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Youngest suspect faces a murder petition in Family Court",
+      zh: "最年幼的被告在家事法庭面临谋杀指控",
+    },
+    body: {
+      en: "The boy, who was 12 at the time of the attack and turned 13 on December 3, is charged in Family Court with a top count of second-degree murder and enters a denial through his lawyer. The judge keeps him and the 15-year-old girl in custody. According to the District Attorney, the maximum in Family Court is about 18 months in juvenile detention.",
+      zh: "这名男孩案发时12岁，12月3日满13岁。他在家事法庭被控以二级谋杀为首的罪名，并通过律师否认指控。法官裁定他和15岁女孩继续羁押。据地区检察官说，家事法庭的最高处罚约为18个月少年拘留。",
+    },
+    sources: [
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+      },
+      {
+        name: "The Straits Times / AP",
+        url: "https://www.straitstimes.com/world/united-states/17-year-old-boy-indicted-on-murder-charges-in-the-chinese-chefs-new-york-subway-beating-death",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.youtube.com/watch?v=KDlT455dMhI",
+        date: "2026-12-07",
+        titleZh: "家属律师谈布鲁克林地铁袭击案中起诉未成年人的法律难题",
+      },
+    ],
+  },
+  {
+    id: "china-protest",
+    date: "2026-12-07",
+    category: "officials",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "China’s government lodges a protest",
+      zh: "中国政府提出交涉",
+    },
+    body: {
+      en: "Foreign Ministry spokesperson Mao Ning says China’s consulate in New York has filed a protest with U.S. authorities and will assist Jacky’s family, and asks that the case be handled fairly under the law.",
+      zh: "外交部发言人毛宁表示，中国驻纽约总领馆已向美方提出交涉，并将为梁杰财的家属提供协助，希望此案依法得到公正处理。",
+    },
+    sources: [
+      {
+        name: "AP via PBS",
+        url: "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china",
+      },
+    ],
+  },
+  {
+    id: "vigils",
+    date: "2026-12-07",
+    category: "community",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Vigils and memorials beyond New York",
+      zh: "纽约以外的悼念活动",
+    },
+    body: {
+      en: "People gather outside the Brooklyn courthouse with his photo. A candlelight vigil is held in Fort Lee, New Jersey, and a small street memorial is set up in Mountain View, California.",
+      zh: "人们手捧他的照片聚集在布鲁克林法院外。新泽西州李堡举行了烛光悼念会，加州山景城也有人设立了街头纪念点。",
+    },
+    sources: [
+      {
+        name: "AP via PBS",
+        url: "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china",
+      },
+      {
+        name: "ABC7 San Francisco",
+        url: "https://abc7news.com/post/bay-area-memorial-mountain-view-honors-chef-jacky-liang-killed-brooklyn-new-york-city-subway-attack/20128665/",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.youtube.com/watch?v=FP-FRZzVeMw",
+        date: "2026-12-07",
+        titleZh: "华裔厨师遭殴打身亡，引发要求公义和地铁安全的抗议",
+      },
+      {
+        url: "https://www.youtube.com/watch?v=ILgGqYWtW_w",
+        date: "2026-12-07",
+        titleZh: "梁杰财之死引发悲痛与愤怒",
+      },
+    ],
+  },
+  {
+    id: "visas",
+    date: "2026-12-06",
+    category: "officials",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Visas approved for his family",
+      zh: "家属签证获批",
+    },
+    body: {
+      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed.",
+      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。",
+    },
+    sources: [
+      {
+        name: "Northwest Asian Weekly",
+        url: "https://nwasianweekly.com/2026/12/trump-approves-visa-requests-for-family-of-jacky-liang-subway-assault-victim/",
+      },
+      {
+        name: "FOX 5 New York",
+        url: "https://www.fox5ny.com/news/murder-charges-expected-fatal-brooklyn-subway-beating-trump-grants-visas-victims-family",
+      },
+    ],
+  },
+  {
+    id: "march",
+    date: "2026-12-05",
+    category: "community",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Thousands march across the Brooklyn Bridge",
+      zh: "数千人走过布鲁克林大桥",
+    },
+    body: {
+      en: "A rally at Cadman Plaza becomes a march across the Brooklyn Bridge to City Hall, with a moment of silence for Jacky. His cousin’s statement reads: “We do not want hatred. We do not want revenge. We want love. We want justice. And we want every ordinary person to have the right to return home safely.”",
+      zh: "集会从卡德曼广场开始，人们走过布鲁克林大桥前往市政厅，并为梁杰财默哀。他的表弟在声明中说：“我们不要仇恨，不要报复。我们要的是爱，是公义。我们希望每一个普通人都能平安回家。”",
+    },
+    sources: [
+      {
+        name: "PIX11",
+        url: "https://pix11.com/news/local-news/thousands-march-across-brooklyn-bridge-in-memory-of-jacky-liang",
+      },
+      {
+        name: "ABC7",
+        url: "https://abc30.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561/",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.youtube.com/watch?v=em50awY6m4A",
+        date: "2026-12-05",
+        titleZh: "数千人走过布鲁克林大桥悼念梁杰财",
+      },
+      {
+        url: "https://www.instagram.com/p/DgnqohzS9_O/",
+        date: "2026-12-06",
+        titleZh: "欧阳靖：每个人都应该能平安回家。#我们都是Jacky",
+      },
+      {
+        url: "https://www.youtube.com/watch?v=P4TBIrWL4mk",
+        date: "2026-12-05",
+        titleZh: "数千人走过布鲁克林大桥，为地铁遇袭身亡者讨公道",
+      },
+    ],
+  },
+  {
+    id: "homicide-ruling",
+    date: "2026-12-05",
+    category: "case",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Death ruled a homicide",
+      zh: "死因裁定为他杀",
+    },
+    body: {
+      en: "The New York City Medical Examiner rules the death a homicide caused by complications of blunt force injuries to the head. The District Attorney says there is not yet enough evidence for a hate-crime charge, and that investigators are still reviewing it.",
+      zh: "纽约市首席法医裁定此案为他杀，死因是头部钝器伤引起的并发症。地区检察官表示，目前尚无足够证据提出仇恨犯罪指控，调查人员仍在审查。",
+    },
+    sources: [
+      {
+        name: "BBC",
+        url: "https://www.bbc.com/news/articles/cj5y175vxe9ko",
+      },
+      {
+        name: "ABC7",
+        url: "https://abc30.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561/",
+      },
+    ],
+    media: [
+      {
+        url: "https://x.com/ABC7NY/status/2129004533250478283",
+        date: "2026-12-05",
+        titleZh: "ABC7记者专访布鲁克林地区检察官冈萨雷斯",
+      },
+    ],
+  },
+  {
+    id: "passing",
+    date: "2026-12-04",
+    category: "life",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Jacky passes away",
+      zh: "梁杰财离世",
+    },
+    body: {
+      en: "After nine days on life support, Jacky is declared brain dead. His family decides to donate his organs “so that he can continue helping others and give the gift of life.”",
+      zh: "在依靠生命维持系统九天后，梁杰财被宣布脑死亡。家人决定捐献他的器官，“让他继续帮助他人，传递生命”。",
+    },
+    sources: [
+      {
+        name: "CBS New York",
+        url: "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+      },
+      {
+        name: "GoFundMe",
+        url: GOFUNDME_URL,
+      },
+    ],
+  },
+  {
+    id: "first-indictment",
+    date: "2026-12-04",
+    category: "case",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "First indictment for attempted murder",
+      zh: "首份起诉书：谋杀未遂",
+    },
+    body: {
+      en: "The same day, a grand jury indicts the 17-year-old on a top count of second-degree attempted murder. The District Attorney says his office will seek a murder charge once the medical examiner’s report is complete.",
+      zh: "同一天，大陪审团以二级谋杀未遂为首要罪名起诉17岁被告。地区检察官表示，法医报告完成后，检方将寻求谋杀罪指控。",
+    },
+    sources: [
+      {
+        name: "Brooklyn DA",
+        url: "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+      },
+    ],
+  },
+  {
+    id: "mayor-visit",
+    date: "2026-12-04",
+    category: "officials",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Mayor visits the family",
+      zh: "市长探望家属",
+    },
+    body: {
+      en: "Mayor Mamdani visits Jacky’s family at home to offer condolences on behalf of the city. “Many New Yorkers finish their shifts late at night and take the train home, just as Jacky did that day. They deserve to make that journey without fear.”",
+      zh: "曼达尼市长到梁杰财家中探望，代表全市致以慰问。“许多纽约人深夜下班后搭地铁回家，就像梁杰财那天一样。他们应该能够毫无恐惧地踏上归途。”",
+    },
+    sources: [
+      {
+        name: "PIX11",
+        url: "https://pix11.com/news/local-news/thousands-march-across-brooklyn-bridge-in-memory-of-jacky-liang",
+      },
+      {
+        name: "6abc",
+        url: "https://6abc.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561/",
+      },
+    ],
+  },
+  {
+    id: "second-arrest",
+    date: "2026-12-01",
+    category: "case",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "17-year-old arrested",
+      zh: "17岁少年被捕",
+    },
+    body: {
+      en: "Police take the 17-year-old into custody and charge him with attempted murder and assault. A 15-year-old girl is also charged with assault; officials say she was involved on the train but not on the platform.",
+      zh: "警方拘捕17岁少年，控以谋杀未遂和袭击罪。一名15岁女孩也被控袭击罪；官员称她参与了列车上的冲突，但没有参与站台上的殴打。",
+    },
+    sources: [
+      {
+        name: "CBS New York",
+        url: "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/",
+      },
+      {
+        name: "BBC",
+        url: "https://www.bbc.com/news/articles/cj5y175vxe9ko",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.youtube.com/watch?v=D7l3ruiGcCI",
+        date: "2026-12-03",
+        titleZh: "15岁被告的母亲称女儿无辜，称是受害者先推倒她",
+      },
+    ],
+  },
+  {
+    id: "first-arrest",
+    date: "2026-11-27",
+    category: "case",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "12-year-old arrested",
+      zh: "12岁男孩被捕",
+    },
+    body: {
+      en: "Police arrest a 12-year-old boy and charge him with attempted murder and assault. None of the minors has been named.",
+      zh: "警方逮捕一名12岁男孩，控以谋杀未遂和袭击罪。所有涉案未成年人均未公开姓名。",
+    },
+    sources: [
+      {
+        name: "CBS New York",
+        url: "https://www.cbsnews.com/newyork/news/fort-hamilton-parkway-brooklyn-subway-station-attack-nypd/",
+      },
+    ],
+  },
+  {
+    id: "attack",
+    date: "2026-11-25",
+    category: "life",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Attacked on the way home",
+      zh: "下班途中遇袭",
+    },
+    body: {
+      en: "Around 9:30 pm, the night before Thanksgiving, Jacky is coming home from his shift at a Cantonese restaurant when he is confronted by teenagers on a D train in Brooklyn. The confrontation continues onto the Fort Hamilton Parkway platform, where he is beaten and badly injured in the head. He has emergency brain surgery and is kept on life support at Maimonides Medical Center.",
+      zh: "感恩节前夜晚上约九点半，梁杰财从粤菜馆下班回家，在布鲁克林的D线地铁上与几名青少年发生冲突。冲突延续到汉密尔顿堡公园道站的站台，他在那里遭到殴打，头部受重伤。他接受了紧急开颅手术，并在迈蒙尼德医疗中心依靠生命维持系统维生。",
+    },
+    sources: [
+      {
+        name: "BBC",
+        url: "https://www.bbc.com/news/articles/cj5y175vxe9ko",
+      },
+      {
+        name: "AP via PBS",
+        url: "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.bbc.com/news/videos/cwy7r14edlv7o",
+        date: "2026-12-08",
+        titleZh: "纽约地铁致命袭击事件经过",
+      },
+    ],
+  },
+  {
+    id: "arrival",
+    date: "2022",
+    category: "life",
+    added: "2026-12-08T12:00:00-08:00",
+    title: {
+      en: "Moves to New York",
+      zh: "来到纽约",
+    },
+    body: {
+      en: "Jacky leaves Enping, Guangdong, to work as a chef in New York and support his family. He works more than eleven hours a day and studies English in his free time.",
+      zh: "梁杰财离开广东恩平，来到纽约当厨师养家。他每天工作超过十一个小时，业余时间学习英语。",
+    },
+    sources: [
+      {
+        name: "BBC",
+        url: "https://www.bbc.com/news/articles/cj5y175vxe9ko",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.youtube.com/shorts/MrsRZ0f9q7w",
+        date: "2026-12-01",
+        titleZh: "梁杰财的表弟发声：他一直在自学，准备成为美国公民",
+      },
+    ],
+  },
+];

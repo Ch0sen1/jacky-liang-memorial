@@ -1,0 +1,84 @@
+---
+import { CATEGORIES, CATEGORY_IDS } from "../../content/categories";
+import type { Entry } from "../../content/types";
+import { localize, useTranslations, type Lang } from "../../i18n";
+import { formatLong } from "../../lib/dates";
+import { buildRows } from "../../lib/timeline";
+import DateStrip from "./DateStrip.astro";
+import TimelineEntry from "./TimelineEntry.astro";
+
+interface Props {
+  entries: readonly Entry[];
+  lang: Lang;
+  /** Build day (YYYY-MM-DD). The browser moves the line to the visitor's real today. */
+  today: string;
+}
+
+const { entries, lang, today } = Astro.props;
+const tr = useTranslations(lang);
+const filters = ["all", ...CATEGORY_IDS] as const;
+const chips = filters.map((id) => ({
+  id,
+  label: id === "all" ? tr("all") : localize(CATEGORIES[id], lang),
+}));
+const rows = buildRows(entries, today);
+
+/*
+ * Category filters work without JavaScript: radio inputs are siblings of .chips, .strip and .tl,
+ * so `#f-x:checked ~ .tl` can hide other categories. Generated from CATEGORY_IDS.
+ */
+const filterCss = [
+  ...CATEGORY_IDS.flatMap((k) => [
+    `#f-${k}:checked~.tl .ev:not([data-cat=${k}]){display:none}`,
+    `#f-${k}:checked~.strip .sdot:not([data-cats~=${k}]){opacity:.25;pointer-events:none}`,
+  ]),
+  ...filters.flatMap((k) => [
+    `#f-${k}:checked~.chips label[for=f-${k}]{background:var(--ink);border-color:var(--ink);color:var(--offwhite)}`,
+    `#f-${k}:focus-visible~.chips label[for=f-${k}]{box-shadow:var(--focus);border-color:var(--ink-40)}`,
+  ]),
+].join("\n");
+---
+
+<style is:inline set:html={filterCss}></style>
+<section id="timeline">
+  <div class="container">
+    <div class="narrow">
+      <div class="tl-head">
+        <div class="eyebrow">{tr("tl_eyebrow")}</div>
+        <h2>{tr("tl_h2")}</h2>
+        <p class="lead" style="margin-top:16px">
+          {tr("tl_lead")}
+        </p>
+      </div>
+
+      {filters.map((id) => (
+        <input type="radio" name="tlf" id={`f-${id}`} class="vh" checked={id === "all"} />
+      ))}
+      <div class="chips" role="group" aria-label={tr("chips_aria")}>
+        {chips.map((c) => (
+          <label for={`f-${c.id}`} class="chip">
+            {c.label}
+          </label>
+        ))}
+      </div>
+
+      <DateStrip entries={entries} lang={lang} today={today} />
+
+      <ol class="tl">
+        {rows.map((row) =>
+          row.type === "today" ? (
+            <li class="today" aria-label={tr("today")}>
+              <span>
+                {tr("today")} · <time class="today-label">{formatLong(today, lang)}</time>
+              </span>
+              <span class="up-note">{tr("upcoming_above")}</span>
+            </li>
+          ) : (
+            <TimelineEntry entry={row.entry} lang={lang} upcoming={row.upcoming} />
+          ),
+        )}
+      </ol>
+      <p class="fine">{tr("tl_fine")}</p>
+    </div>
+  </div>
+</section>

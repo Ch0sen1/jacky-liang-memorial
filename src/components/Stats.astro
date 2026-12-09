@@ -1,0 +1,25 @@
+---
+import { useTranslations, type Lang, type StringKey } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const stats = [1, 2, 3, 4].map((i) => ({
+  value: tr(`stat${i}_v` as StringKey),
+  label: tr(`stat${i}_l` as StringKey),
+}));
+---
+
+<div class="container">
+  <div class="stats">
+    {stats.map((s) => (
+      <div class="stat">
+        <b>{s.value}</b>
+        <span>{s.label}</span>
+      </div>
+    ))}
+  </div>
+</div>

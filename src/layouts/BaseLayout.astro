@@ -1,0 +1,48 @@
+---
+import "../styles/global.css";
+import { STORAGE_KEYS } from "../config";
+import { PAGES, otherLang, useTranslations, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const otherPage = PAGES[otherLang(lang)];
+const canonical = new URL(PAGES[lang] === "index.html" ? "/" : PAGES[lang], Astro.site);
+const themeKey = STORAGE_KEYS.theme;
+const langKey = STORAGE_KEYS.lang;
+---
+
+<!doctype html>
+<html lang={tr("html_lang")}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{tr("title")}</title>
+    <meta name="description" content={tr("desc")} />
+    <link rel="canonical" href={canonical.href} />
+    <link rel="alternate" hreflang="en" href={new URL("/", Astro.site).href} />
+    <link rel="alternate" hreflang="zh-CN" href={new URL("zh.html", Astro.site).href} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={tr("title")} />
+    <meta property="og:description" content={tr("desc")} />
+    <meta property="og:url" content={canonical.href} />
+    <meta property="og:image" content={new URL("portrait.jpg", Astro.site).href} />
+    <meta name="color-scheme" content="dark light" />
+    <!-- Runs before paint: apply the saved theme and send returning visitors to their language. -->
+    <script is:inline define:vars={{ lang, otherPage, themeKey, langKey }}>
+      try {
+        if (localStorage.getItem(themeKey) === "light") document.documentElement.dataset.theme = "light";
+        const pref = localStorage.getItem(langKey);
+        if (pref && pref !== lang) location.replace(otherPage + location.hash);
+      } catch {
+        // storage blocked: keep defaults
+      }
+    </script>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

@@ -1,0 +1,40 @@
+---
+import { useTranslations, type Lang } from "../i18n";
+import FlowerIcon from "./icons/FlowerIcon.astro";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+---
+
+<header class="hero" id="top">
+  <div class="container">
+    <div class="eyebrow">{tr("in_memoriam")}</div>
+    <div class="portrait">
+      <img src="portrait.jpg" alt={tr("portrait_alt")} width="640" height="800" />
+    </div>
+    <h1>{tr("h1")}</h1>
+    <div class:list={["subname", tr("subname_class")]}>{tr("subname")}</div>
+    <div class="dates">{tr("dates")}</div>
+    <!-- Shown by scripts/features/flower.ts; the counter needs JavaScript. -->
+    <div class="flower" id="flower" hidden>
+      <button class="flower-btn" type="button" aria-pressed="false">
+        <FlowerIcon />
+        <span class="flower-label">{tr("flower")}</span>
+      </button>
+      <div class="flower-count" aria-live="polite"></div>
+    </div>
+    <p class="lead">{tr("hero_lead")}</p>
+    <div class="ctas">
+      <a class="btn dark" href="#help">
+        {tr("cta_support")}
+      </a>
+      <a class="btn ghost" href="#timeline">
+        {tr("cta_timeline")}
+      </a>
+    </div>
+  </div>
+</header>

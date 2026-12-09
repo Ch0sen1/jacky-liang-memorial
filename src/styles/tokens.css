@@ -1,0 +1,46 @@
+/* Design tokens (DESIGN.md). Dark is the default theme; light is opt-in via [data-theme=light]. */
+:root {
+  color-scheme: dark;
+  --cream: #1b1a18;
+  --ink: #f2efe8;
+  --offwhite: #1c1c1c;
+  --ink-83: rgba(242, 239, 232, 0.83);
+  --muted: #a29e96;
+  --ink-40: rgba(242, 239, 232, 0.4);
+  --ink-06: rgba(242, 239, 232, 0.08);
+  --ink-04: rgba(242, 239, 232, 0.05);
+  --ink-03: rgba(242, 239, 232, 0.03);
+  --line: #2f2d29;
+  --nav: rgba(27, 26, 24, 0.9);
+  --inset:
+    rgba(255, 255, 255, 0.35) 0 0.5px 0 0 inset, rgba(0, 0, 0, 0.25) 0 0 0 0.5px inset, rgba(0, 0, 0, 0.3) 0 1px 2px 0;
+  --focus: rgba(0, 0, 0, 0.55) 0 4px 12px;
+  --wash-a: rgba(240, 190, 170, 0.07);
+  --wash-b: rgba(176, 196, 228, 0.07);
+  --wash-c: rgba(240, 206, 160, 0.06);
+}
+:root[data-theme="light"] {
+  color-scheme: light;
+  --cream: #f7f4ed;
+  --ink: #1c1c1c;
+  --offwhite: #fcfbf8;
+  --ink-83: rgba(28, 28, 28, 0.83);
+  --muted: #5f5f5d;
+  --ink-40: rgba(28, 28, 28, 0.4);
+  --ink-06: rgba(28, 28, 28, 0.06);
+  --ink-04: rgba(28, 28, 28, 0.04);
+  --ink-03: rgba(28, 28, 28, 0.03);
+  --line: #eceae4;
+  --nav: rgba(247, 244, 237, 0.92);
+  --inset:
+    rgba(255, 255, 255, 0.2) 0 0.5px 0 0 inset, rgba(0, 0, 0, 0.2) 0 0 0 0.5px inset, rgba(0, 0, 0, 0.05) 0 1px 2px 0;
+  --focus: rgba(0, 0, 0, 0.1) 0 4px 12px;
+  --wash-a: rgba(240, 190, 170, 0.22);
+  --wash-b: rgba(176, 196, 228, 0.22);
+  --wash-c: rgba(240, 206, 160, 0.18);
+}
+:root {
+  --font:
+    "Camera Plain Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "PingFang SC",
+    "Microsoft YaHei", sans-serif;
+}

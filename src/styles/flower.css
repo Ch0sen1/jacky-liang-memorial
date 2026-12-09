@@ -1,0 +1,107 @@
+/* flower */
+.flower {
+  margin-top: 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.flower-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 400 16px/1.5 var(--font);
+  color: var(--ink);
+  background: var(--cream);
+  border: 1px solid var(--ink-40);
+  border-radius: 9999px;
+  padding: 8px 20px 8px 14px;
+  cursor: pointer;
+}
+.flower-btn:hover {
+  background: var(--ink-04);
+}
+.flower-btn:active {
+  opacity: 0.8;
+}
+.flower-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.flower-btn[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--offwhite);
+  border-color: var(--ink);
+  cursor: default;
+  box-shadow: var(--inset);
+}
+.flower-btn svg {
+  flex: none;
+}
+.flower-btn {
+  position: relative;
+}
+.flower-float {
+  position: absolute;
+  left: 14px;
+  top: 8px;
+  pointer-events: none;
+  color: var(--ink);
+  animation: rise 1.6s ease-out both;
+}
+@keyframes rise {
+  0% {
+    transform: translateY(0) rotate(0) scale(0.6);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-70px) rotate(70deg) scale(1.15);
+    opacity: 0;
+  }
+}
+.flower-btn.bloom > svg:not(.flower-float) {
+  animation: bloom 0.6s ease-out;
+}
+@keyframes bloom {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.35) rotate(25deg);
+  }
+  100% {
+    transform: scale(1) rotate(45deg);
+  }
+}
+.flower-count b {
+  display: inline-block;
+}
+.flower-count b.bump {
+  animation: bump 0.5s ease-out;
+}
+@keyframes bump {
+  40% {
+    transform: translateY(-3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .flower-btn.bloom > svg:not(.flower-float),
+  .flower-count b.bump {
+    animation: none !important;
+  }
+  .flower-float {
+    display: none;
+  }
+}
+.flower-count {
+  font-size: 14px;
+  color: var(--muted);
+  min-height: 21px;
+}
+.flower-count b {
+  color: var(--ink);
+  font-weight: 600;
+}

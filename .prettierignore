@@ -1,0 +1,9 @@
+dist/
+.deploy/
+.astro/
+legacy/
+node_modules/
+public/
+src/content/media-cache.json
+package-lock.json
+DESIGN.md

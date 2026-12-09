@@ -1,0 +1,78 @@
+---
+import type { MediaRef } from "../content/types";
+import { getMediaInfo } from "../content/media";
+import { useTranslations, type Lang } from "../i18n";
+import { formatLong } from "../lib/dates";
+
+interface Props {
+  item: MediaRef;
+  lang: Lang;
+  /** Coverage cards show the publish date and stack vertically. */
+  coverage?: boolean;
+}
+
+const { item, lang, coverage = false } = Astro.props;
+const tr = useTranslations(lang);
+const info = getMediaInfo(item.url);
+const url = info.url || item.url;
+const zhTitle = lang === "zh" ? item.titleZh : undefined;
+const title = zhTitle ?? info.title;
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
+const isPost = info.kind === "x" || info.kind === "instagram";
+const postLabel = info.kind === "instagram" ? "Instagram" : "X";
+const byline = isPost
+  ? [info.author + (info.handle ? ` @${info.handle}` : ""), info.posted].filter(Boolean).join(" · ")
+  : "";
+---
+
+{isPost ? (
+  <div class:list={["mcard", info.kind === "x" ? "x" : "ig"]}>
+    {info.kind === "instagram" && info.thumb && (
+      <a class="thumb" href={url} {...ext} tabindex="-1" aria-hidden="true">
+        <img src={info.thumb} alt="" loading="lazy" />
+      </a>
+    )}
+    <div class="minfo">
+      {coverage && <span class="mwhen">{formatLong(item.date, lang)}</span>}
+      <span class="mkind">
+        {tr("m_post")} · {postLabel}
+      </span>
+      {zhTitle && <span class="mcaption">{zhTitle}</span>}
+      <blockquote class="mquote">{info.title}</blockquote>
+      <span class="mby">{byline}</span>
+      <a class="mlink" href={url} {...ext}>
+        {tr(info.kind === "instagram" ? "m_open_ig" : "m_open_post")}
+      </a>
+    </div>
+  </div>
+) : info.kind === "youtube" ? (
+  <div class="mcard yt" data-yt={info.id}>
+    <a class="thumb" href={url} {...ext} aria-label={`${tr("m_play")}: ${title}`}>
+      {info.thumb && <img src={info.thumb} alt="" loading="lazy" />}
+      <span class="play" aria-hidden="true" />
+    </a>
+    <div class="minfo">
+      {coverage && <span class="mwhen">{formatLong(item.date, lang)}</span>}
+      <span class="mkind">{tr("m_video")} · YouTube</span>
+      <a class="mtitle" href={url} {...ext}>
+        {title}
+      </a>
+      <span class="mby">{info.author}</span>
+    </div>
+  </div>
+) : (
+  <div class="mcard art">
+    <a class="thumb" href={url} {...ext} tabindex="-1" aria-hidden="true">
+      {info.thumb && <img src={info.thumb} alt="" loading="lazy" />}
+    </a>
+    <div class="minfo">
+      {coverage && <span class="mwhen">{formatLong(item.date, lang)}</span>}
+      <span class="mkind">
+        {tr("m_article")} · {info.provider}
+      </span>
+      <a class="mtitle" href={url} {...ext}>
+        {title}
+      </a>
+    </div>
+  </div>
+)}

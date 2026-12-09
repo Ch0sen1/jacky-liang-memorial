@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-padding-top: 72px;
+}
+body {
+  background: var(--cream);
+  color: var(--muted);
+  font: 400 16px/1.5 var(--font);
+}
+a {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.narrow {
+  max-width: 760px;
+  margin: 0 auto;
+}
+h1,
+h2,
+h3 {
+  color: var(--ink);
+  font-weight: 600;
+}
+h1 {
+  font-size: 36px;
+  line-height: 1.1;
+  letter-spacing: -0.9px;
+}
+h2 {
+  font-size: 32px;
+  line-height: 1.1;
+  letter-spacing: -0.8px;
+}
+h3 {
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+.eyebrow {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.lead {
+  font-size: 18px;
+  line-height: 1.38;
+  color: var(--muted);
+}
+p + p {
+  margin-top: 12px;
+}
+section {
+  padding: 64px 0;
+}
+
+/* buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font: 400 16px/1.5 var(--font);
+  padding: 8px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+  border: 0;
+  transition: opacity 0.1s;
+}
+.btn:active {
+  opacity: 0.8;
+}
+.btn:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.btn.dark {
+  background: var(--ink);
+  color: var(--offwhite);
+  box-shadow: var(--inset);
+}
+.btn.dark:focus-visible {
+  box-shadow: var(--inset), var(--focus);
+}
+.btn.ghost {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--ink-40);
+}
+.btn.ghost:hover {
+  background: var(--ink-04);
+}
+.btn.sm {
+  font-size: 14px;
+  padding: 6px 12px;
+}
+.chip {
+  display: inline-block;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--ink);
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 9999px;
+  padding: 6px 14px;
+  cursor: pointer;
+  user-select: none;
+}
+.chip:hover {
+  background: var(--ink-04);
+}
+.chip:active {
+  opacity: 0.8;
+}
+.card {
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+/* Chinese typography */
+:lang(zh) body,
+:lang(zh) {
+  line-height: 1.7;
+}
+:lang(zh) h1,
+:lang(zh) h2,
+:lang(zh) .stat b,
+:lang(zh) .wordmark {
+  letter-spacing: 0;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 0 32px;
+  }
+  section {
+    padding: 96px 0;
+  }
+  h2 {
+    font-size: 48px;
+    letter-spacing: -1.2px;
+    line-height: 1;
+  }
+}
+@media print {
+  nav,
+  .chips,
+  .strip,
+  .copy,
+  .btn,
+  .menu {
+    display: none;
+  }
+  .hero::before,
+  .help::before {
+    display: none;
+  }
+}

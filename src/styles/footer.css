@@ -1,0 +1,39 @@
+footer {
+  padding: 48px 0 40px;
+}
+.cols {
+  display: grid;
+  gap: 32px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--line);
+}
+.cols h4 {
+  color: var(--ink);
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+.cols ul {
+  list-style: none;
+}
+.cols li {
+  font-size: 14px;
+  padding: 3px 0;
+}
+.colophon {
+  padding-top: 24px;
+  font-size: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+.visits {
+  color: var(--muted);
+}
+
+@media (min-width: 640px) {
+  .cols {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}

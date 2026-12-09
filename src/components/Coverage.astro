@@ -1,0 +1,30 @@
+---
+import { coverageList } from "../content/media";
+import type { Entry } from "../content/types";
+import { useTranslations, type Lang } from "../i18n";
+import MediaCard from "./MediaCard.astro";
+
+interface Props {
+  entries: readonly Entry[];
+  lang: Lang;
+}
+
+const { entries, lang } = Astro.props;
+const tr = useTranslations(lang);
+const items = coverageList(entries);
+---
+
+<section id="coverage" style="padding-top:0">
+  <div class="container">
+    <div class="eyebrow">{tr("cov_eyebrow")}</div>
+    <h2>{tr("cov_h2")}</h2>
+    <p class="lead" style="margin-top:16px;max-width:36em">
+      {tr("cov_lead")}
+    </p>
+    <div class="cov">
+      {items.map((item) => (
+        <MediaCard item={item} lang={lang} coverage />
+      ))}
+    </div>
+  </div>
+</section>

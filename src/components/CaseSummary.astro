@@ -1,0 +1,37 @@
+---
+import { useTranslations, type Lang, type StringKey } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const cases = [1, 2, 3].map((i) => ({
+  who: tr(`c${i}_who` as StringKey),
+  court: tr(`c${i}_court` as StringKey),
+  text: tr(`c${i}_text` as StringKey),
+  next: tr(`c${i}_next` as StringKey),
+}));
+---
+
+<section id="case">
+  <div class="container">
+    <div class="eyebrow">{tr("case_eyebrow")}</div>
+    <h2>{tr("case_h2")}</h2>
+    <p class="lead" style="margin-top:16px;max-width:36em">
+      {tr("case_lead")}
+    </p>
+    <div class="cases">
+      {cases.map((c) => (
+        <div class="card case">
+          <div class="eyebrow">{c.who}</div>
+          <h3>{c.court}</h3>
+          <p>{c.text}</p>
+          <div class="next">{c.next}</div>
+        </div>
+      ))}
+    </div>
+    <p class="fine">{tr("case_fine")}</p>
+  </div>
+</section>
