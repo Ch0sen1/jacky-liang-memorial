@@ -430,6 +430,22 @@ export const strings = {
     en: "Sign on Change.org",
     zh: "在 Change.org 联署",
   },
+  gat_h: {
+    en: "Gatherings across the country",
+    zh: "全国各地的悼念集会",
+  },
+  gat_lead: {
+    en: "United Chinese Americans (UCA) has called a National Jacky Liang Day for Saturday, December 12, with rallies and vigils in dozens of cities, and follow-on gatherings the week after. Times are local.",
+    zh: "美国华人联盟（UCA）发起 12 月 12 日（周六）「全美梁杰财纪念日」，数十个城市将举行集会与守夜，随后一周仍有后续场次。以下时间为当地时间。",
+  },
+  gat_find: {
+    en: "Find a gathering near you · {n} cities listed",
+    zh: "查找你所在城市的活动 · 已列 {n} 个城市",
+  },
+  gat_small: {
+    en: "Each city links to its organizer’s page, or to the UCA directory where late details appear. Times can change — check before you travel. UCA: info@ucausa.org, 304-362-9935.",
+    zh: "每个城市都链接到主办方页面，或链接到 UCA 汇总页（最新详情在那里公布）。时间可能变动，出发前请再确认。UCA 联络：info@ucausa.org，304-362-9935。",
+  },
   ft_memory: {
     en: "In loving memory",
     zh: "永远怀念",

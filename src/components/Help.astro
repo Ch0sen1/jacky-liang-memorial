@@ -1,6 +1,8 @@
 ---
 import { GOFUNDME_URL, PETITION_URL } from "../config";
+import { GATHERINGS, REGIONS, type GatheringRegion } from "../content/gatherings";
 import { useTranslations, type Lang, type StringKey } from "../i18n";
+import { formatWhen, REGION_LABELS } from "../lib/gatherings";
 
 interface Props {
   lang: Lang;
@@ -9,6 +11,10 @@ interface Props {
 const { lang } = Astro.props;
 const tr = useTranslations(lang);
 const uses: StringKey[] = ["use1", "use2", "use3", "use4"];
+
+const inRegion = (region: GatheringRegion) => GATHERINGS.filter((g) => g.region === region);
+const regions = REGIONS.filter((region) => inRegion(region).length > 0);
+const withCount = (template: string, n: number) => template.replace("{n}", String(n));
 ---
 
 <section id="help" style="padding-top:0">
@@ -32,6 +38,39 @@ const uses: StringKey[] = ["use1", "use2", "use3", "use4"];
         <a class="btn ghost" href={PETITION_URL} target="_blank" rel="noopener noreferrer">
           {tr("pet_btn")}
         </a>
+      </div>
+      <div class="petition gatherings">
+        <h3>{tr("gat_h")}</h3>
+        <p>{tr("gat_lead")}</p>
+        <details class="gat-more">
+          <summary>
+            <span class="arrow"></span>
+            {withCount(tr("gat_find"), GATHERINGS.length)}
+          </summary>
+          <ul class="gat-list">
+            {regions.map((region) => (
+              <>
+                <li class="gat-region">{REGION_LABELS[region][lang]}</li>
+                {inRegion(region).map((g) => (
+                  <li>
+                    <a
+                      class:list={["gat", { pending: g.venue === undefined }]}
+                      href={g.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span class="gat-city">{g.city[lang]}</span>
+                      <span class="gat-when">{formatWhen(g, lang)}</span>
+                      {g.venue !== undefined && <span class="gat-venue">{g.venue[lang]}</span>}
+                      {g.note !== undefined && <span class="gat-note">{g.note[lang]}</span>}
+                    </a>
+                  </li>
+                ))}
+              </>
+            ))}
+          </ul>
+        </details>
+        <p class="small">{tr("gat_small")}</p>
       </div>
     </div>
   </div>

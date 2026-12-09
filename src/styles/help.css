@@ -57,6 +57,93 @@
   margin: 0 auto 16px;
 }
 
+/* gatherings: one link per city, grouped by region */
+.gat-more {
+  margin-top: 12px;
+  text-align: center;
+}
+.gat-more > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--cream);
+  font-size: 14px;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+}
+.gat-more > summary::-webkit-details-marker {
+  display: none;
+}
+.gat-more > summary:hover {
+  background: var(--ink-04);
+}
+.gat-more > summary:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.gat-list {
+  columns: 2 260px;
+  column-gap: 24px;
+  margin-top: 24px;
+  list-style: none;
+  text-align: left;
+}
+.gat-list > li {
+  break-inside: avoid;
+}
+.gat-region {
+  margin: 18px 0 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  break-after: avoid;
+}
+.gat-list > li:first-child {
+  margin-top: 0;
+}
+.gat {
+  display: grid;
+  gap: 1px;
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+.gat:hover {
+  background: var(--ink-04);
+  border-color: var(--line);
+}
+.gat:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+}
+.gat-city {
+  font-size: 14px;
+  font-weight: 600;
+}
+.gat-when {
+  font-size: 13px;
+  color: var(--ink-83);
+}
+.gat-venue,
+.gat-note {
+  font-size: 12px;
+  color: var(--muted);
+}
+.gat.pending .gat-city {
+  color: var(--ink-83);
+}
+
 @media (min-width: 640px) {
   .uses {
     grid-template-columns: 1fr 1fr;
