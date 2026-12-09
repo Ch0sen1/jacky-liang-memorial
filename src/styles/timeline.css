@@ -201,8 +201,7 @@ details[open] .arrow {
   font-size: 16px;
 }
 .ev .tag,
-.ev .new,
-.ev .key {
+.ev .new {
   flex: none;
   font-size: 12px;
   line-height: 1.5;
@@ -211,11 +210,6 @@ details[open] .arrow {
   padding: 1px 9px;
 }
 .ev .new {
-  background: var(--ink);
-  color: var(--offwhite);
-  border-color: var(--ink);
-}
-.ev .key {
   background: var(--ink);
   color: var(--offwhite);
   border-color: var(--ink);
@@ -292,9 +286,6 @@ li.today .up-note {
   .ev .tag {
     font-size: 11px;
     padding: 1px 7px;
-  }
-  .ev.hi .tag {
-    display: none;
   }
   .ev .body {
     padding-left: 12px;
