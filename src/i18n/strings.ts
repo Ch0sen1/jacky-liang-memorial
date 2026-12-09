@@ -339,8 +339,8 @@ export const strings = {
     zh: "下次开庭：12月14日 · 提审，并聆讯是否留在成人法院审理",
   },
   c1_more: {
-    en: "Arrested December 1 and first charged with attempted murder. The next day, Youth Part Justice Craig Walker sent him to juvenile detention and said the allegations were “very serious charges but again, they are just charges.” A public Change.org petition later asked court leaders to assign a different judge; it is not from the family. On December 7 a grand jury upgraded the case to second-degree murder and related counts. The December 14 hearing, under Raise the Age, decides whether the case stays in adult court. Prosecutors say they will argue to keep it there.",
-    zh: "12月1日被捕，最初被控谋杀未遂。次日，青少年庭法官克雷格·沃克将其羁押于少年拘留所，并称这些“是非常严重的指控，但它们只是指控”。随后一份公众发起的Change.org请愿书要求法院改派法官，并非由家属发起。12月7日，大陪审团将罪名升级为二级谋杀及相关罪名。12月14日的聆讯将根据《提高刑责年龄法》决定案件是否留在成人法院；检方表示将争取留在成人法院。",
+    en: "Arrested December 1 and first charged with attempted murder. The next day, Youth Part Justice Craig Walker sent him to juvenile detention and said the allegations were “very serious charges but again, they are just charges.” A public Change.org petition later asked court leaders to assign a different judge; it is not from the family. On December 7 a grand jury upgraded the case to second-degree murder and related counts, and he was arraigned the same day. The December 14 hearing, under Raise the Age, decides whether the case stays in adult court. Prosecutors say they will argue to keep it there; in adult court, a second-degree murder conviction can carry life. He is the only one of the three charged in adult court.",
+    zh: "12月1日被捕，最初被控谋杀未遂。次日，青少年庭法官克雷格·沃克将其羁押于少年拘留所，并称这些“是非常严重的指控，但它们只是指控”。随后一份公众发起的Change.org请愿书要求法院改派法官，并非由家属发起。12月7日，大陪审团将罪名升级为二级谋杀及相关罪名，他当天完成过堂。12月14日的聆讯将根据《提高刑责年龄法》决定案件是否留在成人法院；检方表示将争取留在成人法院，一旦二级谋杀罪成，可判终身监禁。三人之中，只有他在成人法院受审。",
   },
   c2_who: {
     en: "13-year-old boy · 12 at the time",
@@ -351,16 +351,16 @@ export const strings = {
     zh: "家事法庭",
   },
   c2_text: {
-    en: "Faces a petition with a top count of second-degree murder and has entered a denial. The judge kept him in non-secure ACS custody, not a locked facility. A first placement is capped at about 18 months, but ACS can ask each year to keep him until age 21.",
-    zh: "面临以二级谋杀为首的指控，已否认指控。法官未将他转至封闭式羁押，他继续由儿童服务局（ACS）非封闭式看管。首次安置上限约为18个月，但ACS可逐年申请，直至其年满21岁。",
+    en: "Faces a petition with a top count of second-degree murder and has entered a denial. The judge kept him in non-secure ACS custody, not a locked facility. A first placement is capped at about 18 months, but ACS can ask each year to keep him until age 21. A prosecutor said in court that he also has two other open cases.",
+    zh: "面临以二级谋杀为首的指控，已否认指控。法官未将他转至封闭式羁押，他继续由儿童服务局（ACS）非封闭式看管。首次安置上限约为18个月，但ACS可逐年申请，直至其年满21岁。一名检察官在庭上称，他另有两宗未结案件。",
   },
   c2_next: {
     en: "Next: Dec 10 · Family Court",
     zh: "下次开庭：12月10日 · 家事法庭",
   },
   c2_more: {
-    en: "Family Court is confidential under New York law, so filings and testimony are not public the way adult-court records are. He was 12 on the night of the attack and turned 13 on December 3. On December 7 he entered a denial through his lawyer. The city asked for a locked facility; the judge said no. He is due back December 10.",
-    zh: "根据纽约州法律，家事法庭程序保密，案卷和证词不会像成人法院那样公开。他案发当晚12岁，12月3日满13岁。12月7日，他通过律师否认指控。市府要求转至封闭式羁押，法官未予准许。定于12月10日再出庭。",
+    en: "Family Court is confidential under New York law, so filings and testimony are not public the way adult-court records are. He was 12 on the night of the attack and turned 13 on December 3. On December 7 he entered a denial through his lawyer. The city asked for a locked facility; the judge said no, and he remained in non-secure ACS custody. At the same hearing, prosecutor Meghan Poole said he had two other open cases: an attack on a homeless man on the Coney Island boardwalk that allegedly left the victim with a brain bleed, and a punch that allegedly broke a female classmate’s nose. His lawyer, Adam Starritt of the Legal Aid Society, argued that a secure facility would be unsafe for a boy his age. He denies the petition; the charges in the other cases are allegations too, and nothing has been proven. He is due back December 10.",
+    zh: "根据纽约州法律，家事法庭程序保密，案卷和证词不会像成人法院那样公开。他案发当晚12岁，12月3日满13岁。12月7日，他通过律师否认指控。市府要求转至封闭式羁押，法官未予准许，他继续由ACS非封闭式看管。同一次开庭中，检察官梅根·波尔（Meghan Poole）称他另有两宗未结案件：一宗涉嫌在康尼岛木板路袭击一名无家可归的男子，致对方脑出血；另一宗涉嫌拳打一名女同学，致其鼻梁骨折。其律师、法律援助协会的亚当·斯塔里特（Adam Starritt）主张，把这么小的孩子转入封闭式设施并不安全。他否认本案呈请；另两案同样只是指控，均未获证实。定于12月10日再出庭。",
   },
   c3_who: {
     en: "15-year-old girl",
@@ -379,8 +379,8 @@ export const strings = {
     zh: "下次开庭：12月10日 · 家事法庭",
   },
   c3_more: {
-    en: "She surrendered on December 2 and was first charged with attempted murder, gang assault and assault. Those charges were later reduced. Police say she was involved on the train, not in the beating on the platform. She has not been charged with murder. Family Court is confidential. The judge denied release to her mother. She is due back December 10.",
-    zh: "她于12月2日向警方自首，最初被控谋杀未遂、结伙袭击和袭击罪，随后降级。警方称她参与了列车上的冲突，但没有参与站台上的殴打。她未被控谋杀。家事法庭程序保密。法官驳回了交由母亲看管的申请。定于12月10日再出庭。",
+    en: "She surrendered on December 2 and was first charged with attempted murder, gang assault and assault. Those charges were later reduced. Police say she was involved on the train, not in the beating on the platform. She has not been charged with murder. Prosecutors said she lives in Stamford, Connecticut, is the 17-year-old’s girlfriend, and had been reported missing ten times in the previous six months; the judge cited that record when she denied release to her mother. Family Court is confidential. December 10 is a fact-finding hearing, where a judge — not a jury — decides whether the charges are proven; they can be dismissed.",
+    zh: "她于12月2日向警方自首，最初被控谋杀未遂、结伙袭击和袭击罪，随后降级。警方称她参与了列车上的冲突，但没有参与站台上的殴打。她未被控谋杀。检方称她住在康涅狄格州斯坦福，是17岁被告的女友，过去半年内十次被报失踪；法官据此驳回交由母亲看管的申请。家事法庭程序保密。12月10日的事实认定聆讯由法官（而非陪审团）裁定指控是否成立，若不成立可予撤销。",
   },
   case_fine: {
     en: "An indictment or petition is an accusation, not proof of guilt. The District Attorney has said there is not yet enough evidence for a hate-crime charge. A member of Congress has asked federal prosecutors to look at federal charges; no federal investigation has been announced.",

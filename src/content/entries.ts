@@ -201,8 +201,8 @@ export const ENTRIES: Entry[] = [
       zh: "最年幼的被告在家事法庭面临谋杀指控",
     },
     body: {
-      en: "The boy, who was 12 at the time of the attack and turned 13 on December 3, is charged in Family Court with a top count of second-degree murder and enters a denial through his lawyer. The judge denies the city’s request to move him to a secure facility, so he stays in non-secure ACS custody. A first placement is capped at about 18 months, but ACS can ask each year to keep him until age 21. The 15-year-old girl’s charges are reduced to attempted assault, theft of services and menacing; police say she took part in the confrontation on the train but not the beating on the platform. The judge denies her lawyer’s request to release her to her mother. Both are due back on December 10. An indictment or petition is an accusation, not proof of guilt.",
-      zh: "这名男孩案发时12岁，12月3日满13岁。他在家事法庭被控以二级谋杀为首的罪名，并通过律师否认指控。法官驳回市府将他转至封闭式羁押的请求，他继续由儿童服务局（ACS）非封闭式看管。首次安置上限约为18个月，但ACS可逐年申请，直至其年满21岁。15岁女孩的指控降为企图袭击、逃票（盗用服务）和恐吓；警方称她参与了列车上的冲突，但没有参与站台上的殴打。法官驳回律师要求将她交由母亲看管的申请。两人定于12月10日再出庭。起诉或呈请只是指控，并不代表有罪。",
+      en: "The boy, who was 12 at the time of the attack and turned 13 on December 3, is charged in Family Court with a top count of second-degree murder and enters a denial through his lawyer. The judge denies the city’s request to move him to a secure facility, so he stays in non-secure ACS custody. A first placement is capped at about 18 months, but ACS can ask each year to keep him until age 21. The hearing also disclosed two other open cases against him, one of them attempted murder in a separate assault. The 15-year-old girl’s charges are reduced to attempted assault, theft of services and menacing; police say she took part in the confrontation on the train but not the beating on the platform. The judge denies her lawyer’s request to release her to her mother. Both are due back on December 10. An indictment or petition is an accusation, not proof of guilt.",
+      zh: "这名男孩案发时12岁，12月3日满13岁。他在家事法庭被控以二级谋杀为首的罪名，并通过律师否认指控。法官驳回市府将他转至封闭式羁押的请求，他继续由儿童服务局（ACS）非封闭式看管。首次安置上限约为18个月，但ACS可逐年申请，直至其年满21岁。庭审同时披露他另有两宗未结案件，其中一宗涉及另一起袭击中的谋杀未遂。15岁女孩的指控降为企图袭击、逃票（盗用服务）和恐吓；警方称她参与了列车上的冲突，但没有参与站台上的殴打。法官驳回律师要求将她交由母亲看管的申请。两人定于12月10日再出庭。起诉或呈请只是指控，并不代表有罪。",
     },
     sources: [
       {
@@ -217,12 +217,25 @@ export const ENTRIES: Entry[] = [
         name: "TIME",
         url: "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
       },
+      {
+        name: "NBC News",
+        url: "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
+      },
+      {
+        name: "Fox News",
+        url: "https://www.foxnews.com/us/13-year-old-suspect-jacky-liang-brooklyn-subway-beating-2-other-open-cases",
+      },
     ],
     media: [
       {
         url: "https://www.youtube.com/watch?v=KDlT455dMhI",
         date: "2026-12-07",
         titleZh: "家属律师谈布鲁克林地铁袭击案中起诉未成年人的法律难题",
+      },
+      {
+        url: "https://www.foxnews.com/us/13-year-old-suspect-jacky-liang-brooklyn-subway-beating-2-other-open-cases",
+        date: "2026-12-07",
+        titleZh: "13岁被告另有两宗未结案件：康尼岛木板路袭击、殴打女同学",
       },
     ],
   },
