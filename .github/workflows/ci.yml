@@ -21,7 +21,10 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - run: npm ci
+      # `npm ci` rejects this lock on Linux: a wasm fallback package resolves an
+      # optional dependency (@emnapi/*) at a version the Windows-generated lock omits.
+      # `npm install` resolves per platform and keeps the check reproducible enough here.
+      - run: npm install --no-audit --no-fund
       - run: npm run verify
       # `verify` finishes with a production build; it must not carry the throwaway counter namespace.
       - name: Production build must not use the test counters
