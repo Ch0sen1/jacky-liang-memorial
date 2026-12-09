@@ -5,7 +5,7 @@ import { defineConfig } from "eslint/config";
 import tseslint from "typescript-eslint";
 
 export default defineConfig(
-  { ignores: ["dist/", ".deploy/", ".astro/", "legacy/", "node_modules/"] },
+  { ignores: ["dist/", ".deploy/", ".pages-work/", ".astro/", "legacy/", "node_modules/"] },
   eslint.configs.recommended,
   ...tseslint.configs.strict,
   ...astro.configs.recommended,

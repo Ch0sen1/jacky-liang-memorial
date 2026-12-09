@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Both languages, both pages.
+Sitemap: https://jiecailiang.me/sitemap.xml

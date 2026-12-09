@@ -1,6 +1,6 @@
 ---
 import "../styles/global.css";
-import { STORAGE_KEYS } from "../config";
+import { SITE_URL, STORAGE_KEYS } from "../config";
 import { CONTRIBUTE_PAGES, PAGES, otherLang, useTranslations, type Lang } from "../i18n";
 
 interface Props {
@@ -36,6 +36,34 @@ const langKey = STORAGE_KEYS.lang;
     <meta property="og:url" content={canonical.href} />
     <meta property="og:image" content={new URL("portrait.jpg", Astro.site).href} />
     <meta name="color-scheme" content="dark light" />
+    {page === "home" && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Person",
+              "@id": `${SITE_URL}/#person`,
+              name: "Jie Cai Liang",
+              alternateName: ["Jacky Liang", "梁杰财"],
+              url: canonical.href,
+              image: new URL("portrait.jpg", Astro.site).href,
+              deathDate: "2026-12-04",
+              description,
+            },
+            {
+              "@type": "WebSite",
+              "@id": `${SITE_URL}/#website`,
+              url: canonical.href,
+              name: title,
+              inLanguage: lang === "zh" ? "zh-CN" : "en",
+              about: { "@id": `${SITE_URL}/#person` },
+            },
+          ],
+        })}
+      />
+    )}
     <!-- Runs before paint: apply the saved theme and send returning visitors to their language. -->
     <script is:inline define:vars={{ lang, otherPage, themeKey, langKey }}>
       try {

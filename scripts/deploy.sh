@@ -23,6 +23,7 @@ echo "▸ staging dist/ on $PAGES_BRANCH"
 git fetch -q origin "$PAGES_BRANCH"
 rm -rf "$WORKTREE"
 git worktree add -q --detach "$WORKTREE" "origin/$PAGES_BRANCH"
+trap 'git worktree remove --force "$WORKTREE" 2>/dev/null || true' EXIT
 find "$WORKTREE" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
 cp -r dist/. "$WORKTREE"/
 
