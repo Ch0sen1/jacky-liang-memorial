@@ -1,12 +1,16 @@
 ---
 import { BROOKLYN_DA_STATEMENT_URL, GOFUNDME_URL } from "../config";
-import { useTranslations, type Lang, type StringKey } from "../i18n";
+import { CONTRIBUTE_PAGES, useTranslations, type Lang, type StringKey } from "../i18n";
 
 interface Props {
   lang: Lang;
+  /** Prefixed to in-page anchors, so the footer also works away from the home page. */
+  linksPrefix?: string;
+  /** Shows the contribute link; off while already on the contribute page. */
+  contribute?: boolean;
 }
 
-const { lang } = Astro.props;
+const { lang, linksPrefix = "", contribute = true } = Astro.props;
 const tr = useTranslations(lang);
 const pageLinks: [href: string, key: StringKey][] = [
   ["#life", "nav_life"],
@@ -30,9 +34,14 @@ const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
         <ul>
           {pageLinks.map(([href, key]) => (
             <li>
-              <a href={href}>{tr(key)}</a>
+              <a href={`${linksPrefix}${href}`}>{tr(key)}</a>
             </li>
           ))}
+          {contribute && (
+            <li>
+              <a href={CONTRIBUTE_PAGES[lang]}>{tr("ft_contribute")}</a>
+            </li>
+          )}
         </ul>
       </div>
       <div>

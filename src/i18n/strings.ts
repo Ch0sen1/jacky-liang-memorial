@@ -299,12 +299,124 @@ export const strings = {
     zh: "部分新闻报道和帖子。视频只有在点击播放后才会加载。",
   },
   cov_voices: {
-    en: "Actors, athletes and artists · {n} posts",
-    zh: "演员、运动员与艺术家 · {n} 则",
+    en: "Expand",
+    zh: "展开",
   },
   cov_voices_lead: {
     en: "Jacky's death reached people far beyond New York. These posts link back to the originals.",
     zh: "梁杰财的离世，触动了许多纽约以外的人。以下帖子均链接到原文。",
+  },
+  ct_title: {
+    en: "Contribute · Jacky Liang, 梁杰财",
+    zh: "参与编辑 · 梁杰财 Jacky Liang",
+  },
+  ct_desc: {
+    en: "How to correct, add to or translate this memorial page. Every claim here carries a source.",
+    zh: "如何更正、补充或翻译这个纪念页面。此处的每个说法都附有来源。",
+  },
+  ct_eyebrow: {
+    en: "Contribute",
+    zh: "参与编辑",
+  },
+  ct_h1: {
+    en: "Help keep this page right",
+    zh: "帮我们把这页写对",
+  },
+  ct_lead: {
+    en: "This is a memorial, not a newsroom. Volunteers build it from published reporting, court records and what the family has said publicly. If something here is wrong, out of date or unfair, we would rather hear it than leave it.",
+    zh: "这是一个纪念页，不是新闻机构。它由志愿者依据公开报道、法庭记录和家属的公开说法维护。如果这里有错误、已经过时或不公平的地方，我们希望知道，而不是让它留在那里。",
+  },
+  ct_ways_h: {
+    en: "Three ways to help",
+    zh: "三种方式",
+  },
+  ct_w1_h: {
+    en: "Report a mistake",
+    zh: "指出错误",
+  },
+  ct_w1_p: {
+    en: "A wrong date, a misspelled name, a dead link, a claim we cannot support — open an issue and say where you read it. A free GitHub account is all it takes.",
+    zh: "日期写错、名字拼错、链接失效、某个说法找不到依据——请提交一个 issue，并写明你是在哪里看到的。只需要一个免费的 GitHub 账号。",
+  },
+  ct_w2_h: {
+    en: "Send the fix yourself",
+    zh: "直接提交修改",
+  },
+  ct_w2_p: {
+    en: "If you are comfortable with git, fork the repository, change the file and open a pull request. Entries live in src/content/entries.ts; interface text in src/i18n/strings.ts.",
+    zh: "如果你熟悉 git，可以复制仓库、改好文件，再提交合并请求（PR）。条目在 src/content/entries.ts，界面文字在 src/i18n/strings.ts。",
+  },
+  ct_w3_h: {
+    en: "Add a gathering or a link",
+    zh: "补充活动或链接",
+  },
+  ct_w3_p: {
+    en: "A city missing from the list, a vigil that moved, a report worth reading: send the link and the date. We check it before it goes up.",
+    zh: "名单里没有的城市、改了地点的守夜、值得一读的报道：把链接和日期发来。我们核实之后再上线。",
+  },
+  ct_rules_h: {
+    en: "What we publish",
+    zh: "我们会发布的内容",
+  },
+  ct_r1: {
+    en: "Every claim carries a source: a court filing, a news report, a statement from the family or an official. No source, no entry.",
+    zh: "每个说法都要有来源：法庭文件、新闻报道、家属或官方的声明。没有来源，就不写。",
+  },
+  ct_r2: {
+    en: "Minors are never named or pictured in either language, no matter how many outlets have named them.",
+    zh: "未成年人的姓名和照片，中英文都不出现，即使已有多家媒体公开。",
+  },
+  ct_r3: {
+    en: "The accused are presumed innocent. Allegations are written as allegations, and the page says when something is only a charge.",
+    zh: "被告在被证明有罪之前应视为无罪。指控就写成指控，页面也会注明目前只是指控。",
+  },
+  ct_r4: {
+    en: "Both languages carry the same facts. A change in one has to be made in the other.",
+    zh: "中英文必须一致。改了一种语言，另一种也要改。",
+  },
+  ct_r5: {
+    en: "The page works with JavaScript off, and no third-party script or tracker is added.",
+    zh: "页面在关闭 JavaScript 时仍可使用，也不加入任何第三方脚本或追踪。",
+  },
+  ct_no_h: {
+    en: "What we do not publish",
+    zh: "我们不会发布的内容",
+  },
+  ct_no_p: {
+    en: "Guesses about who did what beyond what is charged. Fundraising links we cannot verify. Photos of the accused, or of anyone under 18. Text lifted from an outlet without a link back. Anything that could point to where the family lives.",
+    zh: "超出起诉范围的猜测。无法核实的募捐链接。被告或任何未满18岁者的照片。没有回链的媒体原文摘抄。任何可能暴露家属住址的信息。",
+  },
+  ct_mem_h: {
+    en: "Why this page is small and checked",
+    zh: "为什么这一页小而谨慎",
+  },
+  ct_mem_p: {
+    en: "Jacky came to New York in 2022 to cook for other people's families and send money home to his own. He was 42, a husband and a father, and he died nine days after a beating on a subway platform. This page exists so his name is more than a headline — and so that the record stays accurate while the case is still moving.",
+    zh: "杰财在2022年来到纽约，为别人的家庭做饭，把钱寄回自己的家。他42岁，是丈夫，也是父亲。在地铁站台上遭殴打九天后，他离开了。这个页面存在的意义，是让他的名字不只停留在新闻标题上——也让案件仍在推进之时，关于发生了什么的记录始终准确。",
+  },
+  ct_thanks: {
+    en: "Thank you. Every correction makes this a little more true.",
+    zh: "谢谢。每一次更正，都让这一页更接近事实。",
+  },
+  ct_back: {
+    en: "Back to the memorial",
+    zh: "返回纪念页",
+  },
+  ct_repo: {
+    en: "Source on GitHub",
+    zh: "在 GitHub 上查看源码",
+  },
+  ct_issue: {
+    en: "Open an issue",
+    zh: "提交 issue",
+  },
+  ct_guide: {
+    en: "Contributor guide",
+    zh: "贡献指南",
+  },
+  ft_contribute: {
+    en: "Contribute · corrections",
+    zh: "参与编辑 · 更正",
   },
   case_more: {
     en: "More on this case",

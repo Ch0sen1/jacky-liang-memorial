@@ -13,7 +13,6 @@ const { entries, lang } = Astro.props;
 const tr = useTranslations(lang);
 const items = coverageList(entries);
 const voices = voiceList();
-const withCount = (template: string, n: number) => template.replace("{n}", String(n));
 ---
 
 <section id="coverage" style="padding-top:0">
@@ -32,7 +31,7 @@ const withCount = (template: string, n: number) => template.replace("{n}", Strin
     <details class="cov-voices">
       <summary>
         <span class="arrow" aria-hidden="true"></span>
-        <span>{withCount(tr("cov_voices"), voices.length)}</span>
+        <span>{tr("cov_voices")}</span>
       </summary>
       <p class="cov-voices-lead">{tr("cov_voices_lead")}</p>
       <div class="cov">

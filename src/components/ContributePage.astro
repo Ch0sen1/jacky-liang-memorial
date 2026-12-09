@@ -1,0 +1,76 @@
+---
+import { ISSUES_URL, REPO_URL } from "../config";
+import { CONTRIBUTE_PAGES, PAGES, otherLang, useTranslations, type Lang, type StringKey } from "../i18n";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SiteFooter from "./SiteFooter.astro";
+import SiteNav from "./SiteNav.astro";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
+
+const ways: [StringKey, StringKey][] = [
+  ["ct_w1_h", "ct_w1_p"],
+  ["ct_w2_h", "ct_w2_p"],
+  ["ct_w3_h", "ct_w3_p"],
+];
+const rules: StringKey[] = ["ct_r1", "ct_r2", "ct_r3", "ct_r4", "ct_r5"];
+const home = PAGES[lang];
+---
+
+<BaseLayout lang={lang} page="contribute">
+  <SiteNav lang={lang} linksPrefix={home} langHref={CONTRIBUTE_PAGES[otherLang(lang)]} />
+
+  <main class="contribute" id="top">
+    <div class="container">
+      <div class="eyebrow">{tr("ct_eyebrow")}</div>
+      <h1>{tr("ct_h1")}</h1>
+      <p class="lead">{tr("ct_lead")}</p>
+
+      <h2>{tr("ct_ways_h")}</h2>
+      <ol class="ways">
+        {ways.map(([heading, body]) => (
+          <li>
+            <h3>{tr(heading)}</h3>
+            <p>{tr(body)}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="ct-actions">
+        <a class="btn dark sm" href={ISSUES_URL} {...ext}>
+          {tr("ct_issue")}
+        </a>
+        <a class="btn ghost sm" href={REPO_URL} {...ext}>
+          {tr("ct_repo")}
+        </a>
+        <a class="btn ghost sm" href={`${REPO_URL}/blob/main/CONTRIBUTING.md`} {...ext}>
+          {tr("ct_guide")}
+        </a>
+      </p>
+
+      <h2>{tr("ct_rules_h")}</h2>
+      <ul class="rules">
+        {rules.map((key) => (
+          <li>{tr(key)}</li>
+        ))}
+      </ul>
+
+      <h2>{tr("ct_no_h")}</h2>
+      <p>{tr("ct_no_p")}</p>
+
+      <h2>{tr("ct_mem_h")}</h2>
+      <p class="memory">{tr("ct_mem_p")}</p>
+
+      <p class="thanks">{tr("ct_thanks")}</p>
+      <p class="back">
+        <a href={home}>{tr("ct_back")}</a>
+      </p>
+    </div>
+  </main>
+
+  <SiteFooter lang={lang} linksPrefix={home} contribute={false} />
+</BaseLayout>

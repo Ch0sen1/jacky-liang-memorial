@@ -3,9 +3,13 @@ import { PAGES, otherLang, useTranslations, type Lang, type StringKey } from "..
 
 interface Props {
   lang: Lang;
+  /** Prefixed to in-page anchors, so the nav also works on the contribute page. */
+  linksPrefix?: string;
+  /** Language switch target; defaults to the other language's home page. */
+  langHref?: string;
 }
 
-const { lang } = Astro.props;
+const { lang, linksPrefix = "", langHref } = Astro.props;
 const tr = useTranslations(lang);
 const links: [href: string, key: StringKey][] = [
   ["#life", "nav_life"],
@@ -13,18 +17,19 @@ const links: [href: string, key: StringKey][] = [
   ["#case", "nav_case"],
   ["#coverage", "nav_coverage"],
 ];
+const target = (hash: string) => `${linksPrefix}${hash}`;
 ---
 
 <nav>
   <div class="container">
-    <a class="wordmark" href="#top">
+    <a class="wordmark" href={target("#top")}>
       {tr("wm_main")}
       <span>{tr("wm_sub")}</span>
     </a>
     <ul class="navlinks">
       {links.map(([href, key]) => (
         <li>
-          <a href={href}>{tr(key)}</a>
+          <a href={target(href)}>{tr(key)}</a>
         </li>
       ))}
     </ul>
@@ -32,7 +37,7 @@ const links: [href: string, key: StringKey][] = [
       <a
         class="btn ghost lang"
         id="lang"
-        href={PAGES[otherLang(lang)]}
+        href={langHref ?? PAGES[otherLang(lang)]}
         hreflang={tr("other_hreflang")}
         lang={tr("other_hreflang")}
         aria-label={tr("lang_aria")}
@@ -59,7 +64,7 @@ const links: [href: string, key: StringKey][] = [
           ></path>
         </svg>
       </button>
-      <a class="btn dark sm" href="#help">
+      <a class="btn dark sm" href={target("#help")}>
         {tr("nav_help")}
       </a>
       <details class="menu">
@@ -75,7 +80,7 @@ const links: [href: string, key: StringKey][] = [
             </li>
           ))}
           <li>
-            <a href="#help">{tr("nav_help")}</a>
+            <a href={target("#help")}>{tr("nav_help")}</a>
           </li>
         </ul>
       </details>

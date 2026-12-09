@@ -5,6 +5,21 @@ to follow the case. Corrections are as welcome as code. Everything is reviewed b
 maintainer before it reaches <https://jiecailiang.me>, and `main` is protected — nothing
 goes live without a pull request.
 
+On the site: <https://jiecailiang.me/contribute.html> · 中文：<https://jiecailiang.me/zh-contribute.html>
+
+## 中文说明
+
+这一页记录梁杰财身上发生的事，为他的家人、也为关心案件进展的人而写。指正和代码一样受到欢迎。
+
+- 每个说法都要有出处：法庭文件、官方声明、新闻报道。没有出处的内容不写。
+- 未成年人既不写姓名，也不放照片，即使别的媒体已经公开。
+- 被告在判决之前视为无罪，只写指控，不写罪名成立。
+- 数字一律注明「据某某报道，某日」，不做估算，也不把两次募捐或两次请愿的数字相加。
+- 中英文内容必须一致；姓名统一写作「梁杰财」。
+- 不改动别人的照片和视频；页面在关闭 JavaScript 时仍可正常使用。
+
+不会使用 git 也可以帮忙：在 GitHub 上提交一个 issue（事实更正／新活动／失效链接），写清你依据的链接即可。
+
 ## The easy way: a correction, no code
 
 Open one of the issue forms:

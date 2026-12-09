@@ -1,0 +1,111 @@
+/* The contribute page: one column of prose, no sections, no scripts. */
+.contribute {
+  padding: 96px 0 72px;
+}
+.contribute .container {
+  max-width: 1200px;
+}
+/* Left-aligned with the nav's content edge, so the column does not drift right. */
+.contribute .container > * {
+  max-width: 40em;
+}
+.contribute h1 {
+  margin-bottom: 16px;
+}
+.contribute h2 {
+  margin-top: 56px;
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+.contribute h3 {
+  margin-bottom: 6px;
+  font-size: 16px;
+}
+.contribute p,
+.contribute li {
+  font-size: 15px;
+  line-height: 1.68;
+  color: var(--ink-83);
+}
+.contribute .lead {
+  margin-bottom: 8px;
+}
+
+/* numbered ways to help */
+.ways {
+  list-style: none;
+  counter-reset: way;
+  display: grid;
+  gap: 20px;
+}
+.ways li {
+  counter-increment: way;
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  column-gap: 4px;
+}
+.ways li::before {
+  content: counter(way);
+  grid-row: span 2;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  padding-top: 3px;
+}
+.ways h3 {
+  color: var(--ink);
+}
+
+/* the rules */
+.rules {
+  display: grid;
+  gap: 12px;
+  padding-left: 0;
+  list-style: none;
+}
+.rules li {
+  padding-left: 20px;
+  position: relative;
+}
+.rules li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+
+.ct-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 24px;
+}
+.ct-actions a {
+  text-decoration: none;
+}
+
+.memory {
+  padding-left: 16px;
+  border-left: 2px solid var(--line);
+  color: var(--ink) !important;
+}
+.thanks {
+  margin-top: 40px;
+  color: var(--ink) !important;
+}
+.back {
+  margin-top: 32px;
+}
+
+@media (max-width: 480px) {
+  .contribute {
+    padding: 72px 0 56px;
+  }
+  .contribute h2 {
+    margin-top: 40px;
+  }
+}

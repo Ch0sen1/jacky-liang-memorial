@@ -7,6 +7,12 @@ export { LANGS } from "./types";
 /** Output file for each language. Separate pages so both work without JavaScript. */
 export const PAGES: Readonly<Record<Lang, string>> = { en: "index.html", zh: "zh.html" };
 
+/** The contribute page, same idea: one file per language, no JavaScript involved. */
+export const CONTRIBUTE_PAGES: Readonly<Record<Lang, string>> = {
+  en: "contribute.html",
+  zh: "zh-contribute.html",
+};
+
 export const otherLang = (lang: Lang): Lang => (lang === "en" ? "zh" : "en");
 
 export const t = (lang: Lang, key: StringKey): string => strings[key][lang];

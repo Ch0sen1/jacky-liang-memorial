@@ -7,6 +7,10 @@ export const PETITION_URL = "https://www.change.org/p/justice-for-jie-cai-liang-
 export const BROOKLYN_DA_STATEMENT_URL =
   "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/";
 
+/** Where the source and its issue forms live; linked from the contribute page and the footer. */
+export const REPO_URL = "https://github.com/Ch0sen1/jacky-liang-memorial";
+export const ISSUES_URL = `${REPO_URL}/issues/new/choose`;
+
 /**
  * Shared counters (flowers, visits) on abacus.jasoncameron.dev.
  * `npm run build:test` sets PUBLIC_COUNTER_NS so local testing never touches the real counts.

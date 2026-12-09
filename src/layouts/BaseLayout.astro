@@ -1,16 +1,21 @@
 ---
 import "../styles/global.css";
 import { STORAGE_KEYS } from "../config";
-import { PAGES, otherLang, useTranslations, type Lang } from "../i18n";
+import { CONTRIBUTE_PAGES, PAGES, otherLang, useTranslations, type Lang } from "../i18n";
 
 interface Props {
   lang: Lang;
+  /** Which page set this document belongs to: the memorial itself, or the contribute page. */
+  page?: "home" | "contribute";
 }
 
-const { lang } = Astro.props;
+const { lang, page = "home" } = Astro.props;
 const tr = useTranslations(lang);
-const otherPage = PAGES[otherLang(lang)];
-const canonical = new URL(PAGES[lang] === "index.html" ? "/" : PAGES[lang], Astro.site);
+const files = page === "contribute" ? CONTRIBUTE_PAGES : PAGES;
+const otherPage = files[otherLang(lang)];
+const canonical = new URL(files[lang] === "index.html" ? "/" : files[lang], Astro.site);
+const title = tr(page === "contribute" ? "ct_title" : "title");
+const description = tr(page === "contribute" ? "ct_desc" : "desc");
 const themeKey = STORAGE_KEYS.theme;
 const langKey = STORAGE_KEYS.lang;
 ---
@@ -20,14 +25,14 @@ const langKey = STORAGE_KEYS.lang;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{tr("title")}</title>
-    <meta name="description" content={tr("desc")} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
     <link rel="canonical" href={canonical.href} />
-    <link rel="alternate" hreflang="en" href={new URL("/", Astro.site).href} />
-    <link rel="alternate" hreflang="zh-CN" href={new URL("zh.html", Astro.site).href} />
+    <link rel="alternate" hreflang="en" href={new URL(files.en, Astro.site).href} />
+    <link rel="alternate" hreflang="zh-CN" href={new URL(files.zh, Astro.site).href} />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={tr("title")} />
-    <meta property="og:description" content={tr("desc")} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical.href} />
     <meta property="og:image" content={new URL("portrait.jpg", Astro.site).href} />
     <meta name="color-scheme" content="dark light" />

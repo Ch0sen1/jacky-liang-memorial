@@ -2,6 +2,18 @@
 
 An unofficial bilingual (English / 简体中文) memorial for Jie Cai "Jacky" Liang (梁杰财), 1984–2026.
 
+> Jacky came to New York in 2022 and cooked in a Brooklyn kitchen for other people's families,
+> sending the money home to his own. He was 42, a husband and a father. On 25 November 2026 he
+> was beaten on a D train and died nine days later. This site is his name, written down.
+
+> 2022 年，杰财来到纽约，在布鲁克林的厨房里为别人的家庭做饭，把钱寄回自己的家。
+> 他 42 岁，是丈夫，也是父亲。2026 年 11 月 25 日，他在 D 线上遭人殴打，九天后去世。
+> 这个网站，是替他把名字写下来。
+
+Corrections are welcome and wanted — the page is only as good as its sources. Start at
+<https://jiecailiang.me/contribute.html> (中文：<https://jiecailiang.me/zh-contribute.html>), which
+explains what we publish, what we will not, and how to send a fix without touching code.
+
 Static site built with [Astro](https://astro.build) and TypeScript. Every page works with JavaScript turned off;
 scripts only add enhancements (theme toggle, counters, click-to-play video, copy-link, the live "today" line).
 
@@ -40,7 +52,8 @@ src/
   lib/                   pure logic shared by build and browser: dates, timeline, media URLs
   components/            Astro components, one per page section; timeline/ for the timeline
   layouts/BaseLayout     <head>, SEO tags, pre-paint theme/language script
-  pages/                 index.astro → index.html (en), zh.astro → zh.html (zh)
+  pages/                 index.astro → index.html (en), zh.astro → zh.html (zh),
+                         contribute.astro / zh-contribute.astro → the contribute page
   scripts/               browser TypeScript: main.ts starts each feature in isolation
   styles/                tokens, base, one file per section
 scripts/
