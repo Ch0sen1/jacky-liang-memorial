@@ -302,6 +302,10 @@ export const strings = {
     en: "Selected news reports and posts. Videos play here only when you press play.",
     zh: "部分新闻报道和帖子。视频只有在点击播放后才会加载。",
   },
+  case_more: {
+    en: "More on this case",
+    zh: "更多案情",
+  },
   case_eyebrow: {
     en: "The case",
     zh: "案件",
@@ -330,6 +334,10 @@ export const strings = {
     en: "Next: Dec 14 · arraignment and hearing on keeping the case in adult court",
     zh: "下次开庭：12月14日 · 提审，并聆讯是否留在成人法院审理",
   },
+  c1_more: {
+    en: "Arrested December 1 and first charged with attempted murder. The next day, Youth Part Justice Craig Walker sent him to juvenile detention and said the allegations were “very serious charges but again, they are just charges.” A public Change.org petition later asked court leaders to assign a different judge; it is not from the family. On December 7 a grand jury upgraded the case to second-degree murder and related counts. The December 14 hearing, under Raise the Age, decides whether the case stays in adult court. Prosecutors say they will argue to keep it there.",
+    zh: "12月1日被捕，最初被控谋杀未遂。次日，青少年庭法官克雷格·沃克将其羁押于少年拘留所，并称这些“是非常严重的指控，但它们只是指控”。随后一份公众发起的Change.org请愿书要求法院改派法官，并非由家属发起。12月7日，大陪审团将罪名升级为二级谋杀及相关罪名。12月14日的聆讯将根据《提高刑责年龄法》决定案件是否留在成人法院；检方表示将争取留在成人法院。",
+  },
   c2_who: {
     en: "13-year-old boy · 12 at the time",
     zh: "13岁男孩 · 案发时12岁",
@@ -346,6 +354,10 @@ export const strings = {
     en: "Next: Dec 10 · Family Court",
     zh: "下次开庭：12月10日 · 家事法庭",
   },
+  c2_more: {
+    en: "Family Court is confidential under New York law, so filings and testimony are not public the way adult-court records are. He was 12 on the night of the attack and turned 13 on December 3. On December 7 he entered a denial through his lawyer. The city asked for a locked facility; the judge said no. He is due back December 10.",
+    zh: "根据纽约州法律，家事法庭程序保密，案卷和证词不会像成人法院那样公开。他案发当晚12岁，12月3日满13岁。12月7日，他通过律师否认指控。市府要求转至封闭式羁押，法官未予准许。定于12月10日再出庭。",
+  },
   c3_who: {
     en: "15-year-old girl",
     zh: "15岁女孩",
@@ -361,6 +373,10 @@ export const strings = {
   c3_next: {
     en: "Next: Dec 10 · Family Court",
     zh: "下次开庭：12月10日 · 家事法庭",
+  },
+  c3_more: {
+    en: "She surrendered on December 2 and was first charged with attempted murder, gang assault and assault. Those charges were later reduced. Police say she was involved on the train, not in the beating on the platform. She has not been charged with murder. Family Court is confidential. The judge denied release to her mother. She is due back December 10.",
+    zh: "她于12月2日向警方自首，最初被控谋杀未遂、结伙袭击和袭击罪，随后降级。警方称她参与了列车上的冲突，但没有参与站台上的殴打。她未被控谋杀。家事法庭程序保密。法官驳回了交由母亲看管的申请。定于12月10日再出庭。",
   },
   case_fine: {
     en: "An indictment or petition is an accusation, not proof of guilt. The District Attorney has said there is not yet enough evidence for a hate-crime charge. A member of Congress has asked federal prosecutors to look at federal charges; no federal investigation has been announced.",

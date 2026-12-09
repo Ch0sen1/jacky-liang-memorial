@@ -12,6 +12,7 @@ const cases = [1, 2, 3].map((i) => ({
   court: tr(`c${i}_court` as StringKey),
   text: tr(`c${i}_text` as StringKey),
   next: tr(`c${i}_next` as StringKey),
+  more: tr(`c${i}_more` as StringKey),
 }));
 ---
 
@@ -28,6 +29,13 @@ const cases = [1, 2, 3].map((i) => ({
           <div class="eyebrow">{c.who}</div>
           <h3>{c.court}</h3>
           <p>{c.text}</p>
+          <details class="more">
+            <summary>
+              <span class="arrow" aria-hidden="true"></span>
+              {tr("case_more")}
+            </summary>
+            <p>{c.more}</p>
+          </details>
           <div class="next">{c.next}</div>
         </div>
       ))}

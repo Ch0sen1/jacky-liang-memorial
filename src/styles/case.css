@@ -13,6 +13,30 @@
 .case p {
   font-size: 14px;
 }
+.case .more {
+  margin-top: 12px;
+  font-size: 14px;
+}
+.case .more summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+  color: var(--ink);
+}
+.case .more summary::-webkit-details-marker {
+  display: none;
+}
+.case .more summary:focus-visible {
+  outline: none;
+  box-shadow: var(--focus);
+  border-radius: 6px;
+}
+.case .more p {
+  margin-top: 8px;
+  color: var(--ink-83);
+}
 .case .next {
   margin-top: 16px;
   padding-top: 12px;
