@@ -353,8 +353,8 @@ export const ENTRIES: Entry[] = [
       zh: "家属签证获批",
     },
     body: {
-      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed. The next day the family, through its attorney, says: “We are grateful to the mayor and president and thank them for allowing Jacky’s family to be together.”",
-      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。次日，家属通过律师表示：“我们感谢市长和总统，让杰财的家人能够团聚。”",
+      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed. The next day the family, through its attorney, says: “We are grateful to the mayor and president and thank them for allowing Jacky’s family to be together.” His 11-year-old son, a brother and another relative were expected to travel; his 75-year-old mother, who has trouble walking, had not been told he was dead.",
+      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。次日，家属通过律师表示：“我们感谢市长和总统，让杰财的家人能够团聚。”他的11岁儿子、一位兄弟和另一名亲属将一同赴美；他75岁的母亲腿脚不好，家人还没有把死讯告诉她。",
     },
     sources: [
       {
@@ -368,6 +368,14 @@ export const ENTRIES: Entry[] = [
       {
         name: "ABC7 New York",
         url: "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+      },
+      {
+        name: "TVBS",
+        url: "https://news.tvbs.com.tw/world/4062832",
+      },
+      {
+        name: "世界日报",
+        url: "https://www.worldjournal.com/wj/story/121382/9922791",
       },
     ],
   },
@@ -543,6 +551,41 @@ export const ENTRIES: Entry[] = [
       {
         name: "6abc",
         url: "https://6abc.com/post/family-jacky-jie-cai-liang-joins-brooklyn-new-york-march-chef-dies-subway-attack/20125561/",
+      },
+    ],
+  },
+  {
+    id: "flight-home",
+    date: "2026-12-03",
+    category: "life",
+    added: "2026-12-09T08:30:00-08:00",
+    title: {
+      en: "The flight he never boarded",
+      zh: "那张没坐上的机票",
+    },
+    body: {
+      en: "Jacky was due to fly to China on 3 December, eight days after the attack, to see his mother, his wife and his 11-year-old son for a month or two. He bought the ticket in September and came into the restaurant on a day off to tell a colleague about it. He was going back to take his mother for leg massages — “If there is a person who loves you in the world, it must be her,” he wrote in March under a photograph of himself rubbing her legs. The flight left without him: he died on 4 December, a day after he was due to go.",
+      zh: "杰财原定12月3日飞回中国，去看母亲、妻子和11岁的儿子，打算待一两个月。机票是9月买的，他休息日特意回餐馆，把这件事告诉同事。他回去是想带母亲去做腿部按摩——今年3月，他在一张给母亲揉腿的照片下写道：“如果世上有一个人爱你，那一定是她。”那趟航班没有等到他：12月4日，他去世了，比原定的出发日晚了一天。",
+    },
+    sources: [
+      {
+        name: "Gothamist",
+        url: "https://gothamist.com/news/they-beat-him-to-death-for-nothing-colleagues-of-subway-attack-victim-recall-a-family-man",
+      },
+      {
+        name: "世界日报",
+        url: "https://www.worldjournal.com/wj/story/121382/9922791",
+      },
+      {
+        name: "New York Post",
+        url: "https://nypost.com/2026/12/08/us-news/nyc-chef-jacky-liang-was-planning-to-visit-family-in-china-days-after-he-was-killed-in-horiffic-subway-attack-coworker/",
+      },
+    ],
+    media: [
+      {
+        url: "https://gothamist.com/news/they-beat-him-to-death-for-nothing-colleagues-of-subway-attack-victim-recall-a-family-man",
+        date: "2026-12-08",
+        titleZh: "“他们毫无理由地把他打死了”：同事回忆一个顾家的男人",
       },
     ],
   },
