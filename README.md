@@ -60,6 +60,23 @@ legacy/                  the previous Python generator, kept for reference
   throwaway namespace; `deploy.sh` refuses to publish a test build.
 - **Facts**: every entry cites sources; unverified claims are left out; minors are never named.
 
+## Contributing
+
+Issues and pull requests are welcome — corrections especially. Read `CONTRIBUTING.md`: the
+editorial rules there (a source for every claim, no minor named or pictured, bilingual parity,
+works without JavaScript) are enforced in review, and CI runs `npm run verify` on every pull
+request. `main` is protected, so nothing reaches the site without a reviewed pull request.
+
+If you only want to report something, use an issue form — no git needed.
+
+- Fact correction · New gathering · Broken link
+
+## Licence
+
+Code is MIT (`LICENSE`). The writing, translations and photographs are CC BY-ND 4.0
+(`LICENSE-CONTENT.md`) — share and quote with credit and a link, no modified versions, no
+commercial use.
+
 ## Hosting
 
 GitHub Pages (`Ch0sen1/jiecailiang.me`, built files only) with the custom domain `jiecailiang.me` registered at

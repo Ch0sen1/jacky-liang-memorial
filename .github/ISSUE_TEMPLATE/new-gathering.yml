@@ -1,0 +1,50 @@
+name: New gathering
+description: A vigil, march, fundraiser or hearing that is not on the page yet.
+title: "[Gathering] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please link the organiser's own announcement (a Luma, Eventbrite, Partiful or Mobilize page,
+        or the organisation's post). A flyer image on its own is not enough — we have to be able to
+        check the city, the venue and the time.
+  - type: input
+    id: city
+    attributes:
+      label: City
+      placeholder: Boston
+    validations:
+      required: true
+  - type: input
+    id: when
+    attributes:
+      label: Date and local time
+      placeholder: Sat, Dec 12 · 3:00 PM ET
+    validations:
+      required: true
+  - type: input
+    id: venue
+    attributes:
+      label: Venue
+      placeholder: Chinatown Gate, Beach St & Hudson St
+    validations:
+      required: true
+  - type: input
+    id: organiser
+    attributes:
+      label: Organiser
+      placeholder: New England Chinese American Alliance
+  - type: input
+    id: link
+    attributes:
+      label: Registration or announcement link
+      placeholder: https://luma.com/...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Rain date, shuttle, whether the address is sent after RSVP.
+    validations:
+      required: false

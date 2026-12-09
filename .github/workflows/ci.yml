@@ -5,6 +5,13 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -16,3 +23,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run verify
+      # `verify` finishes with a production build; it must not carry the throwaway counter namespace.
+      - name: Production build must not use the test counters
+        run: |
+          if grep -rq "jl-memorial-devtest" dist/index.html dist/zh.html; then
+            echo "Test counter namespace found in a production build"; exit 1
+          fi

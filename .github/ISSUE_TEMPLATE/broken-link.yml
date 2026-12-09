@@ -1,0 +1,30 @@
+name: Broken link
+description: A source, petition, video or preview no longer loads.
+title: "[Link] "
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Which link
+      description: The URL on the page, or the entry it sits under.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Where on the site
+      placeholder: https://jiecailiang.me/index.html#coverage
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens when you open it
+      description: 404, paywall, redirect to a homepage, preview image gone, video removed.
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Working replacement (optional)
+      description: Only if the same story or video is available somewhere stable.

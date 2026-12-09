@@ -1,0 +1,45 @@
+name: Fact correction
+description: Something on the page is wrong, out of date, or missing a source.
+title: "[Fact] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep this accurate. A claim without a source cannot go on the page,
+        so please link what you are relying on — a court record or official statement is best.
+  - type: input
+    id: where
+    attributes:
+      label: Where on the page
+      description: The link with the section or entry, or the entry title.
+      placeholder: https://jiecailiang.me/zh.html#judge-just-charges-d
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What it says now
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: One link per line, with the outlet and date.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Please confirm
+      options:
+        - label: This correction does not name or picture a minor.
+          required: true
+        - label: This is not a request to publish a photo or video from a news outlet or social post.
+          required: true
