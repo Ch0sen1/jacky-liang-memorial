@@ -14,8 +14,8 @@ repository, rather than a public issue. That covers:
 Out of scope: the free counter API (`abacus.jasoncameron.dev`) being inflatable or unreliable,
 spam in issues, and anything requiring control of GitHub or the domain registrar.
 
-There are no secrets in this repository, by design. The deploy step pushes built files to a
-separate Pages repository; if you believe a token has leaked, say so in the report and rotate
+There are no secrets in this repository, by design. The deploy step commits built files to the
+`gh-pages` branch of this same repository; if you believe a token has leaked, say so in the report and rotate
 it rather than quoting it.
 
-[report]: https://github.com/Ch0sen1/jiecailiang.me/security/advisories/new
+[report]: https://github.com/Ch0sen1/jacky-liang-memorial/security/advisories/new

@@ -1,13 +1,15 @@
 #!/usr/bin/env bash
 # Build, verify and publish to GitHub Pages (https://jiecailiang.me).
 #   npm run deploy -- "what changed"
-# .deploy/ is a separate git clone of github.com/Ch0sen1/jiecailiang.me (branch main) that only
-# ever contains the built site. Source code stays in this repo.
+#
+# The built site is committed to the `gh-pages` branch of this same repository, and GitHub Pages
+# serves that branch. Source lives on `main`; the two never mix, and there is no second repo.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 MSG="${1:-Update site}"
-REMOTE="https://github.com/Ch0sen1/jiecailiang.me.git"
+PAGES_BRANCH=gh-pages
+WORKTREE=".pages-work"
 
 echo "▸ verifying (format, lint, types, tests, build)"
 npm run --silent verify
@@ -17,23 +19,19 @@ if grep -q "devtest" dist/index.html; then
   exit 1
 fi
 
-if [ ! -d .deploy/.git ]; then
-  echo "▸ cloning deploy repo"
-  git clone -q "$REMOTE" .deploy
-fi
+echo "▸ staging dist/ on $PAGES_BRANCH"
+git fetch -q origin "$PAGES_BRANCH"
+rm -rf "$WORKTREE"
+git worktree add -q --detach "$WORKTREE" "origin/$PAGES_BRANCH"
+find "$WORKTREE" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+cp -r dist/. "$WORKTREE"/
 
-echo "▸ syncing dist/ → .deploy/"
-export GIT_TERMINAL_PROMPT=0
-git -C .deploy pull -q --rebase origin main || true
-find .deploy -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-cp -r dist/. .deploy/
-
-cd .deploy
+cd "$WORKTREE"
 git add -A
 if git diff --cached --quiet; then
   echo "✓ nothing changed"
   exit 0
 fi
 git commit -q -m "$MSG"
-git push -q origin main
+git push -q origin "HEAD:$PAGES_BRANCH"
 echo "✓ pushed $(git rev-parse --short HEAD). Live in about a minute at https://jiecailiang.me"

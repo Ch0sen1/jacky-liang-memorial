@@ -58,7 +58,7 @@ src/
   styles/                tokens, base, one file per section
 scripts/
   fetch-media.ts         link previews via oEmbed / Open Graph; thumbnails saved to public/media
-  deploy.sh              verify → build → push dist/ to the GitHub Pages repo
+  deploy.sh              verify → build → commit dist/ to the gh-pages branch (what Pages serves)
 tests/                   Vitest unit + content-integrity tests
 legacy/                  the previous Python generator, kept for reference
 ```
@@ -94,5 +94,6 @@ commercial use.
 
 ## Hosting
 
-GitHub Pages (`Ch0sen1/jiecailiang.me`, built files only) with the custom domain `jiecailiang.me` registered at
-GoDaddy (four `A` records to GitHub Pages, `www` CNAME to `ch0sen1.github.io`). HTTPS is enforced.
+GitHub Pages serves the `gh-pages` branch of this repository (built files only; `main` holds the source).
+The custom domain `jiecailiang.me` is registered at GoDaddy (four `A` records to GitHub Pages, `www` CNAME
+to `ch0sen1.github.io`). HTTPS is enforced.
