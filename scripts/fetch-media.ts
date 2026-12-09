@@ -75,7 +75,9 @@ async function fetchX(url: string): Promise<MediaInfo> {
   const body = /<p[^>]*>([\s\S]*?)<\/p>/.exec(j.html)?.[1] ?? "";
   const text = decode(body.replace(/<br\s*\/?>/g, "\n").replace(/<[^>]+>/g, ""))
     .trim()
-    .replace(/\s*pic\.twitter\.com\/\S+$/, "");
+    .replace(/\s*pic\.twitter\.com\/\S+$/, "")
+    // Tweets often use a line holding only a full stop as a spacer; it reads as noise here.
+    .replace(/\n\s*[.·]\s*(?=\n)/g, "");
   const dates = [...j.html.matchAll(/>([A-Z][a-z]+ \d{1,2}, \d{4})<\/a>/g)].map((m) => m[1]);
   const handle = new URL(j.author_url).pathname.replace(/^\/|\/$/g, "");
   return {

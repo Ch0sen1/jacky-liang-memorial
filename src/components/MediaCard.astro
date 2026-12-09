@@ -21,7 +21,13 @@ const ext = { target: "_blank", rel: "noopener noreferrer" } as const;
 const isPost = info.kind === "x" || info.kind === "instagram";
 const postLabel = info.kind === "instagram" ? "Instagram" : "X";
 const byline = isPost
-  ? [info.author + (info.handle ? ` @${info.handle}` : ""), info.posted].filter(Boolean).join(" · ")
+  ? [
+      info.author + (info.handle ? ` @${info.handle}` : ""),
+      // The Coverage card already prints the date above the quote.
+      coverage ? "" : info.posted,
+    ]
+      .filter(Boolean)
+      .join(" · ")
   : "";
 ---
 

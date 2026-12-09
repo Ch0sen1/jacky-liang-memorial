@@ -3,6 +3,7 @@ import { GOFUNDME_URL, PETITION_URL } from "../config";
 import { GATHERINGS, REGIONS, type GatheringRegion } from "../content/gatherings";
 import { useTranslations, type Lang, type StringKey } from "../i18n";
 import { formatWhen, REGION_LABELS } from "../lib/gatherings";
+import { emphasize } from "../lib/emphasis";
 
 interface Props {
   lang: Lang;
@@ -34,7 +35,7 @@ const withCount = (template: string, n: number) => template.replace("{n}", Strin
       <p class="small">{tr("help_small")}</p>
       <div class="petition">
         <h3>{tr("pet_h")}</h3>
-        <p>{tr("pet_text")}</p>
+        <p set:html={emphasize(tr("pet_text"))} />
         <a class="btn ghost" href={PETITION_URL} target="_blank" rel="noopener noreferrer">
           {tr("pet_btn")}
         </a>

@@ -3,6 +3,7 @@ import { CATEGORIES } from "../../content/categories";
 import type { Entry } from "../../content/types";
 import { localize, useTranslations, type Lang } from "../../i18n";
 import { formatLong, formatShort } from "../../lib/dates";
+import { emphasize } from "../../lib/emphasis";
 import MediaCard from "../MediaCard.astro";
 
 interface Props {
@@ -39,7 +40,7 @@ const media = entry.media ?? [];
         {formatLong(entry.date, lang)}
         {upcoming ? tr("upcoming") : ""}
       </p>
-      <p>{localize(entry.body, lang)}</p>
+      <p set:html={emphasize(localize(entry.body, lang))} />
       {media.length > 0 && (
         <div class="media-list">
           {media.map((item) => (

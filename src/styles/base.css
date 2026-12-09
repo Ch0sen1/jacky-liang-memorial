@@ -70,6 +70,16 @@ h3 {
 p + p {
   margin-top: 12px;
 }
+
+/* Numbers that carry weight — ages, sentences, sums, court dates. See lib/emphasis.ts. */
+.n {
+  color: var(--ink);
+  font-weight: 600;
+}
+/* Chinese has no spaces to break at, so a browser will split "21岁" between the two. */
+:lang(zh) .n {
+  white-space: nowrap;
+}
 section {
   padding: 64px 0;
 }

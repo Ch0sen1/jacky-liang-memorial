@@ -152,6 +152,19 @@ export const ENTRIES: Entry[] = [
         url: GOFUNDME_URL,
       },
     ],
+    media: [
+      {
+        url: "https://x.com/gofundme/status/2129928757917995429",
+        date: "2026-12-07",
+        titleZh:
+          "梁杰财是布鲁克林一家粤菜馆的厨师长，为养家每天工作11小时。上月，他在下班回家途中在地铁上遭到袭击，脑部受到严重损伤。九天后，他去世了。",
+      },
+      {
+        url: "https://x.com/JacksonWang852/status/2130219309796659244",
+        date: "2026-12-08",
+        titleZh: "愿他安息。没有人应该遭受这样的暴力。不要仇恨，不要报复。更多的爱与公义。",
+      },
+    ],
   },
   {
     id: "murder-indictment",

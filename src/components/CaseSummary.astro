@@ -1,5 +1,6 @@
 ---
 import { useTranslations, type Lang, type StringKey } from "../i18n";
+import { emphasize } from "../lib/emphasis";
 
 interface Props {
   lang: Lang;
@@ -28,15 +29,15 @@ const cases = [1, 2, 3].map((i) => ({
         <div class="card case">
           <div class="eyebrow">{c.who}</div>
           <h3>{c.court}</h3>
-          <p>{c.text}</p>
+          <p set:html={emphasize(c.text)} />
           <details class="more">
             <summary>
               <span class="arrow" aria-hidden="true"></span>
               {tr("case_more")}
             </summary>
-            <p>{c.more}</p>
+            <p set:html={emphasize(c.more)} />
           </details>
-          <div class="next">{c.next}</div>
+          <div class="next" set:html={emphasize(c.next)} />
         </div>
       ))}
     </div>
