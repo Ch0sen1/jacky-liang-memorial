@@ -16,7 +16,7 @@ export const UCA_PHONE = "304-362-9935";
 export const UCA_EMAIL = "info@ucausa.org";
 
 /** Days that have a gathering. Used for the date label and for formatting the time. */
-export type GatheringDay = "2026-12-12" | "2026-12-13" | "2026-12-15" | "2026-12-19";
+export type GatheringDay = "2026-12-10" | "2026-12-12" | "2026-12-13" | "2026-12-15" | "2026-12-19";
 
 /** Time zone of the start time. Shown as ET / PT ... in English, spelled out in Chinese. */
 export type TimeZoneAbbr = "ET" | "CT" | "MT" | "PT";
@@ -50,6 +50,105 @@ const BAY_AREA = "https://luma.com/Liang1212SV";
 
 export const GATHERINGS: readonly Gathering[] = [
   // --- New York -------------------------------------------------------------------------
+  {
+    id: "jackson-heights",
+    city: { en: "Jackson Heights, Queens", zh: "皇后区杰克逊高地" },
+    venue: {
+      en: "Diversity Plaza, 37th Rd between Broadway and 74th St",
+      zh: "多元文化广场（Diversity Plaza），37路、百老汇大道与74街之间",
+    },
+    start: "18:00",
+    tz: "ET",
+    day: "2026-12-10",
+    region: "ny",
+    url: "https://www.worldjournal.com/wj/story/121382/9931054",
+    note: {
+      en: "Candlelight vigil by Restore Roosevelt Avenue; bring a candle.",
+      zh: "Restore Roosevelt Avenue 主办的烛光守夜，请自带蜡烛。",
+    },
+  },
+  {
+    id: "city-hall-park",
+    city: { en: "Manhattan, City Hall Park", zh: "曼哈顿市政厅公园" },
+    venue: {
+      en: "West side of City Hall Park, along Broadway",
+      zh: "市政厅公园西侧，百老汇大道沿线人行道",
+    },
+    start: "12:00",
+    end: "15:00",
+    tz: "ET",
+    day: "2026-12-12",
+    region: "ny",
+    url: "https://www.worldjournal.com/wj/story/121382/9931054",
+    note: {
+      en: "“Speak for justice, against violence” — International Culture Exchange Center.",
+      zh: "国际文化交流中心主办，主题「为正义发声、反对暴力」。",
+    },
+  },
+  {
+    id: "flushing-prayer",
+    city: { en: "Flushing, Queens", zh: "皇后区法拉盛" },
+    venue: { en: "Flushing Library, 41-17 Main St", zh: "法拉盛图书馆门前，41-17 Main St" },
+    start: "13:00",
+    end: "15:00",
+    tz: "ET",
+    day: "2026-12-12",
+    region: "ny",
+    url: "https://www.worldjournal.com/wj/story/121382/9931054",
+    note: {
+      en: "Public prayer for community safety, with Chinese Christian groups.",
+      zh: "社区安全公开祈祷会，由基督教华人同工会与角声佈道团等合办。",
+    },
+  },
+  {
+    id: "mineola",
+    city: { en: "Mineola, Long Island", zh: "长岛米尼奥拉" },
+    venue: {
+      en: "Theodore Roosevelt Executive & Legislative Building, 1550 Franklin Ave",
+      zh: "西奥多·罗斯福行政立法大楼，1550 Franklin Ave",
+    },
+    start: "12:00",
+    tz: "ET",
+    day: "2026-12-12",
+    region: "ny",
+    url: "https://www.worldjournal.com/wj/story/121382/9931054",
+    note: {
+      en: "Called by Nassau County Executive Bruce Blakeman; open to all.",
+      zh: "纳苏郡郡长布莱克曼（Bruce Blakeman）发起，向所有人开放。",
+    },
+  },
+  {
+    id: "great-neck",
+    city: { en: "Great Neck, Long Island", zh: "长岛大颈" },
+    venue: { en: "Firefighters Park, 30 Grace Ave", zh: "消防员公园（Firefighters Park），30 Grace Ave" },
+    start: "16:30",
+    end: "18:00",
+    tz: "ET",
+    day: "2026-12-12",
+    region: "ny",
+    url: "https://www.worldjournal.com/wj/story/121382/9931054",
+    note: {
+      en: "Candlelight vigil with the Chinese associations of Great Neck, Manhasset, Port Washington, Roslyn and nearby towns.",
+      zh: "烛光守夜，由大颈、曼哈塞、华盛顿港、罗斯林等地华人社团合办。",
+    },
+  },
+  {
+    id: "memorial-run",
+    city: { en: "New York, New Jersey and Connecticut", zh: "纽约、新泽西、康涅狄格" },
+    venue: {
+      en: "Eight start points; 4.2 miles, run or walk",
+      zh: "8 个集合点，4.2 英里，可跑可走",
+    },
+    start: "08:00",
+    tz: "ET",
+    day: "2026-12-12",
+    region: "ny",
+    url: "https://jackyliang42.org/",
+    note: {
+      en: "Misty Mountain Runners; most starts at 8 am, one mile for every year of his life.",
+      zh: "岚山跑团发起，多数集合点上午 8 时出发，每一年生命跑一英里。",
+    },
+  },
   {
     id: "new-york",
     city: { en: "New York City (Brooklyn)", zh: "纽约（布鲁克林）" },

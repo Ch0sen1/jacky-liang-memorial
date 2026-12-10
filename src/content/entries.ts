@@ -5,6 +5,99 @@ import type { Entry } from "./types";
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
   {
+    id: "federal-review",
+    date: "2026-12-10",
+    category: "officials",
+    added: "2026-12-10T01:40:00-08:00",
+    title: {
+      en: "A federal review is requested, and a “Jacky’s Law” proposed",
+      zh: "有人要求联邦介入，也有人提出“梁杰财法案”",
+    },
+    body: {
+      en: "Rep. Nicole Malliotakis writes to the U.S. Attorney for the Eastern District of New York asking the Justice Department and the FBI to open an independent review, and to see whether federal hate-crime law — or federal law on violence against people on public transit — supports charges. In Chinatown, the Greater Chinatown Community Association and local Democratic leaders propose a “Jacky’s Law”: more officers on the system, and changes to bail and juvenile justice. One Republican congresswoman, Nancy Mace, calls for the death penalty for the 17-year-old; neither New York nor federal law allows that for a minor.",
+      zh: "联邦众议员马利奥塔基斯（Nicole Malliotakis）致函纽约东区联邦检察官，要求司法部与联邦调查局展开独立调查，并研究能否依联邦仇恨犯罪法，或依联邦关于公共交通上针对个人暴力的法律提出指控。在华埠，大华埠民权联盟与当地民主党领袖提出“梁杰财法案”：增派警力，并改革保释与青少年司法制度。共和党众议员南希·梅斯则主张对17岁被告判处死刑——纽约州和联邦法律都不允许对未成年人判处死刑。",
+    },
+    sources: [
+      {
+        name: "新唐人",
+        url: "https://www.ntdtv.com/gb/2026/12/10/a104157841.html",
+      },
+      {
+        name: "世界日报",
+        url: "https://www.worldjournal.com/wj/story/121381/9928842",
+      },
+      {
+        name: "BRTV新闻",
+        url: "https://c.m.163.com/news/a/LDPG0GN70514AM4I.html",
+      },
+    ],
+  },
+  {
+    id: "prior-record",
+    date: "2026-12-09",
+    category: "case",
+    added: "2026-12-09T14:20:00-08:00",
+    title: {
+      en: "What was already on the 17-year-old’s record",
+      zh: "17岁被告此前的记录",
+    },
+    body: {
+      en: "Law-enforcement sources told the New York Post on 9 December that the 17-year-old charged with Jacky’s murder had already amassed a record of more than half a dozen violent crimes before this attack; HK01, citing US reports, describes them as assault, robbery and illegal gun possession. Because he was a minor at the time, those cases went through Family Court and the files are sealed, so the details cannot be checked against court documents. ABC7 reported the same day that all three defendants had prior arrests. None of this is a finding in this case: he is charged, not convicted, and the presumption of innocence still applies.",
+      zh: "12月9日，《纽约邮报》引述执法部门消息人士称，被控谋杀梁杰财的17岁被告在此案之前，已有六起以上暴力犯罪的记录；香港01引述美国媒体报道，这些案件涉及伤害、抢劫和非法持枪。由于他当时尚未成年，案件都走家事法院程序，档案已经封存，细节无法与法院文件核对。ABC7同日报道说，三名被告此前都曾被逮捕。需要说清楚：这些都不是本案的认定——他目前是被起诉，并未定罪，仍然适用无罪推定。",
+    },
+    sources: [
+      {
+        name: "New York Post",
+        url: "https://nypost.com/2026/12/09/us-news/inside-the-violent-past-of-nyc-teen-accused-in-jacky-liangs-murder/",
+      },
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/story/jacky-liang-killing-teen-suspects-have-history-nyc-arrests/20137308/",
+      },
+      {
+        name: "HK01",
+        url: "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420159/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%BE%8E%E5%AA%92-17%E6%AD%B2%E7%96%91%E7%8A%AF%E6%9B%BE2%E5%B9%B46%E5%BA%A6%E6%B6%89%E6%9A%B4%E5%8A%9B%E6%A1%88-%E6%B6%B5%E5%82%B7%E4%BA%BA%E6%90%B6%E5%8A%AB%E9%9D%9E%E6%B3%95%E6%8C%81%E6%A7%8D",
+      },
+    ],
+  },
+  {
+    id: "resting-place",
+    date: "2026-12-09",
+    category: "life",
+    highlight: true,
+    added: "2026-12-09T08:10:00-08:00",
+    title: {
+      en: "Where he is resting, and what the family asks",
+      zh: "停灵之处，以及家属的请求",
+    },
+    body: {
+      en: "Jacky is at the Wan Shou funeral home on 13th Avenue, in the Bay Ridge part of Brooklyn. The funeral will be held after his relatives arrive, and no date has been announced. It will be the family’s own service — no outside speakers — and the family has asked for a quiet memorial without visitors. Through officials in his home town of Enping they have asked more than once that people not come to offer condolences in person, and that his 75-year-old mother be kept from the news for as long as those around her can manage it. A community leader helping the family, Hu Sicong, told Southern Plus on 10 December that the funeral would be on 18 December; neither the funeral home nor the family has confirmed that date yet.",
+      zh: "梁杰财的遗体停放在布碌仑湾脊区十三大道的万寿殡仪馆。葬礼要等亲属抵美之后再办，日期尚未公布。悼念会由家属自己办，不设外部嘉宾登台，家属希望安静、不被打扰地悼念。家属通过老家恩平当地的部门多次表示：希望外界不要前去慰问；也希望暂时瞒着他75岁的母亲，能瞒多久算多久。协助家属的恩平侨领胡思聪12月10日对南方+说，葬礼将在12月18日举行；殡仪馆和家属目前都还没有正式确认这个日期。",
+    },
+    sources: [
+      {
+        name: "侨报",
+        url: "https://www.qiaobaous.com/article/219783.html",
+      },
+      {
+        name: "星岛日报",
+        url: "https://www.singtaousa.com/2026/12/09/news/usa/liang-jiecai-funeral-fundraising/",
+      },
+      {
+        name: "凤凰视频",
+        url: "https://v.ifeng.com/c/8yiZhEPqazA",
+      },
+      {
+        name: "南方+",
+        url: "https://static.nfnews.com/content/202612/10/c13069238.html",
+      },
+      {
+        name: "九派新闻",
+        url: "https://www.sina.cn/news/detail/5373935618624426.html",
+      },
+    ],
+  },
+  {
     id: "national-jacky-liang-day",
     date: "2026-12-12",
     category: "community",
@@ -131,21 +224,25 @@ export const ENTRIES: Entry[] = [
   },
   {
     id: "fundraiser-8m",
-    date: "2026-12-08",
+    date: "2026-12-09",
     category: "community",
-    added: "2026-12-08T12:00:00-08:00",
+    added: "2026-12-09T16:00:00-08:00",
     title: {
-      en: "Family fundraiser passes $8 million",
-      zh: "家属筹款突破800万美元",
+      en: "Family fundraiser passes $9.5 million, goal raised to $12.1 million",
+      zh: "家属筹款突破950万美元，目标上调至1210万美元",
     },
     body: {
-      en: "The GoFundMe started by Jacky’s cousin, Jiming Wu, passes $8 million from more than 110,000 donations, and its goal is raised to $9.5 million. The money is for his wife, his 11-year-old son and his 75-year-old mother, and for medical, travel and living costs. The total changes quickly; the fundraiser page has the current amount.",
-      zh: "梁杰财的表弟吴继明发起的GoFundMe筹款，收到超过11万笔捐款，金额突破800万美元，目标已上调至950万美元。善款用于照顾他的妻子、11岁的儿子和75岁的母亲，并支付医疗、旅行和生活费用。金额变化很快，请以筹款页面为准。",
+      en: "The GoFundMe started by Jacky’s cousin, Jiming Wu, passes $9.5 million on the evening of 9 December with more than 130,000 donations; several reports put it above $10 million by the end of the day, and one calls it the largest GoFundMe campaign of 2026. The goal has been raised again, to $12.1 million. The money is for his wife, his 11-year-old son and his 75-year-old mother — medical, travel and funeral costs, and living expenses. The total changes hourly; the fundraiser page has the current amount.",
+      zh: "梁杰财的表弟吴集明发起的GoFundMe，12月9日晚突破950万美元，捐款超过13万笔；当天稍晚有报道称已超过1000万美元，并称它已是GoFundMe今年规模最大的筹款。目标金额再次上调，至1210万美元。善款用于他的妻子、11岁儿子和75岁母亲，支付医疗、旅行、葬礼和生活费用。金额每小时都在变，请以筹款页面为准。",
     },
     sources: [
       {
-        name: "The National Desk",
-        url: "https://thenationaldesk.com/news/americas-news-now/deadly-beating-gofundme-for-jacky-liangs-family-surpasses-8m-after-fatal-subway-attack-jie-cai-jacky-liang-chinese-immigrant-train-platform-teenagers-teenage-suspects-children-murder-homicide-death-investigation-true-crime-fundraiser-donatations",
+        name: "澎湃新闻／江门日报",
+        url: "https://www.thepaper.cn/newsDetail_forward_34663110",
+      },
+      {
+        name: "大纪元",
+        url: "https://www.epochtimes.com/gb/26/12/9/n14904102.htm",
       },
       {
         name: "GoFundMe",
@@ -353,8 +450,8 @@ export const ENTRIES: Entry[] = [
       zh: "家属签证获批",
     },
     body: {
-      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed. The next day the family, through its attorney, says: “We are grateful to the mayor and president and thank them for allowing Jacky’s family to be together.” His 11-year-old son, a brother and another relative were expected to travel; his 75-year-old mother, who has trouble walking, had not been told he was dead.",
-      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。次日，家属通过律师表示：“我们感谢市长和总统，让杰财的家人能够团聚。”他的11岁儿子、一位兄弟和另一名亲属将一同赴美；他75岁的母亲腿脚不好，家人还没有把死讯告诉她。",
+      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed. The next day the family, through its attorney, says: “We are grateful to the mayor and president and thank them for allowing Jacky’s family to be together.” Twelve relatives have been cleared to travel — from China, Taiwan and Venezuela, according to the President — and Taiwan’s foreign ministry says it helped its citizens with the paperwork. On 9 December his cousin said the visas were largely arranged and the family was waiting on passports. His 75-year-old mother, who has trouble walking and has no smartphone, had still not been told he was dead.",
+      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。次日，家属通过律师表示：“我们感谢市长和总统，让杰财的家人能够团聚。”已有12名亲属获准来美——据总统说，他们来自中国、台湾和委内瑞拉——台湾外交部表示已协助在台亲属办理相关手续。12月9日，他的表弟说签证已基本办妥，正在等护照。他75岁的母亲腿脚不好、家里没有智能手机，家人至今没有把死讯告诉她。",
     },
     sources: [
       {
@@ -368,6 +465,10 @@ export const ENTRIES: Entry[] = [
       {
         name: "ABC7 New York",
         url: "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+      },
+      {
+        name: "世界日报",
+        url: "https://www.worldjournal.com/wj/story/121618/9931262",
       },
       {
         name: "TVBS",

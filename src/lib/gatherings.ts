@@ -6,6 +6,7 @@ import type { Gathering, GatheringDay, GatheringRegion, TimeZoneAbbr } from "../
 import type { Lang, Localized } from "../i18n/types";
 
 const WEEKDAY: Readonly<Record<GatheringDay, Localized>> = {
+  "2026-12-10": { en: "Thu", zh: "周四" },
   "2026-12-12": { en: "Sat", zh: "周六" },
   "2026-12-13": { en: "Sun", zh: "周日" },
   "2026-12-15": { en: "Tue", zh: "周二" },
@@ -13,6 +14,7 @@ const WEEKDAY: Readonly<Record<GatheringDay, Localized>> = {
 };
 
 const MONTH_DAY: Readonly<Record<GatheringDay, Localized>> = {
+  "2026-12-10": { en: "Dec 10", zh: "12月10日" },
   "2026-12-12": { en: "Dec 12", zh: "12月12日" },
   "2026-12-13": { en: "Dec 13", zh: "12月13日" },
   "2026-12-15": { en: "Dec 15", zh: "12月15日" },
