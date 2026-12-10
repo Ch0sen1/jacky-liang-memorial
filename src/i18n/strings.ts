@@ -115,16 +115,16 @@ export const strings = {
     zh: "场已举行的悼念与集会，截至12月8日",
   },
   stat3_v: {
-    en: "$8M+",
-    zh: "800万+",
+    en: "$9.5M+",
+    zh: "950万+",
   },
   stat3_l: {
-    en: "Raised for his family, as of Dec 8",
-    zh: "美元善款，截至12月8日",
+    en: "Raised for his family, as of Dec 9",
+    zh: "美元善款，截至12月9日",
   },
   stat4_v: {
-    en: "110K+",
-    zh: "11万+",
+    en: "130K+",
+    zh: "13万+",
   },
   stat4_l: {
     en: "Donations from strangers and friends",
@@ -494,6 +494,58 @@ export const strings = {
     en: "She surrendered on December 2 and was first charged with attempted murder, gang assault and assault. Those charges were later reduced. Police say she was involved on the train, not in the beating on the platform. She has not been charged with murder. Prosecutors said she lives in Stamford, Connecticut, is the 17-year-old’s girlfriend, and had been reported missing ten times in the previous six months; the judge cited that record when she denied release to her mother. Family Court is confidential. December 10 is a fact-finding hearing, where a judge — not a jury — decides whether the charges are proven; they can be dismissed.",
     zh: "她于12月2日向警方自首，最初被控谋杀未遂、结伙袭击和袭击罪，随后降级。警方称她参与了列车上的冲突，但没有参与站台上的殴打。她未被控谋杀。检方称她住在康涅狄格州斯坦福，是17岁被告的女友，过去半年内十次被报失踪；法官据此驳回交由母亲看管的申请。家事法庭程序保密。12月10日的事实认定聆讯由法官（而非陪审团）裁定指控是否成立，若不成立可予撤销。",
   },
+  law_eyebrow: {
+    en: "The family’s lawyers",
+    zh: "家属的律师",
+  },
+  law_h2: {
+    en: "Three patent lawyers, working for free",
+    zh: "三位无偿代理的专利律师",
+  },
+  law_lead: {
+    en: "The family is represented pro bono by three lawyers from Groombridge, Wu, Baughman & Stone, a New York patent firm, brought in through The Asian American Foundation. They speak for the family and follow the hearings; the prosecution itself is the District Attorney’s.",
+    zh: "家属由纽约专利律所 Groombridge, Wu, Baughman & Stone 的三位律师无偿代理，经亚裔美国人基金会（TAAF）牵线。他们代表家属发声、跟进庭审；提起公诉的是地区检察官，不是他们。",
+  },
+  law_undergrad: {
+    en: "College",
+    zh: "本科",
+  },
+  law_school: {
+    en: "Law",
+    zh: "法学院",
+  },
+  law_rank_college: {
+    en: "U.S.",
+    zh: "全美",
+  },
+  law_rank_law: {
+    en: "Law",
+    zh: "法学院",
+  },
+  law_rank_ip: {
+    en: "IP law",
+    zh: "知识产权",
+  },
+  law_years: {
+    en: "years in practice",
+    zh: "年执业",
+  },
+  law_est: {
+    en: "estimated from graduation dates",
+    zh: "按毕业年份推算",
+  },
+  law_image: {
+    en: "Download the image (for sharing)",
+    zh: "下载分享图",
+  },
+  law_fine: {
+    en: "Rankings are U.S. News: 2027 Best National Universities, and 2026 Best Law Schools and Intellectual Property Law (ties included). ≈ marks an estimate. The firm does not publish how many cases each lawyer has handled.",
+    zh: "排名来自 U.S. News：2027 全美大学排名，2026 法学院排名及知识产权法专业排名（含并列）。≈ 为推算值。律所未公布每位律师的代理案件数。",
+  },
+  law_sources: {
+    en: "Sources",
+    zh: "来源",
+  },
   case_fine: {
     en: "An indictment or petition is an accusation, not proof of guilt. The District Attorney has said there is not yet enough evidence for a hate-crime charge. A member of Congress has asked federal prosecutors to look at federal charges; no federal investigation has been announced.",
     zh: "起诉或呈请只是指控，并不代表有罪。地区检察官表示，目前尚无足够证据提出仇恨犯罪指控。一名联邦议员已要求联邦检方审查是否适用联邦罪名；联邦方面尚未宣布任何调查。",
@@ -591,8 +643,8 @@ export const strings = {
     zh: "杰财，安息。",
   },
   ft_updated: {
-    en: "Last updated December 8, 2026",
-    zh: "最后更新：2026年12月8日",
+    en: "Last updated December 9, 2026",
+    zh: "最后更新：2026年12月9日",
   },
   fl_laid: {
     en: "You laid a flower today",

@@ -9,6 +9,7 @@ import CaseSummary from "./CaseSummary.astro";
 import Coverage from "./Coverage.astro";
 import Help from "./Help.astro";
 import Hero from "./Hero.astro";
+import LegalTeam from "./LegalTeam.astro";
 import Life from "./Life.astro";
 import SiteFooter from "./SiteFooter.astro";
 import SiteNav from "./SiteNav.astro";
@@ -40,6 +41,7 @@ const pageDataJson = JSON.stringify(pageData).replace(/</g, "\\u003c");
   <Life lang={lang} />
   <Timeline entries={ENTRIES} lang={lang} today={today} />
   <CaseSummary lang={lang} />
+  <LegalTeam lang={lang} />
   <Coverage entries={ENTRIES} lang={lang} />
   <Help lang={lang} />
   <SiteFooter lang={lang} />

@@ -1,0 +1,97 @@
+---
+import { LAWYER_SOURCES, LAWYERS, type Ranking } from "../content/lawyers";
+import { useTranslations, type Lang, type StringKey } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const rankLabel = (r: Ranking) => tr(`law_rank_${r.kind}` as StringKey);
+const image = `/media/lawyers/lawyers-${lang}.png`;
+---
+
+<section id="lawyers">
+  <div class="container">
+    <div class="eyebrow">{tr("law_eyebrow")}</div>
+    <h2>{tr("law_h2")}</h2>
+    <p class="lead" style="margin-top:16px;max-width:40em">
+      {tr("law_lead")}
+    </p>
+
+    <div class="lawyers">
+      {LAWYERS.map((l) => (
+        <article class="card lawyer" id={l.id}>
+          <header>
+            <img src={l.photo} alt={l.name} width="72" height="72" loading="lazy" decoding="async" />
+            <div>
+              <h3>
+                {l.name}
+                {l.nameZh && (
+                  <span class="zh-name" lang="zh">
+                    {l.nameZh}
+                  </span>
+                )}
+              </h3>
+              <p class="role">{l.title[lang]}</p>
+            </div>
+          </header>
+          <p class="on-case">{l.onCase[lang]}</p>
+          <ul class="schools">
+            {l.schools.map((s) => (
+              <li>
+                <span class="level">{tr(s.level === "law" ? "law_school" : "law_undergrad")}</span>
+                <span class="school">
+                  <b>{s.name[lang]}</b>
+                  <span class="detail">{s.detail[lang]}</span>
+                </span>
+                <span class="ranks">
+                  {s.rankings.map((r) => (
+                    <span class={`rank ${r.kind}`}>
+                      {rankLabel(r)} #{r.rank}
+                    </span>
+                  ))}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <dl class="numbers">
+            <div>
+              <dt>
+                {l.years.estimated ? "≈" : ""}
+                {l.years.value}
+              </dt>
+              <dd>
+                {tr("law_years")}
+                {l.years.estimated && <span class="est">{tr("law_est")}</span>}
+              </dd>
+            </div>
+            <div>
+              <dt class:list={{ quiet: l.cases.en === "Not public" }}>{l.cases[lang]}</dt>
+              <dd>{l.casesNote[lang]}</dd>
+            </div>
+          </dl>
+        </article>
+      ))}
+    </div>
+
+    <p class="share">
+      <a class="btn ghost sm" href={image} download>
+        {tr("law_image")}
+      </a>
+    </p>
+    <p class="fine">{tr("law_fine")}</p>
+    <p class="fine sources">
+      {tr("law_sources")}:{" "}
+      {LAWYER_SOURCES.map((s, i) => (
+        <>
+          {i > 0 && ", "}
+          <a href={s.url} rel="noopener">
+            {s.name}
+          </a>
+        </>
+      ))}
+    </p>
+  </div>
+</section>
