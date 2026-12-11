@@ -11,7 +11,6 @@ import Help from "./Help.astro";
 import Hero from "./Hero.astro";
 import LegalTeam from "./LegalTeam.astro";
 import Life from "./Life.astro";
-import OneMinute from "./OneMinute.astro";
 import SiteFooter from "./SiteFooter.astro";
 import SiteNav from "./SiteNav.astro";
 import Stats from "./Stats.astro";
@@ -39,7 +38,6 @@ const pageDataJson = JSON.stringify(pageData).replace(/</g, "\\u003c");
 <BaseLayout lang={lang}>
   <SiteNav lang={lang} />
   <Hero lang={lang} />
-  <OneMinute lang={lang} />
   <Stats lang={lang} />
   <Life lang={lang} />
   <Timeline entries={ENTRIES} lang={lang} today={today} />

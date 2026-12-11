@@ -566,38 +566,6 @@ export const strings = {
     en: "An indictment or petition is an accusation, not proof of guilt. The District Attorney has said there is not yet enough evidence for a hate-crime charge. A member of Congress has asked federal prosecutors to look at federal charges; no federal investigation has been announced.",
     zh: "起诉或呈请只是指控，并不代表有罪。地区检察官表示，目前尚无足够证据提出仇恨犯罪指控。一名联邦议员已要求联邦检方审查是否适用联邦罪名；联邦方面尚未宣布任何调查。",
   },
-  brief_eyebrow: {
-    en: "In one minute",
-    zh: "一分钟看懂",
-  },
-  brief_actions: {
-    en: "What you can do now",
-    zh: "现在能做的三件事",
-  },
-  brief_a1: {
-    en: "Donate to the family",
-    zh: "给家属捐款",
-  },
-  brief_a1n: {
-    en: "$11.1M of a $12.1M goal, organised by his cousin.",
-    zh: "已筹1100万，目标1210万，由他的表弟发起。",
-  },
-  brief_a2: {
-    en: "Sign the petition",
-    zh: "签署请愿",
-  },
-  brief_a2n: {
-    en: "More than 140,000 people asking for a different judge.",
-    zh: "逾14万人要求更换主审法官。",
-  },
-  brief_a3: {
-    en: "Find a gathering",
-    zh: "查找悼念活动",
-  },
-  brief_a3n: {
-    en: "Rallies on 12 December in 47 cities, including New York.",
-    zh: "12月12日，包括纽约在内的47个城市有悼念活动。",
-  },
   help_eyebrow: {
     en: "How to help",
     zh: "如何帮助",
