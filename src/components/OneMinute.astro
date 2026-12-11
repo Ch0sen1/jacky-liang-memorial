@@ -1,0 +1,53 @@
+---
+import { GOFUNDME_URL, PETITION_URL } from "../config";
+import { BRIEF_FACTS } from "../content/brief";
+import { localize, useTranslations, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+---
+
+<section id="brief">
+  <div class="container">
+    <div class="brief">
+      <div class="brief-main">
+        <div class="eyebrow">{tr("brief_eyebrow")}</div>
+        <dl class="brief-facts">
+          {BRIEF_FACTS.map((f) => (
+            <div>
+              <dt>{localize(f.label, lang)}</dt>
+              <dd>{localize(f.text, lang)}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+
+      <div class="brief-do">
+        <h3>{tr("brief_actions")}</h3>
+        <ol class="brief-steps">
+          <li>
+            <a href={GOFUNDME_URL} target="_blank" rel="noopener noreferrer">
+              {tr("brief_a1")}
+            </a>
+            <span>{tr("brief_a1n")}</span>
+          </li>
+          <li>
+            <a href={PETITION_URL} target="_blank" rel="noopener noreferrer">
+              {tr("brief_a2")}
+            </a>
+            <span>{tr("brief_a2n")}</span>
+          </li>
+          <li>
+            <a href="#help">{tr("brief_a3")}</a>
+            <span>{tr("brief_a3n")}</span>
+          </li>
+        </ol>
+        <p class="brief-updated">{tr("ft_updated")}</p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,8 +1,4 @@
 /* the three defendants */
-.sus-lead {
-  margin-top: 16px;
-  max-width: 44em;
-}
 .suspects {
   display: grid;
   gap: 16px;

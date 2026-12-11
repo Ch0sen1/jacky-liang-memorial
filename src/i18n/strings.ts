@@ -91,8 +91,8 @@ export const strings = {
     zh: "梁杰财遗像",
   },
   hero_lead: {
-    en: "A hardworking chef, a loving father, a devoted husband, and a responsible son.",
-    zh: "勤劳的厨师，慈爱的父亲，忠诚的丈夫，孝顺的儿子。",
+    en: "He cooked for a living, was raising an 11-year-old son, and sent money home to his mother in Enping, Guangdong.",
+    zh: "他做厨师养家，有一个11岁的儿子，还一直寄钱回广东恩平给母亲。",
   },
   cta_support: {
     en: "Support his family",
@@ -148,7 +148,7 @@ export const strings = {
   },
   life_p1: {
     en: "Around 2022 he moved to New York to build a better life for his family, and in his spare time he was learning English. His cousin, Jiming Wu, wrote that Jacky worked more than eleven hours a day in a kitchen, leaving home before sunrise and coming back long after dark.",
-    zh: "2022年前后，他来到纽约，为家人打拼更好的生活，业余时间学习英语。他的表弟吴继明写道，杰财每天在厨房工作超过十一个小时，天未亮就出门，天黑很久才回家。",
+    zh: "2022年前后，他来到纽约，为家人打拼更好的生活，业余时间学习英语。他的表弟吴集明写道，杰财每天在厨房工作超过十一个小时，天未亮就出门，天黑很久才回家。",
   },
   life_quote: {
     en: "“Behind every dish he served was a man working tirelessly to provide for the people he loved.”",
@@ -435,8 +435,8 @@ export const strings = {
     zh: "司法程序进展",
   },
   case_lead: {
-    en: "Three minors were arrested. Because of their ages, their cases are heard in different courts.",
-    zh: "三名未成年人被捕。由于年龄不同，他们的案件由不同的法院审理。",
+    en: "Three teenagers were arrested. Their ages decide which court hears each case.",
+    zh: "三名少年被捕。年龄不同，案件分别在两个法院审理。",
   },
   c1_who: {
     en: "17-year-old boy",
@@ -510,10 +510,6 @@ export const strings = {
     en: "Who is charged in Jacky’s death",
     zh: "被控致梁杰财死亡的三人",
   },
-  sus_lead: {
-    en: "No names and no photographs. Two of the three are minors in confidential Family Court proceedings, and none of them has been convicted — an accusation is not proof.",
-    zh: "不放姓名，也不放照片。三人中有两人是未成年人，案件在保密的家庭法院审理；三人都还没有被定罪——起诉不等于有罪。",
-  },
   sus_fine: {
     en: "Background comes from hearings and published reporting, cited on each card. The two minors’ records are confidential; what is said about them here comes from prosecutors, their lawyers, or the police officials named.",
     zh: "以上背景均来自庭上披露与公开报道，每张卡片下附来源。两名未成年人的案卷保密；关于他们的说法均出自上列检方、律师或警务官员。",
@@ -570,6 +566,38 @@ export const strings = {
     en: "An indictment or petition is an accusation, not proof of guilt. The District Attorney has said there is not yet enough evidence for a hate-crime charge. A member of Congress has asked federal prosecutors to look at federal charges; no federal investigation has been announced.",
     zh: "起诉或呈请只是指控，并不代表有罪。地区检察官表示，目前尚无足够证据提出仇恨犯罪指控。一名联邦议员已要求联邦检方审查是否适用联邦罪名；联邦方面尚未宣布任何调查。",
   },
+  brief_eyebrow: {
+    en: "In one minute",
+    zh: "一分钟看懂",
+  },
+  brief_actions: {
+    en: "What you can do now",
+    zh: "现在能做的三件事",
+  },
+  brief_a1: {
+    en: "Donate to the family",
+    zh: "给家属捐款",
+  },
+  brief_a1n: {
+    en: "$11.1M of a $12.1M goal, organised by his cousin.",
+    zh: "已筹1100万，目标1210万，由他的表弟发起。",
+  },
+  brief_a2: {
+    en: "Sign the petition",
+    zh: "签署请愿",
+  },
+  brief_a2n: {
+    en: "More than 140,000 people asking for a different judge.",
+    zh: "逾14万人要求更换主审法官。",
+  },
+  brief_a3: {
+    en: "Find a gathering",
+    zh: "查找悼念活动",
+  },
+  brief_a3n: {
+    en: "Rallies on 12 December in 47 cities, including New York.",
+    zh: "12月12日，包括纽约在内的47个城市有悼念活动。",
+  },
   help_eyebrow: {
     en: "How to help",
     zh: "如何帮助",
@@ -580,7 +608,7 @@ export const strings = {
   },
   help_lead: {
     en: "His cousin, Jiming Wu, organized a fundraiser for Jacky’s wife, son and mother.",
-    zh: "他的表弟吴继明为杰财的妻子、儿子和母亲发起了筹款。",
+    zh: "他的表弟吴集明为杰财的妻子、儿子和母亲发起了筹款。",
   },
   use1: {
     en: "Medical and hospital costs",
@@ -663,8 +691,8 @@ export const strings = {
     zh: "杰财，安息。",
   },
   ft_updated: {
-    en: "Last updated December 9, 2026",
-    zh: "最后更新：2026年12月9日",
+    en: "Last updated December 10, 2026",
+    zh: "最后更新：2026年12月10日",
   },
   fl_laid: {
     en: "You laid a flower today",
