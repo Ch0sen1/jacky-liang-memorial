@@ -194,3 +194,12 @@
     width: 104px;
   }
 }
+/* Timeline cards are the main reading path: give the news photo more room. */
+.ev .mcard .thumb {
+  width: 176px;
+}
+@media (max-width: 640px) {
+  .ev .mcard .thumb {
+    width: 120px;
+  }
+}

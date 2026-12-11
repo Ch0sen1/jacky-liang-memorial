@@ -17,6 +17,11 @@ const tr = useTranslations(lang);
 const anchor = `${entry.id}-d`;
 const separator = lang === "zh" ? "：" : ": ";
 const media = entry.media ?? [];
+const paragraphs = localize(entry.body, lang)
+  .split("\n\n")
+  .map((part) => part.trim())
+  .filter(Boolean);
+const [firstParagraph = "", ...restParagraphs] = paragraphs;
 ---
 
 <li
@@ -40,7 +45,10 @@ const media = entry.media ?? [];
         {formatLong(entry.date, lang)}
         {upcoming ? tr("upcoming") : ""}
       </p>
-      <p set:html={emphasize(localize(entry.body, lang))} />
+      <p set:html={emphasize(firstParagraph)} />
+      {restParagraphs.map((part) => (
+        <p set:html={emphasize(part)} />
+      ))}
       {media.length > 0 && (
         <div class="media-list">
           {media.map((item) => (

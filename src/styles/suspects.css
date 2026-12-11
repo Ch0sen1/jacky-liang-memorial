@@ -1,0 +1,83 @@
+/* the three defendants */
+.sus-lead {
+  margin-top: 16px;
+  max-width: 44em;
+}
+.suspects {
+  display: grid;
+  gap: 16px;
+  margin-top: 32px;
+}
+@media (min-width: 900px) {
+  .suspects {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+.suspect {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.suspect header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 84px;
+}
+.sus-num {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--line);
+  border-radius: 9999px;
+  color: var(--muted);
+  font-size: 26px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+}
+.suspect h3 {
+  font-size: 17px;
+  font-weight: 600;
+}
+.sus-status {
+  margin-top: 3px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.sus-facts {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+}
+.sus-facts dt {
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+:lang(zh) .sus-facts dt {
+  letter-spacing: 0;
+  text-transform: none;
+}
+.sus-facts dd {
+  margin: 3px 0 0;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.sus-src {
+  margin-top: auto;
+  font-size: 13px;
+  color: var(--muted);
+}
+.sus-src a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.sus-fine {
+  margin-top: 20px;
+  max-width: 46em;
+}

@@ -34,6 +34,10 @@ export const strings = {
     en: "The case",
     zh: "案件",
   },
+  nav_suspects: {
+    en: "The accused",
+    zh: "三名被告",
+  },
   nav_coverage: {
     en: "Coverage",
     zh: "报道",
@@ -115,12 +119,12 @@ export const strings = {
     zh: "场已举行的悼念与集会，截至12月8日",
   },
   stat3_v: {
-    en: "$9.5M+",
-    zh: "950万+",
+    en: "$11M+",
+    zh: "1100万+",
   },
   stat3_l: {
-    en: "Raised for his family, as of Dec 9",
-    zh: "美元善款，截至12月9日",
+    en: "Raised for his family, as of Dec 10",
+    zh: "美元善款，截至12月10日",
   },
   stat4_v: {
     en: "130K+",
@@ -497,6 +501,22 @@ export const strings = {
   law_eyebrow: {
     en: "The family’s lawyers",
     zh: "家属的律师",
+  },
+  sus_eyebrow: {
+    en: "The three defendants",
+    zh: "三名被告",
+  },
+  sus_h2: {
+    en: "Who is charged in Jacky’s death",
+    zh: "被控致梁杰财死亡的三人",
+  },
+  sus_lead: {
+    en: "No names and no photographs. Two of the three are minors in confidential Family Court proceedings, and none of them has been convicted — an accusation is not proof.",
+    zh: "不放姓名，也不放照片。三人中有两人是未成年人，案件在保密的家庭法院审理；三人都还没有被定罪——起诉不等于有罪。",
+  },
+  sus_fine: {
+    en: "Background comes from hearings and published reporting, cited on each card. The two minors’ records are confidential; what is said about them here comes from prosecutors, their lawyers, or the police officials named.",
+    zh: "以上背景均来自庭上披露与公开报道，每张卡片下附来源。两名未成年人的案卷保密；关于他们的说法均出自上列检方、律师或警务官员。",
   },
   law_h2: {
     en: "Three patent lawyers, working for free",

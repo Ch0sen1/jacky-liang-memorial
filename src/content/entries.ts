@@ -5,6 +5,37 @@ import type { Entry } from "./types";
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
   {
+    id: "courtroom-video",
+    date: "2026-12-10",
+    category: "community",
+    added: "2026-12-10T02:30:00-08:00",
+    title: {
+      en: "The courtroom video that became China’s top search",
+      zh: "庭上的画面，在中国成为热搜第一",
+    },
+    body: {
+      en: "Footage from the 7 December Family Court hearing spreads across Chinese social media on 9 and 10 December and becomes the country’s most-searched topic: the 13-year-old sits in the courtroom looking at his phone, and the 15-year-old walks in smiling and waves to relatives in the gallery. Outside afterwards, her mother swings at a reporter. Both are charged, not convicted, and no defendant is named on this page.",
+      zh: "12月7日家事法院庭上的画面，9日至10日在中国社交平台迅速传播，冲上当天热搜第一：13岁被告在庭上看着手机，15岁少女走进法庭时面带微笑、向旁听席上的家人挥手；散庭后，她的母亲在庭外对一名记者挥拳。两人目前都是被起诉、尚未定罪，本站不公布三名被告的姓名。",
+    },
+    sources: [
+      {
+        name: "澎湃新闻",
+        url: "https://www.thepaper.cn/newsDetail_forward_34659343",
+      },
+      {
+        name: "上观新闻",
+        url: "https://www.jfdaily.com/sgh/detail?id=4109185",
+      },
+      {
+        name: "CBS New York",
+        url: "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/",
+      },
+    ],
+    media: [
+      { url: "https://www.cbsnews.com/newyork/news/nyc-subway-attack-family-court-hearing/", date: "2026-12-10" },
+    ],
+  },
+  {
     id: "federal-review",
     date: "2026-12-10",
     category: "officials",
@@ -57,6 +88,12 @@ export const ENTRIES: Entry[] = [
       {
         name: "HK01",
         url: "https://www.hk01.com/%E5%8D%B3%E6%99%82%E5%9C%8B%E9%9A%9B/60420159/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88-%E7%BE%8E%E5%AA%92-17%E6%AD%B2%E7%96%91%E7%8A%AF%E6%9B%BE2%E5%B9%B46%E5%BA%A6%E6%B6%89%E6%9A%B4%E5%8A%9B%E6%A1%88-%E6%B6%B5%E5%82%B7%E4%BA%BA%E6%90%B6%E5%8A%AB%E9%9D%9E%E6%B3%95%E6%8C%81%E6%A7%8D",
+      },
+    ],
+    media: [
+      {
+        url: "https://nypost.com/2026/12/09/us-news/inside-the-violent-past-of-nyc-teen-accused-in-jacky-liangs-murder/",
+        date: "2026-12-09",
       },
     ],
   },
@@ -169,6 +206,12 @@ export const ENTRIES: Entry[] = [
         url: "https://www.straitstimes.com/world/united-states/17-year-old-boy-indicted-on-murder-charges-in-the-chinese-chefs-new-york-subway-beating-death",
       },
     ],
+    media: [
+      {
+        url: "https://www.nbcnewyork.com/news/local/charges-in-chefs-nyc-subway-beating-death-upgraded-to-murder-as-outrage-mounts/6580631/",
+        date: "2026-12-10",
+      },
+    ],
   },
   {
     id: "subway-security",
@@ -224,16 +267,16 @@ export const ENTRIES: Entry[] = [
   },
   {
     id: "fundraiser-8m",
-    date: "2026-12-09",
+    date: "2026-12-10",
     category: "community",
-    added: "2026-12-09T16:00:00-08:00",
+    added: "2026-12-10T02:10:00-08:00",
     title: {
-      en: "Family fundraiser passes $9.5 million, goal raised to $12.1 million",
-      zh: "家属筹款突破950万美元，目标上调至1210万美元",
+      en: "The family fundraiser passes $11 million — the biggest on GoFundMe this year",
+      zh: "家属筹款突破1100万美元，成为GoFundMe今年最大的一笔",
     },
     body: {
-      en: "The GoFundMe started by Jacky’s cousin, Jiming Wu, passes $9.5 million on the evening of 9 December with more than 130,000 donations; several reports put it above $10 million by the end of the day, and one calls it the largest GoFundMe campaign of 2026. The goal has been raised again, to $12.1 million. The money is for his wife, his 11-year-old son and his 75-year-old mother — medical, travel and funeral costs, and living expenses. The total changes hourly; the fundraiser page has the current amount.",
-      zh: "梁杰财的表弟吴集明发起的GoFundMe，12月9日晚突破950万美元，捐款超过13万笔；当天稍晚有报道称已超过1000万美元，并称它已是GoFundMe今年规模最大的筹款。目标金额再次上调，至1210万美元。善款用于他的妻子、11岁儿子和75岁母亲，支付医疗、旅行、葬礼和生活费用。金额每小时都在变，请以筹款页面为准。",
+      en: "The GoFundMe started by Jacky’s cousin, Jiming Wu, stands at $11,129,620 on the morning of 10 December, from more than 130,000 donations, against a goal raised to $12.1 million. Reporters call it the largest campaign on GoFundMe this year. The money is for his wife, his 11-year-old son and his 75-year-old mother — medical, travel and funeral costs, and living expenses. The total changes hourly; the fundraiser page has the current amount.",
+      zh: "梁杰财的表弟吴集明发起的GoFundMe，12月10日上午显示为11,129,620美元，捐款超过13万笔，目标已上调至1210万美元；有记者称它已是GoFundMe今年规模最大的一笔筹款。善款用于他的妻子、11岁儿子和75岁母亲，支付医疗、旅行、葬礼和生活费用。金额每小时都在变，请以筹款页面为准。",
     },
     sources: [
       {
@@ -285,6 +328,12 @@ export const ENTRIES: Entry[] = [
       {
         name: "NBC News",
         url: "https://www.nbcnews.com/news/us-news/charges-17-year-old-subway-attack-brooklyn-chef-upgraded-murder-rcna613351",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.pbs.org/newshour/nation/deadly-new-york-subway-beating-sparks-a-protest-from-china",
+        date: "2026-12-07",
       },
     ],
   },
@@ -479,6 +528,12 @@ export const ENTRIES: Entry[] = [
         url: "https://www.worldjournal.com/wj/story/121382/9922791",
       },
     ],
+    media: [
+      {
+        url: "https://nwasianweekly.com/2026/12/trump-approves-visa-requests-for-family-of-jacky-liang-subway-assault-victim/",
+        date: "2026-12-06",
+      },
+    ],
   },
   {
     id: "judge-petition",
@@ -491,8 +546,8 @@ export const ENTRIES: Entry[] = [
       zh: "请愿要求更换主审法官",
     },
     body: {
-      en: "A Change.org petition started by Lingfang Wang asks court leaders to review Justice Craig Walker’s handling of the case and assign another judge. It says it is asking for fair proceedings, not a set outcome. It is a public petition, not from the family.",
-      zh: "王凌芳在Change.org发起请愿，要求法院管理层独立审查沃克法官对本案的处理，并将案件改派其他法官。请愿书表示，诉求是公正的程序，而不是预设的判决结果。这是公众请愿，并非由家属发起。",
+      en: "A Change.org petition started by Lingfang Wang asks court leaders to review Justice Craig Walker’s handling of the case and assign another judge. It says it is asking for fair proceedings, not a set outcome. It is a public petition, not from the family. By 9 December more than 140,000 people had signed.",
+      zh: "王凌芳在Change.org发起请愿，要求法院管理层独立审查沃克法官对本案的处理，并将案件改派其他法官。请愿书表示，诉求是公正的程序，而不是预设的判决结果。这是公众请愿，并非由家属发起。到12月9日，签名已超过14万人。",
     },
     sources: [
       {
@@ -608,6 +663,12 @@ export const ENTRIES: Entry[] = [
       {
         name: "GoFundMe",
         url: GOFUNDME_URL,
+      },
+    ],
+    media: [
+      {
+        url: "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+        date: "2026-12-04",
       },
     ],
   },
@@ -756,8 +817,8 @@ export const ENTRIES: Entry[] = [
       zh: "法官称“只是指控”引发争议",
     },
     body: {
-      en: "At a Youth Part appearance, Supreme Court Justice Craig Walker sends the 17-year-old to juvenile detention. He tells him the allegations are “very serious charges but again, they are just charges,” and urges him to use the programs in detention. The remarks later draw wide public criticism. Defendants are presumed innocent.",
-      zh: "在青少年法庭（Youth Part）出庭时，州最高法院法官克雷格·沃克下令将17岁被告羁押于少年拘留所。他对被告说，这些“是非常严重的指控，但它们只是指控”，并劝他利用拘留所内的课程。这番话后来引发广泛批评。被告在定罪前应被推定无罪。",
+      en: "At a Youth Part appearance, Supreme Court Justice Craig Walker sends the 17-year-old to juvenile detention. He tells him the allegations are “very serious charges but again, they are just charges,” urges him to use the programs in detention, says “I have high hopes for you,” and tells him to keep “a very open mind” with the stress of the case. The remarks later draw wide public criticism. Defendants are presumed innocent.",
+      zh: "在青少年法庭（Youth Part）出庭时，州最高法院法官克雷格·沃克下令将17岁被告羁押于少年拘留所。他对被告说，这些“是非常严重的指控，但它们只是指控”，劝他利用拘留所内的课程，还说“我对你寄予厚望”，要他在压力之下“保持非常开放的心态”。这番话后来引发广泛批评。被告在定罪前应被推定无罪。",
     },
     sources: [
       {

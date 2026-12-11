@@ -1,0 +1,60 @@
+---
+import { SUSPECTS } from "../content/suspects";
+import { localize, useTranslations, type Lang } from "../i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const tr = useTranslations(lang);
+const label = (age: string) => (lang === "zh" ? `${age}岁被告` : `The ${age}-year-old`);
+---
+
+<section id="suspects">
+  <div class="container">
+    <div class="eyebrow">{tr("sus_eyebrow")}</div>
+    <h2>{tr("sus_h2")}</h2>
+    <p class="lead sus-lead">{tr("sus_lead")}</p>
+
+    <div class="suspects">
+      {SUSPECTS.map((s) => (
+        <article class="card suspect" id={s.id}>
+          <header>
+            <span class="sus-num" aria-hidden="true">
+              {s.age}
+            </span>
+            <div>
+              <h3>{label(s.age)}</h3>
+              <p class="sus-status">{localize(s.status, lang)}</p>
+            </div>
+          </header>
+
+          <dl class="sus-facts">
+            {s.facts.map((f) => (
+              <div>
+                <dt>{localize(f.label, lang)}</dt>
+                <dd>{localize(f.text, lang)}</dd>
+              </div>
+            ))}
+          </dl>
+
+          <p class="sus-src">
+            {tr("sources")}
+            {lang === "zh" ? "：" : ": "}
+            {s.sources.map((src, i) => (
+              <>
+                {i > 0 && ", "}
+                <a href={src.url} target="_blank" rel="noopener noreferrer">
+                  {src.name}
+                </a>
+              </>
+            ))}
+          </p>
+        </article>
+      ))}
+    </div>
+
+    <p class="fine sus-fine">{tr("sus_fine")}</p>
+  </div>
+</section>
