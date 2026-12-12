@@ -5,6 +5,35 @@ import type { Entry } from "./types";
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
   {
+    id: "video-before-attack",
+    date: "2026-12-11",
+    category: "case",
+    added: "2026-12-11T10:40:00-08:00",
+    title: {
+      en: "The minutes before the attack, on video",
+      zh: "事发前车厢内的画面",
+    },
+    body: {
+      en: "The New York Post publishes footage recorded on the D train on the night of 25 November, in the minutes before Jacky was attacked. It was shot by a friend of the three teenagers. On the video the three laugh and shout crude sexual taunts at each other and at a passenger, and two of them scuffle; the two boys press the girl against the doors. Then the youngest — 12 at the time — walks down the car to Jacky, who is seated after his shift, and knocks the cap off his head. Jacky hits back, pushes the girl into a seat and, as the doors open, runs out onto the platform. The boys follow him, and the recording carries on through the beating: once Jacky is on the ground a voice says “He’s dying,” another answers “He’s cooked,” and someone says “We have to go.” It is the first public look at how the confrontation began — the 13-year-old’s lawyer had said Jacky started it. All three are charged, none has been convicted, and no defendant is named on this page.",
+      zh: "《纽约邮报》公布了一段D线车厢内的视频，拍摄者是三名青少年的一名朋友，时间是11月25日晚事发前的几分钟。画面中三人一路大声说着粗俗的性玩笑，也取笑一名乘客，两名男孩互相扭打，把15岁少女按在车门上。随后当时12岁的男孩走到下班后坐着的梁杰财面前，打掉了他头上的帽子。梁杰财还手，把少女推到座位上，趁车门打开跑向站台；两名男孩追了出去。录像一直拍到殴打过程：梁杰财倒地后，镜头后有人说“他要死了”，另一人回答“他完了，被打昏了”，随后有人喊“我们得走”。这是外界第一次看到冲突是怎么开始的——此前13岁被告的律师称是梁杰财先挑起冲突。三人目前均被起诉、尚未定罪，本站不公布被告姓名。",
+    },
+    sources: [
+      {
+        name: "New York Post",
+        url: "https://nypost.com/2026/12/11/us-news/repulsive-video-shows-vile-behavior-of-teens-charged-in-jacky-liang-murder-moments-before-horrific-attack/",
+      },
+    ],
+    media: [
+      {
+        // The Post's preview image is a collage of the 13-year-old's face; kept as a text
+        // card on purpose, so the site doesn't publish a minor's photograph.
+        url: "https://nypost.com/2026/12/11/us-news/repulsive-video-shows-vile-behavior-of-teens-charged-in-jacky-liang-murder-moments-before-horrific-attack/",
+        date: "2026-12-11",
+        titleZh: "《纽约邮报》独家：三名被告施暴前在车厢内的言行（含视频）",
+      },
+    ],
+  },
+  {
     id: "courtroom-video",
     date: "2026-12-10",
     category: "community",

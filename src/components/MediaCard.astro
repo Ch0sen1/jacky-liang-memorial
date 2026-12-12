@@ -68,9 +68,11 @@ const byline = isPost
   </div>
 ) : (
   <div class="mcard art">
-    <a class="thumb" href={url} {...ext} tabindex="-1" aria-hidden="true">
-      {info.thumb && <img src={info.thumb} alt="" loading="lazy" />}
-    </a>
+    {info.thumb && (
+      <a class="thumb" href={url} {...ext} tabindex="-1" aria-hidden="true">
+        <img src={info.thumb} alt="" loading="lazy" />
+      </a>
+    )}
     <div class="minfo">
       {coverage && <span class="mwhen">{formatLong(item.date, lang)}</span>}
       <span class="mkind">

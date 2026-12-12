@@ -295,5 +295,13 @@
   "author": "CBS News",
   "provider": "CBS News",
   "thumb": "media/pg-news-com-newyork-news-nyc-subway-attack-family-court-hearing.jpg"
+ },
+ "https://nypost.com/2026/12/11/us-news/repulsive-video-shows-vile-behavior-of-teens-charged-in-jacky-liang-murder-moments-before-horrific-attack/": {
+  "kind": "article",
+  "url": "https://nypost.com/2026/12/11/us-news/repulsive-video-shows-vile-behavior-of-teens-charged-in-jacky-liang-murder-moments-before-horrific-attack/",
+  "title": "Exclusive | Repulsive video shows vile behavior of teens charged in Jacky Liang murder moments before horrific attack",
+  "author": "New York Post",
+  "provider": "New York Post",
+  "thumb": null
  }
 }
