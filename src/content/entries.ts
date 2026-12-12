@@ -5,6 +5,39 @@ import type { Entry } from "./types";
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
   {
+    id: "national-compact-violent-crime",
+    date: "2026-12-10",
+    category: "officials",
+    added: "2026-12-12T01:30:00-08:00",
+    highlight: true,
+    title: {
+      en: "Trump signs an order built on this case",
+      zh: "特朗普签署行政令，把本案搬上全国议程",
+    },
+    body: {
+      en: "President Trump signs an executive order establishing the “National Compact to Defeat Violent Crime”, and cites Jacky Liang in the speech at the FBI National Academy graduation in Quantico.\n\nThe order directs Attorney General Todd Blanche to draft model state legislation within 45 days: minimum terms of 30 years to life, or life without parole, for serious violent felonies; pretrial detention for repeat felons; gang enforcement; civil penalties against state and local officials or judges judged too lenient; and prosecuting minors who commit serious violent crimes as adults. States that join the compact get priority for federal grants, law enforcement deployments and training.\n\nIn the remarks Trump called the 13-year-old charged in the case “a sick, sick kid”, said he did not care “if he’s 12 years old or 100 years old”, and called the 18-month Family Court maximum “a disgrace”. He said he had called President Xi Jinping and that about 14 or 15 relatives were coming from China for the funeral.\n\nThe order does not change this case. The youngest defendant was 12 at the time of the attack, so New York law keeps him in Family Court, where the initial maximum is 18 months in a juvenile facility. Stateline notes the compact arrives while violent crime nationwide is falling at a record pace.",
+      zh: "12月10日，特朗普在弗吉尼亚州匡蒂科的FBI国家学院毕业典礼上签署行政令，设立「National Compact to Defeat Violent Crime」（击败暴力犯罪全国公约），讲话中引用了梁杰财案。\n\n行政令要求司法部长布兰奇（Todd Blanche）在45天内起草示范州法：严重暴力重罪最低30年至终身、或终身不得假释；多次重罪者审前羁押；清除帮派；对「过度宽纵」的州和地方官员、法官施加民事处罚；未成年人实施严重暴力犯罪按成人起诉。加入公约的州可优先获得联邦拨款、联邦警力部署与培训。\n\n讲话中，特朗普称本案13岁被告是「a sick, sick kid」（病态的孩子），说自己「不在乎他12岁还是100岁」，并称家事法院18个月的上限是「disgrace」（耻辱）。他说自己致电习近平，约十四五位家属将来美参加葬礼。\n\n这份行政令不改变本案：最年幼的被告作案时12岁，纽约州法使其只能留在家事法院审理，初步最高刑为少年机构18个月。Stateline指出，全美暴力犯罪正以创纪录的速度下降，这份公约正是在此时推出。",
+    },
+    sources: [
+      {
+        name: "White House fact sheet",
+        url: "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-establishes-the-national-compact-to-defeat-violent-crime/",
+      },
+      {
+        name: "TIME",
+        url: "https://time.com/article/2026/12/11/donald-trump-executive-order-compact-states-violent-crimes-youth-adults-jacky-liang/",
+      },
+      {
+        name: "Stateline",
+        url: "https://stateline.org/2026/12/11/trump-pushes-states-to-adopt-tougher-criminal-penalties-prosecute-more-minors-as-adults/",
+      },
+      {
+        name: "New York Post",
+        url: "https://nypost.com/2026/12/10/us-news/trump-rips-into-nys-juvenile-laws-after-killing-of-jacky-liang-calls-for-life-sentences/",
+      },
+    ],
+  },
+  {
     id: "video-before-attack",
     date: "2026-12-11",
     category: "case",
