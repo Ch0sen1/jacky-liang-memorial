@@ -303,5 +303,14 @@
   "author": "New York Post",
   "provider": "New York Post",
   "thumb": "media/pg-charged-in-jacky-liang-murder-moments-before-horrific-attack.jpg"
+ },
+ "https://www.youtube.com/watch?v=ZiAquhiTNGA": {
+  "kind": "youtube",
+  "url": "https://www.youtube.com/watch?v=ZiAquhiTNGA",
+  "id": "ZiAquhiTNGA",
+  "title": "Exclusive: Watch Teens’ Vile Behavior in the Minutes Before Deadly Subway Stomp on Jacky Liang",
+  "author": "New York Post",
+  "provider": "YouTube",
+  "thumb": "media/yt-ZiAquhiTNGA.jpg"
  }
 }

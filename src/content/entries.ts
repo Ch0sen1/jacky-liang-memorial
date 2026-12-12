@@ -25,6 +25,11 @@ export const ENTRIES: Entry[] = [
     ],
     media: [
       {
+        url: "https://www.youtube.com/watch?v=ZiAquhiTNGA",
+        date: "2026-12-11",
+        titleZh: "《纽约邮报》独家：施暴前车厢内的言行",
+      },
+      {
         url: "https://nypost.com/2026/12/11/us-news/repulsive-video-shows-vile-behavior-of-teens-charged-in-jacky-liang-murder-moments-before-horrific-attack/",
         date: "2026-12-11",
         titleZh: "《纽约邮报》独家：三名被告施暴前在车厢内的言行（含视频）",
