@@ -40,9 +40,9 @@ is written.
    contested, two independent outlets.
 2. **Unverified claims stay out.** If something has one source, say so in the pull request
    and link that source. Silence is better than a rumour on a page like this.
-3. **Never name or picture a minor.** No names, no faces, no mugshots, no school, no
-   neighbourhood — not even where a headline or a video description names them. Delete
-   identifying detail rather than trimming it.
+3. **Names and photographs come from published reporting or court records.** Use what an
+   outlet or a filing has already published; do not infer an identity, and do not add an image
+   we cannot source.
 4. **Defendants are presumed innocent.** Describe charges, hearings and rulings, never guilt.
 5. **Numbers are reported figures, never our estimates.** Crowd size, donations and signatures
    are written as "according to X, on date". Never add two estimates together, never mix two

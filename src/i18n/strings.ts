@@ -255,8 +255,8 @@ export const strings = {
     zh: "新",
   },
   tl_fine: {
-    en: "The legal process is ongoing, and every defendant is presumed innocent until proven guilty. The minors have not been named. Dates are as reported; sources are listed in each entry.",
-    zh: "司法程序仍在进行中，所有被告在被证明有罪之前均推定无罪。涉案未成年人均未公开姓名。日期以报道为准，每条均列出来源。",
+    en: "The legal process is ongoing, and every defendant is presumed innocent until proven guilty. Dates are as reported; sources are listed in each entry.",
+    zh: "司法程序仍在进行中，所有被告在被证明有罪之前均推定无罪。日期以报道为准，每条均列出来源。",
   },
   m_video: {
     en: "Video",
@@ -367,8 +367,8 @@ export const strings = {
     zh: "每个说法都要有来源：法庭文件、新闻报道、家属或官方的声明。没有来源，就不写。",
   },
   ct_r2: {
-    en: "Minors are never named or pictured in either language, no matter how many outlets have named them.",
-    zh: "未成年人的姓名和照片，中英文都不出现，即使已有多家媒体公开。",
+    en: "Names and photographs come from published reporting or court records. We don’t guess at an identity.",
+    zh: "姓名和照片取自已发表的报道或法院文件，不猜测身份。",
   },
   ct_r3: {
     en: "The accused are presumed innocent. Allegations are written as allegations, and the page says when something is only a charge.",
@@ -387,8 +387,8 @@ export const strings = {
     zh: "我们不会发布的内容",
   },
   ct_no_p: {
-    en: "Guesses about who did what beyond what is charged. Fundraising links we cannot verify. Photos of the accused, or of anyone under 18. Text lifted from an outlet without a link back. Anything that could point to where the family lives.",
-    zh: "超出起诉范围的猜测。无法核实的募捐链接。被告或任何未满18岁者的照片。没有回链的媒体原文摘抄。任何可能暴露家属住址的信息。",
+    en: "Guesses about who did what beyond what is charged. Fundraising links we cannot verify. Text lifted from an outlet without a link back. Anything that could point to where the family lives.",
+    zh: "超出起诉范围的猜测。无法核实的募捐链接。没有回链的媒体原文摘抄。任何可能暴露家属住址的信息。",
   },
   ct_mem_h: {
     en: "Why this page is small and checked",

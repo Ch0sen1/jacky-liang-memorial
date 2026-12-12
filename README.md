@@ -71,14 +71,14 @@ legacy/                  the previous Python generator, kept for reference
   YouTube loads from `youtube-nocookie.com` only after a click.
 - **Counters** (flowers, visits) use the free abacus.jasoncameron.dev API. `npm run build:test` points them at a
   throwaway namespace; `deploy.sh` refuses to publish a test build.
-- **Facts**: every entry cites sources; unverified claims are left out; minors are never named.
+- **Facts**: every entry cites sources; unverified claims are left out; names and photos come from published reporting.
 
 ## Contributing
 
 Source: **https://github.com/Ch0sen1/jacky-liang-memorial**
 
 Issues and pull requests are welcome — corrections especially. Read `CONTRIBUTING.md`: the
-editorial rules there (a source for every claim, no minor named or pictured, bilingual parity,
+editorial rules there (a source for every claim, names and photos only from published reporting, bilingual parity,
 works without JavaScript) are enforced in review, and CI runs `npm run verify` on every pull
 request. `main` is protected, so nothing reaches the site without a reviewed pull request.
 

@@ -17,9 +17,8 @@ export interface Suspect {
 }
 
 /**
- * What is publicly known about the three defendants.
- * No names and no photographs: the two younger ones are minors in confidential
- * Family Court proceedings, and nobody on this page has been convicted.
+ * What is publicly known about the three defendants. Charges are listed as filed;
+ * nobody on this page has been convicted.
  */
 export const SUSPECTS: readonly Suspect[] = [
   {
