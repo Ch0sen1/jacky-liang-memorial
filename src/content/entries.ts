@@ -204,23 +204,84 @@ export const ENTRIES: Entry[] = [
     date: "2026-12-12",
     category: "community",
     highlight: true,
-    added: "2026-12-08T21:00:00-08:00",
+    added: "2026-12-13T03:35:00-08:00",
     title: {
-      en: "Upcoming: National Jacky Liang Day rallies",
-      zh: "预告：全美梁杰财纪念日集会",
+      en: "National Jacky Liang Day: rallies in more than 100 cities",
+      zh: "全美梁杰财纪念日：上百座城市同步集会",
     },
     body: {
-      en: "United Chinese Americans and local groups call for peaceful rallies and memorials on Saturday, December 12, in cities across the United States. Organizers have named the day National Jacky Liang Day. Reported lists range from 17 cities to about 40 as more events are added; the current count is on the organizers’ pages.",
-      zh: "美国华人联盟（UCA）及各地社团号召12月12日（周六）在全美多座城市举行和平集会和悼念活动，并将这一天称为“全美梁杰财纪念日”。公开名单从17城到约40城不等，随着活动增加仍在变化，请以主办方页面为准。",
+      en: "Saturday is National Jacky Liang Day. Rallies, vigils and memorials are held across the United States and Canada, and organizers put the list at more than 100 cities. In Brooklyn, thousands gather on the corner between Sunset Park and Borough Park, outside the Fort Hamilton Parkway station where Jacky was beaten, for a candlelight vigil; hundreds then march to City Hall in Manhattan. In Bellevue, Washington, demonstrators meet at Downtown Park — organizers say 100 local organizations took part — and a second rally is held in Seattle’s Chinatown–International District for elders who could not travel. In Harlem, the Rev. Al Sharpton and the National Action Network are joined by Rep. Grace Meng; about 100 physicians in white coats rally at Princeton, New Jersey. Signs read “We are Jacky,” “Stop Asian Hate” and “Nobody’s safe until everybody’s safe.” His cousin Jimmy Wu thanks the crowds and borrows an image from the tables Jacky worked at: one chopstick breaks easily, twenty held together do not.",
+      zh: "12月12日（周六）是“全美梁杰财纪念日”。美国、加拿大上百座城市举行集会、守夜和悼念活动，主办方公布的城市已超过100个。在布鲁克林，数千人聚集在梁杰财遇袭的汉密尔顿堡公园道站外、日落公园与波罗园交界一带，举行烛光守夜；随后数百人步行前往曼哈顿市政厅。华盛顿州贝尔维尤的集会在市中心公园举行，主办方称有100个本地团体参加；西雅图华埠国际区另办一场，方便走不动的长者参与。哈林区由夏普顿牧师与全国行动网络发起，国会议员孟昭文等到场；新泽西普林斯顿有约100名身穿白大褂的华裔医师集会。标语写着“我们都是Jacky”“停止仇恨亚裔”“没有人安全，我们就不安全”。表弟吴继明向人群致谢，用餐馆桌上的筷子比喻团结：一根筷子容易折断，二十根绑在一起就折不断。",
     },
     sources: [
+      {
+        name: "NBC New York",
+        url: "https://www.nbcnewyork.com/news/local/brooklyn-vigil-draws-thousands-demanding-justice-for-jacky-liang/6584340/",
+      },
+      {
+        name: "FOX 13 Seattle",
+        url: "https://www.fox13seattle.com/news/rally-bellevue-seattle-jacky-liang",
+      },
       {
         name: "United Chinese Americans",
         url: "https://ucausa.org/national-rally",
       },
+    ],
+    media: [
       {
-        name: "GSM Global",
-        url: "https://gsmglobalnews.com/article/d20261207-sfliangrally1.html",
+        url: "https://www.fox13seattle.com/news/rally-bellevue-seattle-jacky-liang",
+        date: "2026-12-12",
+        titleZh: "西雅图贝尔维尤：数千人上街，为梁杰财讨公道",
+      },
+      {
+        url: "https://www.nbcnewyork.com/news/local/brooklyn-vigil-draws-thousands-demanding-justice-for-jacky-liang/6584340/",
+        date: "2026-12-12",
+        titleZh: "布鲁克林守夜：数千人到场，家属在遇袭站台诵经",
+      },
+    ],
+  },
+  {
+    id: "platform-rite",
+    date: "2026-12-12",
+    category: "life",
+    added: "2026-12-13T03:30:00-08:00",
+    title: {
+      en: "Monks, joss paper and his son, on the platform where he died",
+      zh: "在遇袭的站台上诵经、烧纸，儿子被搀扶着到场",
+    },
+    body: {
+      en: "While the vigil goes on outside, the family goes down to the platform at Fort Hamilton Parkway. Jacky’s photograph, framed in black and white, is propped against the wall with white chrysanthemums, oranges and incense, and monks in robes chant over it with a wooden fish and a small bell. His cousin Jimmy Wu crouches to burn a bundle of yellow joss paper — the paper clothes and money burned for the dead in Chinese custom — while a woman relative, her legs giving way, is helped down the stairs and another kneels at the place where Jacky fell and cries. His 11-year-old son is led to the site between two people; earlier that day a family representative had said the boy had not yet been told of his father’s death. Since 25 November people have left flowers, candles, drawings and photographs on the platform, along with boxes of roast-meat rice and the takeaway menus of the two restaurants where he cooked.",
+      zh: "站外的烛光守夜还在继续，家属走进了汉密尔顿堡公园道站的站台。梁杰财的黑白遗照靠在墙边，前面摆着白菊花、橙子和香烛；身穿袈裟的法师手持木鱼和引磬，在遗照前诵经。表弟吴继明蹲在祭品前，点着一叠黄色衣纸——按中国习俗，为逝者烧纸衣和纸钱。一位女性长辈双腿发软，被人搀扶着走下楼梯；另一名女亲属跪在他倒下的地方失声痛哭。他11岁的儿子由两人搀扶着走到悼念现场；就在当天早些时候，家属代表还说孩子尚未被告知父亲去世的消息。自11月25日以来，站台上陆续有人留下鲜花、蜡烛、画像和照片，还有几盒烧味饭，以及他生前掌勺的两家餐馆的外卖餐牌。",
+    },
+    sources: [
+      {
+        name: "香港01",
+        url: "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421406/",
+      },
+      {
+        name: "香港01",
+        url: "https://global.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421367/",
+      },
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/",
+      },
+    ],
+    media: [
+      {
+        url: "https://global.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421367/",
+        date: "2026-12-13",
+        titleZh: "追思会影片：11岁儿子由两人搀扶到场，亲属跪地痛哭",
+      },
+      {
+        url: "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421406/",
+        date: "2026-12-13",
+        titleZh: "出事月台办佛教仪式：法师诵经，表弟焚衣纸送别",
+      },
+      {
+        url: "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/",
+        date: "2026-12-12",
+        titleZh: "家属到遇袭的地铁站参加烛光守夜",
       },
     ],
   },

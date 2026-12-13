@@ -312,5 +312,45 @@
   "author": "New York Post",
   "provider": "YouTube",
   "thumb": "media/yt-ZiAquhiTNGA.jpg"
+ },
+ "https://www.fox13seattle.com/news/rally-bellevue-seattle-jacky-liang": {
+  "kind": "article",
+  "url": "https://www.fox13seattle.com/news/rally-bellevue-seattle-jacky-liang",
+  "title": "Thousands rally in Bellevue and Seattle for Justice for Jacky Liang",
+  "author": "FOX 13 Seattle",
+  "provider": "FOX 13 Seattle",
+  "thumb": "media/pg-www-fox13seattle-com-news-rally-bellevue-seattle-jacky-liang.jpg"
+ },
+ "https://www.nbcnewyork.com/news/local/brooklyn-vigil-draws-thousands-demanding-justice-for-jacky-liang/6584340/": {
+  "kind": "article",
+  "url": "https://www.nbcnewyork.com/news/local/brooklyn-vigil-draws-thousands-demanding-justice-for-jacky-liang/6584340/",
+  "title": "Brooklyn vigil draws thousands demanding justice for Jacky Liang",
+  "author": "NBC New York",
+  "provider": "NBC New York",
+  "thumb": "media/pg-il-draws-thousands-demanding-justice-for-jacky-liang-6584340.jpg"
+ },
+ "https://global.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421367/": {
+  "kind": "article",
+  "url": "https://global.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421367/",
+  "title": "梁杰财追思会．有片｜包括11岁儿子等亲属悲恸　被搀扶到事发现场",
+  "author": "香港01",
+  "provider": "香港01",
+  "thumb": "media/pg-global-hk01-com-E5-8D-B3-E6-99-82-E4-B8-AD-E5-9C-8B-60421367.jpg"
+ },
+ "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421406/": {
+  "kind": "article",
+  "url": "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60421406/",
+  "title": "梁傑財遇害·片｜出事月台舉辦佛教儀式　法師誦經表弟焚衣紙送別",
+  "author": "香港01",
+  "provider": "香港01",
+  "thumb": "media/pg-www-hk01-com-E5-8D-B3-E6-99-82-E4-B8-AD-E5-9C-8B-60421406.jpg"
+ },
+ "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/": {
+  "kind": "article",
+  "url": "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/",
+  "title": "Jacky Liang's family attends vigil at Brooklyn subway station where he was attacked",
+  "author": "ABC7 New York",
+  "provider": "ABC7 New York",
+  "thumb": "media/pg-dlelight-vigil-subway-station-where-he-was-attacked-20154075.jpg"
  }
 }
