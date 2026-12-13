@@ -91,8 +91,8 @@ export const strings = {
     zh: "梁杰财遗像",
   },
   hero_lead: {
-    en: "He cooked for a living, was raising an 11-year-old son, and sent money home to his mother in Enping, Guangdong.",
-    zh: "他做厨师养家，有一个11岁的儿子，还一直寄钱回广东恩平给母亲。",
+    en: "He cooked for a living and sent money home to his mother in Enping, Guangdong. He was raising an 11-year-old son.",
+    zh: "他在纽约的厨房里做菜养家，一直寄钱回广东恩平给母亲。他还有一个11岁的儿子。",
   },
   cta_support: {
     en: "Support his family",
@@ -139,16 +139,16 @@ export const strings = {
     zh: "他的一生",
   },
   life_h2: {
-    en: "He worked for the people he loved",
-    zh: "他为所爱的人而努力",
+    en: "He cooked for the people he loved",
+    zh: "他为所爱的人做饭",
   },
   life_lead: {
-    en: "Jacky was from Enping, Guangdong, and was head chef at a Cantonese restaurant in Brooklyn.",
-    zh: "梁杰财来自广东恩平，是布鲁克林一家粤菜馆的主厨。",
+    en: "Jacky came from Enping in Guangdong and worked as head chef at a Cantonese restaurant in Brooklyn.",
+    zh: "梁杰财是广东恩平人，在布鲁克林一家粤菜馆当主厨。",
   },
   life_p1: {
-    en: "Around 2022 he moved to New York to build a better life for his family, and in his spare time he was learning English. His cousin, Jiming Wu, wrote that Jacky worked more than eleven hours a day in a kitchen, leaving home before sunrise and coming back long after dark.",
-    zh: "2022年前后，他来到纽约，为家人打拼更好的生活，业余时间学习英语。他的表弟吴集明写道，杰财每天在厨房工作超过十一个小时，天未亮就出门，天黑很久才回家。",
+    en: "He came to New York around 2022 to build something for his family, and studied English in whatever time was left. His cousin, Jiming Wu, wrote that Jacky put in more than eleven hours a day in the kitchen, out before sunrise and back long after dark.",
+    zh: "2022年前后，他到纽约来，想给家里挣一个更好的日子。剩下的时间他用来学英语。表弟吴集明写道，杰财一天在厨房里待十一个多小时，天没亮就出门，天黑很久才回来。",
   },
   life_quote: {
     en: "“Behind every dish he served was a man working tirelessly to provide for the people he loved.”",

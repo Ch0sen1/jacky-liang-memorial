@@ -47,8 +47,8 @@ export const ENTRIES: Entry[] = [
       zh: "事发前车厢内的画面",
     },
     body: {
-      en: "The New York Post publishes footage recorded on the D train on the night of 25 November, in the minutes before Jacky was attacked. It was shot by a friend of the three teenagers. On the video the three laugh and shout crude sexual taunts at each other and at a passenger, and two of them scuffle; the two boys press the girl against the doors. Then the youngest — 12 at the time — walks down the car to Jacky, who is seated after his shift, and knocks the cap off his head. Jacky hits back, pushes the girl into a seat and, as the doors open, runs out onto the platform. The boys follow him, and the recording carries on through the beating: once Jacky is on the ground a voice says “He’s dying,” another answers “He’s cooked,” and someone says “We have to go.” It is the first public look at how the confrontation began — the 13-year-old’s lawyer had said Jacky started it. All three are charged, and none has been convicted.",
-      zh: "《纽约邮报》公布了一段D线车厢内的视频，拍摄者是三名青少年的一名朋友，时间是11月25日晚事发前的几分钟。画面中三人一路大声说着粗俗的性玩笑，也取笑一名乘客，两名男孩互相扭打，把15岁少女按在车门上。随后当时12岁的男孩走到下班后坐着的梁杰财面前，打掉了他头上的帽子。梁杰财还手，把少女推到座位上，趁车门打开跑向站台；两名男孩追了出去。录像一直拍到殴打过程：梁杰财倒地后，镜头后有人说“他要死了”，另一人回答“他完了，被打昏了”，随后有人喊“我们得走”。这是外界第一次看到冲突是怎么开始的——此前13岁被告的律师称是梁杰财先挑起冲突。三人目前均被起诉、尚未定罪。",
+      en: "A friend of the three teenagers recorded the two minutes before any of it started, and the New York Post published the video on 11 December. On the D train that night they laugh and shout about a sex act, at each other and at a passenger, and the two boys pin the girl against the doors. Then the youngest, 12 at the time, walks down the car to Jacky, who is sitting with his shift behind him, and knocks the cap off his head. Jacky hits back, pushes the girl into a seat, and when the doors open he runs out onto the platform. The boys go after him. The audio keeps running through the beating. “He’s dying,” a voice says behind the camera. “He’s cooked.” “We have to go.” It is the first time the public has seen how this began, and it sits against the 13-year-old’s lawyer’s claim that Jacky started it. All three are charged. None has been convicted.",
+      zh: "视频是三名青少年的一个朋友拍的，拍的是事情闹起来之前的那两分钟，《纽约邮报》12月11日把它发了出来。那天晚上的 D 线车厢里，三个人大声说着下流话，冲彼此，也冲一个乘客，两个男孩把15岁的女孩挤在车门上。然后，当时12岁的男孩沿着车厢走到梁杰财面前，打掉了他头上的帽子。那天他刚下班，人坐着。梁杰财还手，把女孩推到座位上，车门一开就冲了出去。两个男孩追了下去。录音一直响到殴打开始：镜头后面有人说“他要死了”，有人接“他完了”，还有人喊“我们得走”。这是外界第一次看到事情是怎么开始的。此前13岁被告的律师说，是梁杰财先动的手。三个人都被起诉了，还没有人定罪。",
     },
     sources: [
       {
@@ -79,8 +79,8 @@ export const ENTRIES: Entry[] = [
       zh: "庭上的画面，在中国成为热搜第一",
     },
     body: {
-      en: "Footage from the 7 December Family Court hearing spreads across Chinese social media on 9 and 10 December and becomes the country’s most-searched topic: the 13-year-old sits in the courtroom looking at his phone, and the 15-year-old walks in smiling and waves to relatives in the gallery. Outside afterwards, her mother swings at a reporter. Both are charged, not convicted.",
-      zh: "12月7日家事法院庭上的画面，9日至10日在中国社交平台迅速传播，冲上当天热搜第一：13岁被告在庭上看着手机，15岁少女走进法庭时面带微笑、向旁听席上的家人挥手；散庭后，她的母亲在庭外对一名记者挥拳。两人目前都是被起诉、尚未定罪。",
+      en: "By 9 and 10 December the footage from the 7 December Family Court hearing is the most-searched subject in China. On it the 13-year-old sits in the courtroom looking at his phone. The 15-year-old comes in smiling and waves to relatives in the gallery. After the hearing her mother takes a swing at a reporter outside. Both are charged. Neither has been convicted.",
+      zh: "12月7日家事法院庭上的那段画面，到12月9日、10日成了中国搜索量第一的话题。画面里，13岁被告坐在庭上，低头看手机。15岁少女笑着走进法庭，向旁听席上的家人挥手。散庭后，她母亲在法院外对一名记者挥了拳。两人都被起诉，都还没有定罪。",
     },
     sources: [
       {
@@ -173,10 +173,14 @@ export const ENTRIES: Entry[] = [
       zh: "停灵之处，以及家属的请求",
     },
     body: {
-      en: "Jacky is at the Wan Shou funeral home on 13th Avenue, in the Bay Ridge part of Brooklyn. The funeral will be held after his relatives arrive, and no date has been announced. It will be the family’s own service — no outside speakers — and the family has asked for a quiet memorial without visitors. Through officials in his home town of Enping they have asked more than once that people not come to offer condolences in person, and that his 75-year-old mother be kept from the news for as long as those around her can manage it. A community leader helping the family, Hu Sicong, told Southern Plus on 10 December that the funeral would be on 18 December; neither the funeral home nor the family has confirmed that date yet.",
-      zh: "梁杰财的遗体停放在布碌仑湾脊区十三大道的万寿殡仪馆。葬礼要等亲属抵美之后再办，日期尚未公布。悼念会由家属自己办，不设外部嘉宾登台，家属希望安静、不被打扰地悼念。家属通过老家恩平当地的部门多次表示：希望外界不要前去慰问；也希望暂时瞒着他75岁的母亲，能瞒多久算多久。协助家属的恩平侨领胡思聪12月10日对南方+说，葬礼将在12月18日举行；殡仪馆和家属目前都还没有正式确认这个日期。",
+      en: "Jacky is resting at the Wan Shou funeral home on 13th Avenue, in the Bay Ridge part of Brooklyn. The funeral waits until his relatives land, and no date has been announced. It will be the family’s own service, with no outside speakers, and they have asked for quiet rather than visitors. Through officials in his home town of Enping they have said it more than once: please do not come to offer condolences in person. They have also asked that his 75-year-old mother be kept from the news for as long as the people around her can manage it. CNN reported on 7 December, citing a family spokesperson, that the funeral is set for 18 December at the funeral home.",
+      zh: "梁杰财的遗体停放在布碌仑湾脊区十三大道的万寿殡仪馆。葬礼要等亲属抵美之后再办，日子还没对外说。仪式由家属自己办，不请外面的人登台，也希望安静，不被打扰。家属通过老家恩平的部门说过不止一次：请大家不要前来慰问。他们还希望暂时瞒着他75岁的母亲，能瞒多久算多久。CNN 12月7日引述家属发言人说，葬礼定在12月18日，就在万寿殡仪馆。",
     },
     sources: [
+      {
+        name: "CNN",
+        url: "https://www.cnn.com/2026/12/07/us/liang-jie-cai-death-what-we-know",
+      },
       {
         name: "侨报",
         url: "https://www.qiaobaous.com/article/219783.html",
@@ -210,8 +214,8 @@ export const ENTRIES: Entry[] = [
       zh: "全美梁杰财纪念日：上百座城市同步集会",
     },
     body: {
-      en: "Saturday is National Jacky Liang Day. Rallies, vigils and memorials are held across the United States and Canada, and organizers put the list at more than 100 cities. In Brooklyn, thousands gather on the corner between Sunset Park and Borough Park, outside the Fort Hamilton Parkway station where Jacky was beaten, for a candlelight vigil; hundreds then march to City Hall in Manhattan. In Bellevue, Washington, demonstrators meet at Downtown Park — organizers say 100 local organizations took part — and a second rally is held in Seattle’s Chinatown–International District for elders who could not travel. In Harlem, the Rev. Al Sharpton and the National Action Network are joined by Rep. Grace Meng; about 100 physicians in white coats rally at Princeton, New Jersey. Signs read “We are Jacky,” “Stop Asian Hate” and “Nobody’s safe until everybody’s safe.” His cousin Jimmy Wu thanks the crowds and borrows an image from the tables Jacky worked at: one chopstick breaks easily, twenty held together do not.",
-      zh: "12月12日（周六）是“全美梁杰财纪念日”。美国、加拿大上百座城市举行集会、守夜和悼念活动，主办方公布的城市已超过100个。在布鲁克林，数千人聚集在梁杰财遇袭的汉密尔顿堡公园道站外、日落公园与波罗园交界一带，举行烛光守夜；随后数百人步行前往曼哈顿市政厅。华盛顿州贝尔维尤的集会在市中心公园举行，主办方称有100个本地团体参加；西雅图华埠国际区另办一场，方便走不动的长者参与。哈林区由夏普顿牧师与全国行动网络发起，国会议员孟昭文等到场；新泽西普林斯顿有约100名身穿白大褂的华裔医师集会。标语写着“我们都是Jacky”“停止仇恨亚裔”“没有人安全，我们就不安全”。表弟吴继明向人群致谢，用餐馆桌上的筷子比喻团结：一根筷子容易折断，二十根绑在一起就折不断。",
+      en: "Saturday is National Jacky Liang Day, and by the organizers’ count more than 100 cities hold rallies, vigils and memorials. In Brooklyn the crowd fills the corner between Sunset Park and Borough Park, outside the station where Jacky was beaten, and lights candles; a few hundred walk on to City Hall in Manhattan. In Bellevue, Washington, they meet at Downtown Park, with 100 local organizations signed on, and Seattle’s Chinatown–International District holds its own gathering for elders who cannot travel. In Harlem the Rev. Al Sharpton and the National Action Network are joined by Rep. Grace Meng. About 100 physicians in white coats stand together in Princeton. “We are Jacky,” the signs say, “Stop Asian Hate,” “Nobody’s safe until everybody’s safe.” Jimmy Wu thanks the crowds and takes his image from the tables Jacky worked at: one chopstick breaks, twenty held together do not.",
+      zh: "周六是“全美梁杰财纪念日”。按主办方的统计，上百座城市举行了集会、守夜和悼念。布鲁克林这边，人群从日落公园一直填到波罗园的路口，就在梁杰财被打的那个站外，烛光点成了一排；几百人之后走到曼哈顿市政厅。华盛顿州贝尔维尤的队伍在市中心公园集合，100个本地团体报了名；西雅图华埠国际区另办一场，让走不动的长者也能来。哈林区是夏普顿牧师和全国行动网络，国会议员孟昭文也到了。普林斯顿有大约100名穿白大褂的华裔医生站在一起。标语上写着“我们都是Jacky”“停止仇恨亚裔”“没有人安全，我们就不安全”。吴继明谢过人群，拿餐馆桌上的筷子说事：一根筷子容易断，二十根绑在一起就断不了。",
     },
     sources: [
       {
@@ -250,8 +254,8 @@ export const ENTRIES: Entry[] = [
       zh: "在遇袭的站台上诵经、烧纸，儿子被搀扶着到场",
     },
     body: {
-      en: "While the vigil goes on outside, the family goes down to the platform at Fort Hamilton Parkway. Jacky’s photograph, framed in black and white, is propped against the wall with white chrysanthemums, oranges and incense, and monks in robes chant over it with a wooden fish and a small bell. His cousin Jimmy Wu crouches to burn a bundle of yellow joss paper — the paper clothes and money burned for the dead in Chinese custom — while a woman relative, her legs giving way, is helped down the stairs and another kneels at the place where Jacky fell and cries. His 11-year-old son is led to the site between two people; earlier that day a family representative had said the boy had not yet been told of his father’s death. Since 25 November people have left flowers, candles, drawings and photographs on the platform, along with boxes of roast-meat rice and the takeaway menus of the two restaurants where he cooked.",
-      zh: "站外的烛光守夜还在继续，家属走进了汉密尔顿堡公园道站的站台。梁杰财的黑白遗照靠在墙边，前面摆着白菊花、橙子和香烛；身穿袈裟的法师手持木鱼和引磬，在遗照前诵经。表弟吴继明蹲在祭品前，点着一叠黄色衣纸——按中国习俗，为逝者烧纸衣和纸钱。一位女性长辈双腿发软，被人搀扶着走下楼梯；另一名女亲属跪在他倒下的地方失声痛哭。他11岁的儿子由两人搀扶着走到悼念现场；就在当天早些时候，家属代表还说孩子尚未被告知父亲去世的消息。自11月25日以来，站台上陆续有人留下鲜花、蜡烛、画像和照片，还有几盒烧味饭，以及他生前掌勺的两家餐馆的外卖餐牌。",
+      en: "While the vigil goes on outside, the family goes down to the platform. Jacky’s photograph, framed in black and white, leans against the wall with white chrysanthemums, oranges and incense in front of it, and monks in robes chant over it with a wooden fish and a small bell. His cousin Jimmy Wu crouches to burn a bundle of yellow joss paper, the paper clothes and money that Chinese custom sends with the dead. An aunt is helped down the stairs, her legs giving way, and another woman kneels at the place where Jacky fell and cries. His 11-year-old son is walked to the site between two people. Earlier that day a family representative had said the boy had not been told that his father was dead. Since 25 November people have left flowers, candles, drawings and photographs along the platform, with boxes of roast-meat rice and the takeaway menus of the two restaurants where he cooked.",
+      zh: "站外的守夜还在继续，家人走进了站台。梁杰财的黑白遗照靠在墙边，前面摆着白菊花、橙子和香烛，法师披着袈裟，敲木鱼、打引磬，在遗照前诵经。表弟吴继明蹲下来，点着一叠黄色衣纸。按中国人的规矩，这是给逝者带去的衣裳和钱。一位阿姨双腿发软，被人搀着走下楼梯。另一位女亲属跪在他倒下的地方，哭得出不了声。11岁的儿子由两个人牵着走到悼念的地方。当天早些时候，家属还说孩子不知道父亲已经走了。从11月25日起，站台上一直有人放下鲜花、蜡烛、画像和照片，还有几盒烧味饭，和他做过事的两家餐馆的外卖餐牌。",
     },
     sources: [
       {
@@ -778,8 +782,8 @@ export const ENTRIES: Entry[] = [
       zh: "梁杰财离世",
     },
     body: {
-      en: "After nine days on life support, Jacky is declared brain dead. His family decides to donate his organs “so that he can continue helping others and give the gift of life.”",
-      zh: "在依靠生命维持系统九天后，梁杰财被宣布脑死亡。家人决定捐献他的器官，“让他继续帮助他人，传递生命”。",
+      en: "Nine days after the attack, with the machines doing the breathing for him, Jacky is declared brain dead. The family says yes to donating his organs. Their words: so that he can keep helping people, and give the gift of life.",
+      zh: "遇袭九天后，一直靠机器维持呼吸的梁杰财被宣布脑死亡。家人同意捐献他的器官。用家属的话说，让他继续帮到别人，把生命交出去。",
     },
     sources: [
       {
@@ -988,8 +992,8 @@ export const ENTRIES: Entry[] = [
       zh: "下班途中遇袭",
     },
     body: {
-      en: "Around 9:30 pm, the night before Thanksgiving, Jacky is coming home from his shift at a Cantonese restaurant when he is confronted by teenagers on a D train in Brooklyn. The confrontation continues onto the Fort Hamilton Parkway platform, where he is beaten and badly injured in the head. He has emergency brain surgery and is kept on life support at Maimonides Medical Center.",
-      zh: "感恩节前夜晚上约九点半，梁杰财从粤菜馆下班回家，在布鲁克林的D线地铁上与几名青少年发生冲突。冲突延续到汉密尔顿堡公园道站的站台，他在那里遭到殴打，头部受重伤。他接受了紧急开颅手术，并在迈蒙尼德医疗中心依靠生命维持系统维生。",
+      en: "The night before Thanksgiving, a little after 9:30, Jacky is on the D train home from his shift at a Cantonese restaurant in Brooklyn. A group of teenagers turns on him. It carries on at Fort Hamilton Parkway, out on the platform, where the beating leaves him badly hurt in the head. He has emergency brain surgery that night and is put on life support at Maimonides Medical Center.",
+      zh: "感恩节前夜，九点半刚过，梁杰财坐上 D 线回家，他刚在布鲁克林一家粤菜馆忙完晚班。几个青少年缠上了他。车厢里的事一直延续到汉密尔顿堡公园道站的站台，他在那里被打倒，头伤得最重。当晚他做了紧急开颅手术，之后靠迈蒙尼德医疗中心的呼吸机维持生命。",
     },
     sources: [
       {
@@ -1019,8 +1023,8 @@ export const ENTRIES: Entry[] = [
       zh: "来到纽约",
     },
     body: {
-      en: "Jacky leaves Enping, Guangdong, to work as a chef in New York and support his family. He works more than eleven hours a day and studies English in his free time.",
-      zh: "梁杰财离开广东恩平，来到纽约当厨师养家。他每天工作超过十一个小时，业余时间学习英语。",
+      en: "Jacky leaves Enping in Guangdong for a kitchen in New York, and sends the money home. The shifts run past eleven hours. In whatever time is left he studies English.",
+      zh: "梁杰财从广东恩平出来，到纽约的厨房里做事，钱寄回家。一天十一个多小时。剩下的时间，他学英语。",
     },
     sources: [
       {
