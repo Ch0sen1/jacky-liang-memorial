@@ -515,12 +515,12 @@ export const strings = {
     zh: "以上背景均来自庭上披露与公开报道，每张卡片下附来源。两名未成年人的案卷保密；关于他们的说法均出自上列检方、律师或警务官员。",
   },
   law_h2: {
-    en: "Three patent lawyers, working for free",
-    zh: "三位无偿代理的专利律师",
+    en: "The family’s lawyers",
+    zh: "家属的律师",
   },
   law_lead: {
-    en: "The family is represented pro bono by three lawyers from Groombridge, Wu, Baughman & Stone, a New York patent firm, brought in through The Asian American Foundation. They speak for the family and follow the hearings; the prosecution itself is the District Attorney’s.",
-    zh: "家属由纽约专利律所 Groombridge, Wu, Baughman & Stone 的三位律师无偿代理，经亚裔美国人基金会（TAAF）牵线。他们代表家属发声、跟进庭审；提起公诉的是地区检察官，不是他们。",
+    en: "On 14 December the family changed counsel. Hugh Mo, a former Manhattan prosecutor and the first Asian American deputy commissioner of the NYPD, represents them now, without a fee, and speaks for them. The three lawyers below, brought in through The Asian American Foundation, handled the case for the family from the first week until then. In all of it the prosecution is the District Attorney’s.",
+    zh: "12月14日，家属更换了律师。现在是莫虎代表梁家，不收费，也由他对外发言。莫虎曾在曼哈顿地区检察官办公室任助理检察官，1984年成为纽约市公安局第一位亚裔副局长。下面这三位律师经亚裔美国人基金会（TAAF）牵线，从案发第一周起为家属处理此案，直到这次更换。无论哪一任，提起公诉的都是地区检察官。",
   },
   law_undergrad: {
     en: "College",

@@ -5,6 +5,34 @@ import type { Entry } from "./types";
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
   {
+    id: "new-lawyers",
+    date: "2026-12-15",
+    category: "case",
+    added: "2026-12-15T09:40:00-08:00",
+    title: {
+      en: "The family changes lawyers",
+      zh: "家属更换律师",
+    },
+    body: {
+      en: "The family has a new legal team. Hugh Mo’s firm, the Mo Firm, now represents them, and Mo confirmed to the World Journal on 14 December that he is working without a fee and that his firm is the family’s only pro bono counsel. The team that had spoken for them since the first week, brought in through The Asian American Foundation, has stepped aside. Mo said the family wanted a lawyer who had been a prosecutor and a deputy police commissioner, with years of criminal trials behind him, and a Chinese-American lawyer with the standing to speak for them in public. Born in Shanghai, he came to the United States at nine and grew up on the Lower East Side. He was an assistant district attorney in Manhattan, where he mentored a young colleague named Sonia Sotomayor, then in 1984 became the first Asian American deputy commissioner of the NYPD, in charge of departmental trials. He went into private practice in 1988 and founded his firm in 1994. He would not say why the earlier lawyers left. Jennifer Wu had not answered the paper’s questions by then.",
+      zh: "家属换了律师。莫虎律师事务所现在代表梁家。莫虎12月14日向世界日报证实，他不收费，他的事务所是目前梁家唯一提供公益法律服务的团队。此前从第一周起代表家属发声的团队已经退出，那支团队是经亚裔美国人基金会（TAAF）牵线来的。莫虎说，家属需要一位有刑事案件经验的律师，当过检察官、当过警察局副局长、庭上打过很多年官司，也需要一位有声望、能代表家属对外发言的华裔律师。莫虎出生在上海，九岁来美，在曼哈顿下东城长大。他在曼哈顿地区检察官办公室做过助理检察官，带过一位年轻同事，那人后来成了最高法院大法官索托马约尔。1984年，他出任纽约市公安局副局长，主管警局内部纪律审判，是担任这一职务的第一位亚裔。1988年离开警界执业，1994年创办自己的事务所。他没有说前任律师为什么退出。到截稿时，吴珍妮还没有回复报社的询问。",
+    },
+    sources: [
+      {
+        name: "世界日报",
+        url: "https://www.worldjournal.com/wj/story/121172/9940714",
+      },
+      {
+        name: "The New York Sun",
+        url: "https://www.nysun.com/article/liangs-family-enlists-heavyweight-new-york-prosecutor-to-win-justice-for-jacky",
+      },
+      {
+        name: "AABANY",
+        url: "https://blog.aabany.org/2025/01/16/hugh-h-mo-legal-trailblazer-and-community-advocate/",
+      },
+    ],
+  },
+  {
     id: "national-compact-violent-crime",
     date: "2026-12-10",
     category: "officials",
@@ -295,17 +323,21 @@ export const ENTRIES: Entry[] = [
     category: "case",
     added: "2026-12-08T12:00:00-08:00",
     title: {
-      en: "Arraignment and retention hearing for the 17-year-old",
-      zh: "17岁被告的提审及保留聆讯",
+      en: "The 17-year-old is arraigned on the murder charge; his case stays in adult court",
+      zh: "17岁被告提审，案件留在成人法院",
     },
     body: {
-      en: "The 17-year-old is scheduled to be arraigned on the upgraded murder indictment in the Youth Part of Brooklyn Supreme Court. Under New York’s Raise the Age law, a judge also holds a retention hearing to decide whether the case stays in adult court or moves to Family Court. Prosecutors say they will argue to keep it in adult court.",
-      zh: "17岁被告定于在布鲁克林最高法院青少年庭，就升级后的谋杀罪起诉书接受提审。根据纽约州《提高刑责年龄法》（Raise the Age），法官还将举行保留聆讯，决定此案留在成人法院审理，还是移交家事法庭。检方表示将争取把案件留在成人法院。",
+      en: "In the Youth Part of Brooklyn Supreme Court on Monday, Naizaya Gaddist, 17, pleads not guilty to the upgraded murder charge through his lawyer, Andrew Friedman, and waives the public reading of the indictment. Judge Craig Walker turns down the defense request to move the case to Family Court. Gaddist stays in adult court, where a murder conviction can bring life in prison. District Attorney Eric Gonzalez calls the ruling a big victory for the family. In a Family Court hearing the same day, Robert Marinelli, the lawyer for the 15-year-old, argues that Jacky escalated the confrontation; the judge orders her to remain in custody.",
+      zh: "周一，17岁的 Naizaya Gaddist 在布鲁克林最高法院青少年庭由律师 Andrew Friedman 代为出庭，对升级后的谋杀指控作无罪答辩，并放弃当庭宣读起诉书。法官 Craig Walker 驳回了辩方移交家事法庭的申请。Gaddist 留在成人法院受审，谋杀罪一旦成立，最高可判终身监禁。地区检察官冈萨雷斯称这是家属的一场大胜利。同一天的家事法庭上，15岁被告的律师 Robert Marinelli 称是梁杰财把冲突升级；法官裁定她继续羁押。",
     },
     sources: [
       {
-        name: "Brooklyn DA",
-        url: "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        name: "CNN",
+        url: "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
+      },
+      {
+        name: "New York Post",
+        url: "https://nypost.com/2026/12/14/us-news/jacky-liang-subway-murder-suspect-17-tries-passing-the-buck-to-younger-pal/",
       },
       {
         name: "NBC New York",

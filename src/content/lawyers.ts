@@ -1,4 +1,6 @@
 // The family's lawyers: who they are and where they trained. Shown under "The case".
+// On 14 December 2026 the family changed counsel; the Mo Firm (Hugh Mo) took over from
+// the Groombridge Wu team below, who are kept here as the team that held the case before.
 import type { Localized } from "../i18n/types";
 import type { Source } from "./types";
 
@@ -36,7 +38,10 @@ export const LAWYERS: Lawyer[] = [
     name: "Jennifer H. Wu",
     photo: "/media/lawyers/jennifer-wu.jpg",
     title: { en: "Founding partner · patent trials and appeals", zh: "创始合伙人 · 专利庭审与上诉" },
-    onCase: { en: "Leads the team and speaks for the family", zh: "牵头人，代表家属发言" },
+    onCase: {
+      en: "Led the team and spoke for the family until 14 December",
+      zh: "牵头人，代表家属发言；12月14日卸任",
+    },
     schools: [
       {
         level: "undergrad",
