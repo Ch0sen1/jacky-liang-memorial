@@ -23,7 +23,7 @@ export const COUNTER_KEYS = {
 } as const;
 
 /** Date range covered by the timeline's date strip (the 2022 entry sits before a break). */
-export const STRIP_RANGE = { start: "2026-11-24", end: "2026-12-15" } as const;
+export const STRIP_RANGE = { start: "2026-11-24", end: "2026-12-18" } as const;
 
 /** localStorage / sessionStorage keys. */
 export const STORAGE_KEYS = {

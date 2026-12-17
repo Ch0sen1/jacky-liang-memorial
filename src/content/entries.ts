@@ -5,6 +5,116 @@ import type { Entry } from "./types";
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
   {
+    id: "funeral-service",
+    date: "2026-12-18",
+    category: "life",
+    added: "2026-12-17T03:10:00-08:00",
+    highlight: true,
+    title: {
+      en: "Friday: the viewing, the service, and the burial on Staten Island",
+      zh: "周五出殡：公祭、追悼会，安葬斯塔滕岛",
+    },
+    body: {
+      en: "Jacky’s funeral is on Friday 18 December at the Wan Shou funeral home, 13th Avenue and 65th Street, Brooklyn. The public may file past from 8 to 11 a.m.; the memorial service runs from 11 to noon, with speakers from the city government, the City Council and the hometown association; the procession leaves at 12:10, and his cousin Jimmy Wu is to speak. He will be buried at Moravian Cemetery, 2205 Richmond Road, Staten Island. The funeral home is not charging the family and the cemetery is not charging for the plot.\n\nHis 75-year-old mother is not making the trip; relatives plan to tell her once the family here has finished. Mayor Mamdani, who said on 14 December that he would attend, is expected, with City Council Speaker Julie Menin and Councilmember Susan Zhuang among the officials. Jacky’s 11-year-old son arrived from China on the night of 10 December with other relatives.",
+      zh: "梁杰财的葬礼定于12月18日（周五）在布鲁克林13大道交65街的万寿殡仪馆举行。上午8时至11时开放公祭，民众可前往排队吊唁；11时至12时为追悼会，纽约市政府、市议会和同乡会代表致祭文；12时10分至12时30分出殡，表弟吴继明（Jimmy Wu）将公开发言。随后灵柩前往斯塔滕岛里士满路2205号的海滨墓园（Moravian Cemetery）安葬。殡仪馆免收梁家的服务费，墓园也免收墓穴费。\n\n他75岁的母亲不来美国，家属打算等这边办完后事再慢慢告诉她。12月14日已表示会出席的马姆达尼市长预计到场，市议长朱曼宁、市议员庄文怡（Susan Zhuang）等民代也在名单上。11岁的儿子和家属已在12月10日晚从中国抵达纽约。",
+    },
+    sources: [
+      {
+        name: "澎湃新闻·中国侨网",
+        url: "https://www.thepaper.cn/newsDetail_forward_34717826",
+      },
+      {
+        name: "星岛环球网",
+        url: "https://m.stnn.cc/detail/6b23893f8f9d2b19dd83ec25.html",
+      },
+      {
+        name: "CNN",
+        url: "https://www.cnn.com/2026/12/11/us/jacky-liang-brooklyn-chef-remembered-hnk",
+      },
+    ],
+  },
+  {
+    id: "nypd-subway-200",
+    date: "2026-12-17",
+    category: "officials",
+    added: "2026-12-17T03:05:00-08:00",
+    title: {
+      en: "200 new officers reach the subways next week, not in February",
+      zh: "200名新警提前下周进地铁",
+    },
+    body: {
+      en: "The NYPD is bringing 200 officers into the subway next week instead of early February, when they were due to finish 18 months of field training, taking the Transit Bureau past 2,500 officers. The department also puts more than 915 officers a day into the system through overtime and transfers, including 100 added in late November. The move was announced as the Detectives’ Endowment Association rallied for a City Council proposal to add 580 permanent subway posts. Mayor Mamdani rejected it, saying he is confident in the budgeted headcount of 35,000 officers, the number that delivered the fewest murders, shootings and shooting victims in the city’s history over the first 11 months of the year.",
+      zh: "纽约市警局把200名新警的入岗时间从明年2月初提前到下周。他们原本要完成18个月的外勤训练才能进交通分局，提前后交通分局警力将超过2500人。市警局还说，每天另有超过915名警员通过加班或调派投入地铁系统，其中100人是11月底加的。这一宣布当天，市警探员工会（Detectives’ Endowment Association）集会支持市议会一项提案，要求为地铁永久增设580个警察岗位。市长马姆达尼拒绝该提案，说他对3.5万人的预算编制警力有信心，并称正是这个编制在今年前11个月交出了本市史上最少的凶杀、枪击案和枪击受害者数字。",
+    },
+    sources: [
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/post/jacky-liang-killing-sparks-calls-more-nypd-officers-subway-safety-measures/20168113/",
+      },
+      {
+        name: "Gothamist",
+        url: "https://gothamist.com/news/feds-launch-crackdown-on-violent-crime-in-nyc-subways-targeting-repeat-offenders",
+      },
+    ],
+  },
+  {
+    id: "federal-subway-crackdown",
+    date: "2026-12-16",
+    category: "officials",
+    added: "2026-12-17T03:00:00-08:00",
+    highlight: true,
+    title: {
+      en: "Federal prosecutors will take subway violence to federal court",
+      zh: "联邦检方介入：地铁暴力案转联邦法院",
+    },
+    body: {
+      en: "Federal prosecutors in Manhattan will review violent crimes in the subway for possible federal charges, part of an initiative the FBI calls Operation Safe Passage, officials announced on 16 December. The U.S. Attorney for the Southern District, Jamie McDonald, NYPD Commissioner Jessica Tisch and the head of the FBI’s New York office, James Barnacle, said the focus is repeat offenders. “We are going to look at all these crimes and try to federalize them,” Barnacle said. Tisch said major crime in the transit system is up 3% this year and felony assaults 18%, and that two-thirds of the 840 people arrested for major subway crimes this year had been arrested at least three times before. “Every time a violent offender is released and goes on to commit another violent crime, the name of the defendant stays the same,” she said. “It is the name of the victim that changes.”\n\nThe same day prosecutors announced federal charges against two men with prior felony convictions: Daniel Evans, 35, accused of hitting a 29-year-old woman with a hammer inside the Rockefeller Center station on Monday evening and a 64-year-old man minutes later on West 46th Street; and Alvin Suber, 34, accused in a 4 November shooting on the Tremont Avenue platform in the Bronx. Both are charged with violence on a mass transportation system. The announcement follows Jacky’s death. Mayor Mamdani’s office declined to comment.",
+      zh: "12月16日，联邦官员宣布，曼哈顿的联邦检察官将审查纽约地铁内的暴力犯罪，视情况提起联邦指控，FBI把这项行动称为「Operation Safe Passage」（安全通行行动）。纽约南区联邦检察官麦克唐纳（Jamie McDonald）、市警局长蒂施（Jessica Tisch）、FBI纽约分局负责人巴纳克尔（James Barnacle）表示，重点是惯犯。「我们会把这类案件逐一审查，尽量转成联邦案件，」巴纳克尔说。蒂施说，今年地铁重大犯罪同比上升3%，重罪攻击上升18%；今年因地铁重大犯罪被捕的840人中，有三分之二此前至少被捕过三次。「每一次暴力嫌犯被放出来、又去犯下一起暴力犯罪，被告的名字都没变，」她说，「变的是受害者的名字。」\n\n同一天，检方宣布对两名有重罪前科的男子提起联邦指控：35岁的埃文斯（Daniel Evans）被指周一晚在洛克菲勒中心地铁站内用锤子击打一名29岁女子的头部，几分钟后又在西46街击打一名64岁男子；34岁的苏伯（Alvin Suber）被指与11月4日布朗士特雷蒙特大道站台枪击案有关。两人均被控在公共交通系统上实施暴力。这一宣布发生在梁杰财遇害之后。市长马姆达尼办公室拒绝置评。",
+    },
+    sources: [
+      {
+        name: "Gothamist",
+        url: "https://gothamist.com/news/feds-launch-crackdown-on-violent-crime-in-nyc-subways-targeting-repeat-offenders",
+      },
+      {
+        name: "CNN",
+        url: "https://www.cnn.com/2026/12/16/us/nyc-subway-attacks-federal-charges",
+      },
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/story/federal-charges-filed-violent-subway-cases-including-hammer-attack/20168985/",
+      },
+      {
+        name: "Fox News",
+        url: "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown",
+      },
+    ],
+  },
+  {
+    id: "fundraiser-paused",
+    date: "2026-12-13",
+    category: "community",
+    added: "2026-12-17T02:55:00-08:00",
+    title: {
+      en: "The fundraiser pauses at $12.3 million, then reopens",
+      zh: "善款暂停又恢复：1230万美元之后",
+    },
+    body: {
+      en: "Donations to the GoFundMe for Jacky’s family were paused on the evening of 12 December at $12,329,702, Newsweek reported; GoFundMe said Jacky’s cousin Jimmy Wu, who runs it, had paused it himself. In an update Wu said he was tired, had never handled money like this, and wanted experienced people to help manage it legally and transparently. He said he had heard the calls to reopen and to set up a foundation in Jacky’s name for other victims, and asked for time to bury his cousin first. “Pausing donations does not mean we have stopped moving forward,” he wrote. Donations resumed; on 17 December the page showed $12,743,258 from 163,785 donors.",
+      zh: "据《新闻周刊》报道，12月12日晚，为梁杰财家人设立的 GoFundMe 募捐暂停，页面显示金额为 12,329,702 美元；GoFundMe 证实是发起人、梁杰财的表弟吴继明（Jimmy Wu）自己暂停的。吴继明在更新中说，他累了，从没管过这么大一笔钱，希望有经验的人帮忙依法、透明地管理。他说听到了大家要求重新开放捐款、以及以 Jacky 之名设立基金会帮助其他受害者的建议，但请他先有时间安葬表弟。「暂停捐款不等于我们停止往前走，」他写道。捐款随后恢复。12月17日，页面显示已筹得 12,743,258 美元，共 163,785 人捐款。",
+    },
+    sources: [
+      {
+        name: "Newsweek",
+        url: "https://www.newsweek.com/jacky-liang-gofundme-donations-paused-rallies-nationwide-12820267",
+      },
+      {
+        name: "GoFundMe",
+        url: "https://www.gofundme.com/f/help-liang-jiecais-family-after-the-brutal-brooklyn-subway",
+      },
+    ],
+  },
+  {
     id: "new-lawyers",
     date: "2026-12-15",
     category: "case",
@@ -327,8 +437,8 @@ export const ENTRIES: Entry[] = [
       zh: "17岁被告提审，案件留在成人法院",
     },
     body: {
-      en: "In the Youth Part of Brooklyn Supreme Court on Monday, Naizaya Gaddist, 17, pleads not guilty to the upgraded murder charge through his lawyer, Andrew Friedman, and waives the public reading of the indictment. Judge Craig Walker turns down the defense request to move the case to Family Court. Gaddist stays in adult court, where a murder conviction can bring life in prison. District Attorney Eric Gonzalez calls the ruling a big victory for the family. In a Family Court hearing the same day, Robert Marinelli, the lawyer for the 15-year-old, argues that Jacky escalated the confrontation; the judge orders her to remain in custody.",
-      zh: "周一，17岁的 Naizaya Gaddist 在布鲁克林最高法院青少年庭由律师 Andrew Friedman 代为出庭，对升级后的谋杀指控作无罪答辩，并放弃当庭宣读起诉书。法官 Craig Walker 驳回了辩方移交家事法庭的申请。Gaddist 留在成人法院受审，谋杀罪一旦成立，最高可判终身监禁。地区检察官冈萨雷斯称这是家属的一场大胜利。同一天的家事法庭上，15岁被告的律师 Robert Marinelli 称是梁杰财把冲突升级；法官裁定她继续羁押。",
+      en: "In the Youth Part of Brooklyn Supreme Court on Monday, Naizaya Gaddist, 17, pleads not guilty to the upgraded murder charge through his lawyer, Andrew Friedman, and waives the public reading of the indictment. Judge Craig Walker turns down the defense request to move the case to Family Court. Gaddist stays in adult court, where a murder conviction can bring life in prison. District Attorney Eric Gonzalez calls the ruling a big victory for the family. He is held without bail and due back in court on 8 February 2027. In a Family Court hearing the same day, Robert Marinelli, the lawyer for the 15-year-old, argues that Jacky escalated the confrontation; the judge orders her to remain in custody.",
+      zh: "周一，17岁的 Naizaya Gaddist 在布鲁克林最高法院青少年庭由律师 Andrew Friedman 代为出庭，对升级后的谋杀指控作无罪答辩，并放弃当庭宣读起诉书。法官 Craig Walker 驳回了辩方移交家事法庭的申请。Gaddist 留在成人法院受审，谋杀罪一旦成立，最高可判终身监禁。地区检察官冈萨雷斯称这是家属的一场大胜利。他不得保释，下次出庭为2027年2月8日。同一天的家事法庭上，15岁被告的律师 Robert Marinelli 称是梁杰财把冲突升级；法官裁定她继续羁押。",
     },
     sources: [
       {
