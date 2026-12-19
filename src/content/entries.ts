@@ -5,20 +5,99 @@ import type { Entry } from "./types";
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
   {
+    id: "we-are-jacky-org",
+    date: "2026-12-18",
+    category: "community",
+    added: "2026-12-19T15:20:00-08:00",
+    highlight: true,
+    title: {
+      en: "Jimmy Wu announces a We Are Jacky nonprofit",
+      zh: "吴继明宣布筹组「We Are Jacky」公益机构",
+    },
+    body: {
+      en: "In his closing words at the funeral, Jimmy Wu says he will work to found a nonprofit called We Are Jacky, to give families hit by violence what his own had to find for itself: lawyers, medical care, language help, counseling, someone to deal with the press, and money when it is needed. He says more than 120 gatherings were held in over 100 cities in a few weeks, and that the fundraiser took over 160,000 donations and passed $12 million; the money, he says, will be handled in the open and under professional supervision. He asks people with means, experience or heart to join him. “We are Jacky. We are one.”",
+      zh: "葬礼上的闭幕词里，表弟吴继明说，他将推动成立一个叫“We Are Jacky”的非营利机构，为遭遇暴力和困境的人与家庭提供法律、医疗、语言、心理、媒体沟通以及必要时的经济援助。他说，短短几周里，100多座城市办了120多场悼念活动，募捐收到超过16万笔，总额超过1200万美元；这笔钱会公开、依法管理，接受专业监督。他请有能力、有经验、有爱心的人一起做。最后他说：We are Jacky. We are one.",
+    },
+    sources: [
+      {
+        name: "香港01",
+        url: "https://www.hk01.com/%E5%8D%B3%E6%99%82%E4%B8%AD%E5%9C%8B/60423756/",
+      },
+      {
+        name: "世界日报",
+        url: "https://www.worldjournal.com/wj/story/121470/9949718",
+      },
+      {
+        name: "澎湃新闻",
+        url: "https://m.thepaper.cn/newsDetail_forward_34741977",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.worldjournal.com/wj/story/121470/9949718",
+        date: "2026-12-18",
+        titleZh: "世界日报：吴继明在告别式上宣布成立「We Are Jacky」",
+      },
+    ],
+  },
+  {
+    id: "teen-released",
+    date: "2026-12-17",
+    category: "case",
+    added: "2026-12-19T15:10:00-08:00",
+    title: {
+      en: "The 15-year-old is sent home to Connecticut",
+      zh: "15岁被告获释，由母亲带回康州",
+    },
+    body: {
+      en: "In Brooklyn Family Court on Thursday, Judge Raymi Ramseur-Usher sends the 15-year-old home to Stamford, Connecticut, with her mother, over the prosecutors’ objection. She goes out only with her mother or a guardian, attends school every day and on time, is monitored by Good Shepherd Services, and she and her family may not contact Jacky’s family. She is back in court on 11 January. Held since turning herself in on 2 December, she faces misdemeanors: attempted assault, menacing and fare evasion. City lawyers say the charges understate her part. The judge declined the city’s request for an order of protection, saying there was no past harassment. The 13-year-old did not appear; he stays in non-secure detention, charged with murder in the same court, where the maximum is 18 months.",
+      zh: "周四，布鲁克林家事法庭法官 Raymi Ramseur-Usher 在检方反对下，准许15岁的女孩由母亲接回康涅狄格州 Stamford 的家。她外出必须有母亲或监护人陪同，每天按时上学，由 Good Shepherd Services 远程监管，她与家人不得接触梁杰财的家属。她1月11日再回法庭。她自12月2日投案后被羁押，面临的三项都是轻罪：伤害未遂、恐吓、逃票。市府律师说这些罪名低估了她的作用。法官还驳回了市府为梁家申请保护令的请求，说此前没有骚扰的前科。13岁被告没有出庭，留在非封闭式拘留场所，在家事法庭面临谋杀指控，最高刑18个月。",
+    },
+    sources: [
+      {
+        name: "The Guardian",
+        url: "https://www.theguardian.com/us-news/2026/dec/17/judge-release-teen-arrested-jacky-liang",
+      },
+      {
+        name: "NBC News",
+        url: "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+      },
+      {
+        name: "每日经济新闻",
+        url: "https://nbd.com.cn/articles/2026-12-18/4681450.html",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+        date: "2026-12-17",
+        titleZh: "NBC News：15岁被告获释",
+      },
+    ],
+  },
+  {
     id: "funeral-service",
     date: "2026-12-18",
     category: "life",
     added: "2026-12-17T03:10:00-08:00",
     highlight: true,
     title: {
-      en: "Friday: the viewing, the service, and the burial on Staten Island",
-      zh: "周五出殡：公祭、追悼会，安葬斯塔滕岛",
+      en: "Hundreds line the street as Jacky is buried",
+      zh: "数百人夹道送别，梁杰财安葬斯塔滕岛",
     },
     body: {
-      en: "Jacky’s funeral is on Friday 18 December at the Wan Shou funeral home, 13th Avenue and 65th Street, Brooklyn. The public may file past from 8 to 11 a.m.; the memorial service runs from 11 to noon, with speakers from the city government, the City Council and the hometown association; the procession leaves at 12:10, and his cousin Jimmy Wu is to speak. He will be buried at Moravian Cemetery, 2205 Richmond Road, Staten Island. The funeral home is not charging the family and the cemetery is not charging for the plot.\n\nHis 75-year-old mother is not making the trip; relatives plan to tell her once the family here has finished. Mayor Mamdani, who said on 14 December that he would attend, is expected, with City Council Speaker Julie Menin and Councilmember Susan Zhuang among the officials. Jacky’s 11-year-old son arrived from China on the night of 10 December with other relatives.",
-      zh: "梁杰财的葬礼定于12月18日（周五）在布鲁克林13大道交65街的万寿殡仪馆举行。上午8时至11时开放公祭，民众可前往排队吊唁；11时至12时为追悼会，纽约市政府、市议会和同乡会代表致祭文；12时10分至12时30分出殡，表弟吴继明（Jimmy Wu）将公开发言。随后灵柩前往斯塔滕岛里士满路2205号的海滨墓园（Moravian Cemetery）安葬。殡仪馆免收梁家的服务费，墓园也免收墓穴费。\n\n他75岁的母亲不来美国，家属打算等这边办完后事再慢慢告诉她。12月14日已表示会出席的马姆达尼市长预计到场，市议长朱曼宁、市议员庄文怡（Susan Zhuang）等民代也在名单上。11岁的儿子和家属已在12月10日晚从中国抵达纽约。",
+      en: "Jacky is buried at Moravian Cemetery on Staten Island on Friday, after a public funeral at the Wan Shou funeral home on 13th Avenue that drew hundreds and camera crews from around the world. Buddhist monks lead the procession, and his 11-year-old son walks beside the coffin. Governor Kathy Hochul and Mayor Zohran Mamdani speak. His cousin Jimmy Wu, who lived with him for years, breaks down as he talks about 11- to 13-hour shifts that ended with his feet in a bucket of ice, and the Cantonese rice-roll truck they meant to open together. “Today we’re standing right here not because of hatred. Because of love,” he says. As the hearse pulls away the crowd chants “we are Jacky.” The family, NPR reports, will travel to China to tell his 75-year-old mother.",
+      zh: "12月18日，梁杰财出殡，安葬在斯塔滕岛的海滨墓园（Moravian Cemetery）。公祭在布鲁克林13大道的万寿殡仪馆举行，来了几百人，门外是各地赶来的摄像机。僧人诵经引路，他11岁的儿子走在灵柩旁。州长霍楚尔和市长马姆达尼讲话。和他同住多年的表弟吴继明说到那些11到13个小时的班，收工后只想把脚泡进一桶冰里，又说到两个人原本要一起开的肠粉车，讲到哽咽。「我们今天站在这里，不是因为恨，是因为爱，」他说。灵车开走时，人群喊起“我们都是Jacky”。据 NPR 报道，家属之后要去中国，把这件事告诉他75岁的母亲。",
     },
     sources: [
+      {
+        name: "ABC7 New York",
+        url: "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+      },
+      {
+        name: "NPR",
+        url: "https://www.npr.org/2026/12/18/nx-s1-6081493/hundreds-of-mourners-remember-jacky-liang-at-his-funeral-in-brooklyn",
+      },
       {
         name: "澎湃新闻·中国侨网",
         url: "https://www.thepaper.cn/newsDetail_forward_34717826",
@@ -30,6 +109,18 @@ export const ENTRIES: Entry[] = [
       {
         name: "CNN",
         url: "https://www.cnn.com/2026/12/11/us/jacky-liang-brooklyn-chef-remembered-hnk",
+      },
+    ],
+    media: [
+      {
+        url: "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+        date: "2026-12-18",
+        titleZh: "ABC7：梁杰财葬礼，家属与市府官员送别",
+      },
+      {
+        url: "https://www.cnn.com/2026/12/11/us/jacky-liang-brooklyn-chef-remembered-hnk",
+        date: "2026-12-11",
+        titleZh: "CNN：想接儿子来美国的厨师梁杰财",
       },
     ],
   },
@@ -68,8 +159,8 @@ export const ENTRIES: Entry[] = [
       zh: "联邦检方介入：地铁暴力案转联邦法院",
     },
     body: {
-      en: "Federal prosecutors in Manhattan will review violent crimes in the subway for possible federal charges, part of an initiative the FBI calls Operation Safe Passage, officials announced on 16 December. The U.S. Attorney for the Southern District, Jamie McDonald, NYPD Commissioner Jessica Tisch and the head of the FBI’s New York office, James Barnacle, said the focus is repeat offenders. “We are going to look at all these crimes and try to federalize them,” Barnacle said. Tisch said major crime in the transit system is up 3% this year and felony assaults 18%, and that two-thirds of the 840 people arrested for major subway crimes this year had been arrested at least three times before. “Every time a violent offender is released and goes on to commit another violent crime, the name of the defendant stays the same,” she said. “It is the name of the victim that changes.”\n\nThe same day prosecutors announced federal charges against two men with prior felony convictions: Daniel Evans, 35, accused of hitting a 29-year-old woman with a hammer inside the Rockefeller Center station on Monday evening and a 64-year-old man minutes later on West 46th Street; and Alvin Suber, 34, accused in a 4 November shooting on the Tremont Avenue platform in the Bronx. Both are charged with violence on a mass transportation system. The announcement follows Jacky’s death. Mayor Mamdani’s office declined to comment.",
-      zh: "12月16日，联邦官员宣布，曼哈顿的联邦检察官将审查纽约地铁内的暴力犯罪，视情况提起联邦指控，FBI把这项行动称为「Operation Safe Passage」（安全通行行动）。纽约南区联邦检察官麦克唐纳（Jamie McDonald）、市警局长蒂施（Jessica Tisch）、FBI纽约分局负责人巴纳克尔（James Barnacle）表示，重点是惯犯。「我们会把这类案件逐一审查，尽量转成联邦案件，」巴纳克尔说。蒂施说，今年地铁重大犯罪同比上升3%，重罪攻击上升18%；今年因地铁重大犯罪被捕的840人中，有三分之二此前至少被捕过三次。「每一次暴力嫌犯被放出来、又去犯下一起暴力犯罪，被告的名字都没变，」她说，「变的是受害者的名字。」\n\n同一天，检方宣布对两名有重罪前科的男子提起联邦指控：35岁的埃文斯（Daniel Evans）被指周一晚在洛克菲勒中心地铁站内用锤子击打一名29岁女子的头部，几分钟后又在西46街击打一名64岁男子；34岁的苏伯（Alvin Suber）被指与11月4日布朗士特雷蒙特大道站台枪击案有关。两人均被控在公共交通系统上实施暴力。这一宣布发生在梁杰财遇害之后。市长马姆达尼办公室拒绝置评。",
+      en: "Federal prosecutors in Manhattan will review violent crimes in the subway for possible federal charges, under an initiative the FBI calls Operation Safe Passage. The U.S. attorney for the Southern District, Jamie McDonald, Police Commissioner Jessica Tisch and the FBI’s New York chief, James Barnacle, announced it on 16 December and said the focus is repeat offenders. Tisch said two-thirds of the 840 people arrested for major subway crimes this year had been arrested at least three times before. The same day, prosecutors brought federal charges against two men with felony records, Daniel Evans, 35, and Alvin Suber, 34, in separate subway attacks. The announcement follows Jacky’s death.",
+      zh: "12月16日，联邦官员宣布，曼哈顿的联邦检察官将审查地铁暴力犯罪，视情况提起联邦指控，FBI称之为「安全通行行动」（Operation Safe Passage）。南区联邦检察官麦克唐纳、市警局长蒂施和FBI纽约负责人巴纳克尔说，重点是惯犯。蒂施说，今年因地铁重大犯罪被捕的840人中，三分之二此前至少被捕过三次。同一天，检方对两名有重罪前科的男子分别提起联邦指控。这一宣布发生在梁杰财遇害之后。",
     },
     sources: [
       {
@@ -87,6 +178,13 @@ export const ENTRIES: Entry[] = [
       {
         name: "Fox News",
         url: "https://www.foxnews.com/us/fbi-targets-violent-repeat-offenders-nyc-subway-system-new-federal-crackdown",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.cnn.com/2026/12/16/us/nyc-subway-attacks-federal-charges",
+        date: "2026-12-16",
+        titleZh: "CNN：纽约地铁袭击案嫌疑人被联邦起诉",
       },
     ],
   },
@@ -153,8 +251,8 @@ export const ENTRIES: Entry[] = [
       zh: "特朗普签署行政令，把本案搬上全国议程",
     },
     body: {
-      en: "President Trump signs an executive order establishing the “National Compact to Defeat Violent Crime”, and cites Jacky Liang in the speech at the FBI National Academy graduation in Quantico.\n\nThe order directs Attorney General Todd Blanche to draft model state legislation within 45 days: minimum terms of 30 years to life, or life without parole, for serious violent felonies; pretrial detention for repeat felons; gang enforcement; civil penalties against state and local officials or judges judged too lenient; and prosecuting minors who commit serious violent crimes as adults. States that join the compact get priority for federal grants, law enforcement deployments and training.\n\nIn the remarks Trump called the 13-year-old charged in the case “a sick, sick kid”, said he did not care “if he’s 12 years old or 100 years old”, and called the 18-month Family Court maximum “a disgrace”. He said he had called President Xi Jinping and that about 14 or 15 relatives were coming from China for the funeral.\n\nThe order does not change this case. The youngest defendant was 12 at the time of the attack, so New York law keeps him in Family Court, where the initial maximum is 18 months in a juvenile facility. Stateline notes the compact arrives while violent crime nationwide is falling at a record pace.",
-      zh: "12月10日，特朗普在弗吉尼亚州匡蒂科的FBI国家学院毕业典礼上签署行政令，设立「National Compact to Defeat Violent Crime」（击败暴力犯罪全国公约），讲话中引用了梁杰财案。\n\n行政令要求司法部长布兰奇（Todd Blanche）在45天内起草示范州法：严重暴力重罪最低30年至终身、或终身不得假释；多次重罪者审前羁押；清除帮派；对「过度宽纵」的州和地方官员、法官施加民事处罚；未成年人实施严重暴力犯罪按成人起诉。加入公约的州可优先获得联邦拨款、联邦警力部署与培训。\n\n讲话中，特朗普称本案13岁被告是「a sick, sick kid」（病态的孩子），说自己「不在乎他12岁还是100岁」，并称家事法院18个月的上限是「disgrace」（耻辱）。他说自己致电习近平，约十四五位家属将来美参加葬礼。\n\n这份行政令不改变本案：最年幼的被告作案时12岁，纽约州法使其只能留在家事法院审理，初步最高刑为少年机构18个月。Stateline指出，全美暴力犯罪正以创纪录的速度下降，这份公约正是在此时推出。",
+      en: "President Trump signs an executive order establishing a “National Compact to Defeat Violent Crime”, and names Jacky in the speech at the FBI National Academy graduation. The order tells the attorney general to draft model state law within 45 days: 30 years to life, or life without parole, for serious violent felonies; pretrial detention for repeat felons; civil penalties for officials and judges judged too lenient; and trying minors as adults for serious violent crime. States that join get priority for federal grants and deployments. The order cannot change this case: the youngest defendant was 12, so New York law keeps him in Family Court, where the initial maximum is 18 months.",
+      zh: "12月10日，特朗普在FBI国家学院毕业典礼上签署行政令，设立「击败暴力犯罪全国公约」，讲话中提到梁杰财。行政令要求司法部长在45天内起草示范州法：严重暴力重罪最低30年至终身、或终身不得假释；多次重罪者审前羁押；对「过度宽纵」的官员和法官施加民事处罚；未成年人犯严重暴力罪按成人起诉。加入公约的州可优先获得联邦拨款和警力部署。这份行政令不改变本案：最年幼的被告作案时12岁，纽约州法使其只能留在家事法院，初步最高刑18个月。",
     },
     sources: [
       {
@@ -172,6 +270,13 @@ export const ENTRIES: Entry[] = [
       {
         name: "New York Post",
         url: "https://nypost.com/2026/12/10/us-news/trump-rips-into-nys-juvenile-laws-after-killing-of-jacky-liang-calls-for-life-sentences/",
+      },
+    ],
+    media: [
+      {
+        url: "https://nypost.com/2026/12/10/us-news/trump-rips-into-nys-juvenile-laws-after-killing-of-jacky-liang-calls-for-life-sentences/",
+        date: "2026-12-10",
+        titleZh: "《纽约邮报》：特朗普谈梁杰财案与纽约州少年法",
       },
     ],
   },
@@ -311,8 +416,8 @@ export const ENTRIES: Entry[] = [
       zh: "停灵之处，以及家属的请求",
     },
     body: {
-      en: "Jacky is resting at the Wan Shou funeral home on 13th Avenue, in the Bay Ridge part of Brooklyn. The funeral waits until his relatives land, and no date has been announced. It will be the family’s own service, with no outside speakers, and they have asked for quiet rather than visitors. Through officials in his home town of Enping they have said it more than once: please do not come to offer condolences in person. They have also asked that his 75-year-old mother be kept from the news for as long as the people around her can manage it. CNN reported on 7 December, citing a family spokesperson, that the funeral is set for 18 December at the funeral home.",
-      zh: "梁杰财的遗体停放在布碌仑湾脊区十三大道的万寿殡仪馆。葬礼要等亲属抵美之后再办，日子还没对外说。仪式由家属自己办，不请外面的人登台，也希望安静，不被打扰。家属通过老家恩平的部门说过不止一次：请大家不要前来慰问。他们还希望暂时瞒着他75岁的母亲，能瞒多久算多久。CNN 12月7日引述家属发言人说，葬礼定在12月18日，就在万寿殡仪馆。",
+      en: "Jacky is resting at the Wan Shou funeral home on 13th Avenue in Bay Ridge, Brooklyn. The family has asked for quiet rather than visitors, and through officials in Enping they have said please do not come to offer condolences in person. They also want his 75-year-old mother kept from the news as long as possible. CNN reported on 7 December, citing a family spokesperson, that the funeral is set for 18 December.",
+      zh: "梁杰财的遗体停放在布碌仑湾脊区十三大道的万寿殡仪馆。家属希望安静，不被打扰，也通过老家恩平的部门说过：请大家不要前来慰问。他们还希望暂时瞒着他75岁的母亲。CNN 12月7日引述家属发言人说，葬礼定在12月18日。",
     },
     sources: [
       {
@@ -340,6 +445,13 @@ export const ENTRIES: Entry[] = [
         url: "https://www.sina.cn/news/detail/5373935618624426.html",
       },
     ],
+    media: [
+      {
+        url: "https://www.singtaousa.com/2026/12/09/news/usa/liang-jiecai-funeral-fundraising/",
+        date: "2026-12-09",
+        titleZh: "《星岛日报》：梁杰财葬礼与筹款",
+      },
+    ],
   },
   {
     id: "national-jacky-liang-day",
@@ -352,8 +464,8 @@ export const ENTRIES: Entry[] = [
       zh: "全美梁杰财纪念日：上百座城市同步集会",
     },
     body: {
-      en: "Saturday is National Jacky Liang Day, and by the organizers’ count more than 100 cities hold rallies, vigils and memorials. In Brooklyn the crowd fills the corner between Sunset Park and Borough Park, outside the station where Jacky was beaten, and lights candles; a few hundred walk on to City Hall in Manhattan. In Bellevue, Washington, they meet at Downtown Park, with 100 local organizations signed on, and Seattle’s Chinatown–International District holds its own gathering for elders who cannot travel. In Harlem the Rev. Al Sharpton and the National Action Network are joined by Rep. Grace Meng. About 100 physicians in white coats stand together in Princeton. “We are Jacky,” the signs say, “Stop Asian Hate,” “Nobody’s safe until everybody’s safe.” Jimmy Wu thanks the crowds and takes his image from the tables Jacky worked at: one chopstick breaks, twenty held together do not.",
-      zh: "周六是“全美梁杰财纪念日”。按主办方的统计，上百座城市举行了集会、守夜和悼念。布鲁克林这边，人群从日落公园一直填到波罗园的路口，就在梁杰财被打的那个站外，烛光点成了一排；几百人之后走到曼哈顿市政厅。华盛顿州贝尔维尤的队伍在市中心公园集合，100个本地团体报了名；西雅图华埠国际区另办一场，让走不动的长者也能来。哈林区是夏普顿牧师和全国行动网络，国会议员孟昭文也到了。普林斯顿有大约100名穿白大褂的华裔医生站在一起。标语上写着“我们都是Jacky”“停止仇恨亚裔”“没有人安全，我们就不安全”。吴继明谢过人群，拿餐馆桌上的筷子说事：一根筷子容易断，二十根绑在一起就断不了。",
+      en: "Saturday is National Jacky Liang Day: by the organizers’ count, more than 100 cities hold rallies, vigils and memorials. In Brooklyn thousands fill the corner outside the station where Jacky was beaten, and a few hundred walk on to City Hall; in Bellevue, Washington, 100 local groups turn out; Seattle holds a second gathering for elders who cannot travel; in Harlem the Rev. Al Sharpton and Rep. Grace Meng join the crowd. Jimmy Wu thanks them with the image of chopsticks: one breaks, twenty held together do not.",
+      zh: "周六是“全美梁杰财纪念日”。按主办方统计，上百座城市举行了集会、守夜和悼念。布鲁克林数千人聚在他被打的站外，几百人随后走到市政厅；华盛顿州贝尔维尤有100个本地团体参加；西雅图另办一场，方便走不动的长者；哈林区夏普顿牧师和国会议员孟昭文到场。吴继明用筷子向大家致谢：一根容易断，二十根绑在一起就断不了。",
     },
     sources: [
       {
@@ -831,6 +943,13 @@ export const ENTRIES: Entry[] = [
         url: "https://www.foxnews.com/us/judge-faces-mounting-calls-step-reportedly-comforting-teen-suspect-fatal-jacky-liang-beating",
       },
     ],
+    media: [
+      {
+        url: "https://www.foxnews.com/us/judge-faces-mounting-calls-step-reportedly-comforting-teen-suspect-fatal-jacky-liang-beating",
+        date: "2026-12-06",
+        titleZh: "Fox News：要求法官回避的呼声渐高",
+      },
+    ],
   },
   {
     id: "march",
@@ -843,8 +962,8 @@ export const ENTRIES: Entry[] = [
       zh: "数千人走过布鲁克林大桥",
     },
     body: {
-      en: "A rally at Cadman Plaza becomes a march across the Brooklyn Bridge to City Hall, with a moment of silence for Jacky. His cousin’s statement reads: “We do not want hatred. We do not want revenge. We want love. We want justice. And we want every ordinary person to have the right to return home safely.” The same day, more than 50 people hold a candlelight vigil on the steps of San Francisco City Hall, and a cousin speaks at a rally in Chicago’s Chinatown.",
-      zh: "集会从卡德曼广场开始，人们走过布鲁克林大桥前往市政厅，并为梁杰财默哀。他的表弟在声明中说：“我们不要仇恨，不要报复。我们要的是爱，是公义。我们希望每一个普通人都能平安回家。”同一天，50多人在旧金山市政厅台阶上举行烛光悼念；芝加哥华埠的集会上，梁杰财的一位表亲发言呼吁伸张正义。",
+      en: "A rally at Cadman Plaza becomes a march across the Brooklyn Bridge to City Hall, with a moment of silence for Jacky. His cousin’s statement: “We do not want hatred. We do not want revenge. We want love. We want justice. And we want every ordinary person to have the right to return home safely.” More than 50 people hold a vigil at San Francisco City Hall, and a cousin speaks at a rally in Chicago’s Chinatown.",
+      zh: "集会从卡德曼广场出发，走过布鲁克林大桥到市政厅，并为梁杰财默哀。表弟的声明说：“我们不要仇恨，不要报复。我们要的是爱，是公义。我们希望每一个普通人都能平安回家。”同一天，50多人在旧金山市政厅台阶上守夜，芝加哥华埠的集会上也有表亲发言。",
     },
     sources: [
       {
@@ -1089,8 +1208,8 @@ export const ENTRIES: Entry[] = [
       zh: "法官称“只是指控”引发争议",
     },
     body: {
-      en: "At a Youth Part appearance, Supreme Court Justice Craig Walker sends the 17-year-old to juvenile detention. He tells him the allegations are “very serious charges but again, they are just charges,” urges him to use the programs in detention, says “I have high hopes for you,” and tells him to keep “a very open mind” with the stress of the case. The remarks later draw wide public criticism. Defendants are presumed innocent.",
-      zh: "在青少年法庭（Youth Part）出庭时，州最高法院法官克雷格·沃克下令将17岁被告羁押于少年拘留所。他对被告说，这些“是非常严重的指控，但它们只是指控”，劝他利用拘留所内的课程，还说“我对你寄予厚望”，要他在压力之下“保持非常开放的心态”。这番话后来引发广泛批评。被告在定罪前应被推定无罪。",
+      en: "At a Youth Part appearance, Supreme Court Justice Craig Walker sends the 17-year-old to juvenile detention and tells him the allegations are “very serious charges but again, they are just charges.” He urges him to use the programs in detention and says, “I have high hopes for you.” The remarks later draw wide public criticism. Defendants are presumed innocent.",
+      zh: "在青少年法庭出庭时，州最高法院法官克雷格·沃克下令将17岁被告羁押于少年拘留所，并对他说，这些“是非常严重的指控，但它们只是指控”，还说自己“对他寄予厚望”。这番话后来引发广泛批评。被告在定罪前应被推定无罪。",
     },
     sources: [
       {
@@ -1100,6 +1219,13 @@ export const ENTRIES: Entry[] = [
       {
         name: "Fox News",
         url: "https://www.foxnews.com/us/judge-faces-mounting-calls-step-reportedly-comforting-teen-suspect-fatal-jacky-liang-beating",
+      },
+    ],
+    media: [
+      {
+        url: "https://nypost.com/2026/12/03/us-news/nyc-judge-reassures-teen-charged-with-attempted-murder-in-brutal-subway-beatdown/",
+        date: "2026-12-03",
+        titleZh: "《纽约邮报》：法官庭上对17岁被告说“只是指控”",
       },
     ],
   },
