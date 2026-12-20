@@ -30,7 +30,7 @@ export const VOICE_POSTS: readonly MediaRef[] = [
     url: "https://www.instagram.com/p/DgtBcHWhVE3/",
     date: "2026-12-08",
     titleZh:
-      "@yoomnguyen 拍的梁杰财这张照片真的让我心碎。它让我想起我自己的父亲——就像 Jacky 一样，每天在自家餐馆工作。他和我父亲一样，热爱当厨师。",
+      "@yoomnguyen 拍的梁杰财这张照片真的让我心碎。它让我想起我自己的父亲，和 Jacky 一样，每天在自家餐馆工作。他和我父亲一样，热爱当厨师。",
   },
   {
     url: "https://www.instagram.com/p/Dgl0sq3ESzZ/",
@@ -42,7 +42,7 @@ export const VOICE_POSTS: readonly MediaRef[] = [
     url: "https://www.instagram.com/p/Dgg8HsZq4fd/",
     date: "2026-12-03",
     titleZh:
-      "我无法停止去想梁杰财——上周他在布鲁克林下车时遭到残忍袭击。我不敢看那段视频，但那些少年踩踏他头部的截图让我无法忘记。",
+      "我无法停止去想梁杰财。上周他在布鲁克林下车时遭到残忍袭击。我不敢看那段视频，但那些少年踩踏他头部的截图让我无法忘记。",
   },
   {
     url: "https://www.instagram.com/p/DgtDMPRtXju/",
@@ -62,6 +62,6 @@ export const VOICE_POSTS: readonly MediaRef[] = [
   {
     url: "https://www.instagram.com/reel/DgkxYOvuGEZ/",
     date: "2026-12-05",
-    titleZh: "梁杰财值得更好的对待。我们必须确保这种事不再发生——对任何人都不再发生。",
+    titleZh: "梁杰财值得更好的对待。我们必须确保这种事不再发生，对任何人都不再发生。",
   },
 ];

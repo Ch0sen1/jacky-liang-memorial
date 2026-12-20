@@ -81,7 +81,7 @@ export const GATHERINGS: readonly Gathering[] = [
     region: "ny",
     url: "https://www.worldjournal.com/wj/story/121382/9931054",
     note: {
-      en: "“Speak for justice, against violence” — International Culture Exchange Center.",
+      en: "“Speak for justice, against violence,” International Culture Exchange Center.",
       zh: "国际文化交流中心主办，主题「为正义发声、反对暴力」。",
     },
   },

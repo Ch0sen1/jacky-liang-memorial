@@ -353,8 +353,8 @@ export const ENTRIES: Entry[] = [
       zh: "有人要求联邦介入，也有人提出“梁杰财法案”",
     },
     body: {
-      en: "Rep. Nicole Malliotakis writes to the U.S. Attorney for the Eastern District of New York asking the Justice Department and the FBI to open an independent review, and to see whether federal hate-crime law — or federal law on violence against people on public transit — supports charges. In Chinatown, the Greater Chinatown Community Association and local Democratic leaders propose a “Jacky’s Law”: more officers on the system, and changes to bail and juvenile justice. One Republican congresswoman, Nancy Mace, calls for the death penalty for the 17-year-old; neither New York nor federal law allows that for a minor.",
-      zh: "联邦众议员马利奥塔基斯（Nicole Malliotakis）致函纽约东区联邦检察官，要求司法部与联邦调查局展开独立调查，并研究能否依联邦仇恨犯罪法，或依联邦关于公共交通上针对个人暴力的法律提出指控。在华埠，大华埠民权联盟与当地民主党领袖提出“梁杰财法案”：增派警力，并改革保释与青少年司法制度。共和党众议员南希·梅斯则主张对17岁被告判处死刑——纽约州和联邦法律都不允许对未成年人判处死刑。",
+      en: "Rep. Nicole Malliotakis writes to the U.S. Attorney for the Eastern District of New York asking the Justice Department and the FBI to open an independent review, and to see whether federal hate-crime law, or federal law on violence against people on public transit, supports charges. In Chinatown, the Greater Chinatown Community Association and local Democratic leaders propose a “Jacky’s Law”: more officers on the system, and changes to bail and juvenile justice. One Republican congresswoman, Nancy Mace, calls for the death penalty for the 17-year-old; neither New York nor federal law allows that for a minor.",
+      zh: "联邦众议员马利奥塔基斯（Nicole Malliotakis）致函纽约东区联邦检察官，要求司法部与联邦调查局展开独立调查，并研究能否依联邦仇恨犯罪法，或依联邦关于公共交通上针对个人暴力的法律提出指控。在华埠，大华埠民权联盟与当地民主党领袖提出“梁杰财法案”：增派警力，并改革保释与青少年司法制度。共和党众议员南希·梅斯则主张对17岁被告判处死刑，但纽约州和联邦法律都不允许对未成年人判死刑。",
     },
     sources: [
       {
@@ -382,7 +382,7 @@ export const ENTRIES: Entry[] = [
     },
     body: {
       en: "Law-enforcement sources told the New York Post on 9 December that the 17-year-old charged with Jacky’s murder had already amassed a record of more than half a dozen violent crimes before this attack; HK01, citing US reports, describes them as assault, robbery and illegal gun possession. Because he was a minor at the time, those cases went through Family Court and the files are sealed, so the details cannot be checked against court documents. ABC7 reported the same day that all three defendants had prior arrests. None of this is a finding in this case: he is charged, not convicted, and the presumption of innocence still applies.",
-      zh: "12月9日，《纽约邮报》引述执法部门消息人士称，被控谋杀梁杰财的17岁被告在此案之前，已有六起以上暴力犯罪的记录；香港01引述美国媒体报道，这些案件涉及伤害、抢劫和非法持枪。由于他当时尚未成年，案件都走家事法院程序，档案已经封存，细节无法与法院文件核对。ABC7同日报道说，三名被告此前都曾被逮捕。需要说清楚：这些都不是本案的认定——他目前是被起诉，并未定罪，仍然适用无罪推定。",
+      zh: "12月9日，《纽约邮报》引述执法部门消息人士称，被控谋杀梁杰财的17岁被告在此案之前，已有六起以上暴力犯罪的记录；香港01引述美国媒体报道，这些案件涉及伤害、抢劫和非法持枪。由于他当时尚未成年，案件都走家事法院程序，档案已经封存，细节无法与法院文件核对。ABC7同日报道说，三名被告此前都曾被逮捕。需要说清楚：这些都不是本案的认定。他目前只是被起诉，并未定罪，仍适用无罪推定。",
     },
     sources: [
       {
@@ -655,11 +655,11 @@ export const ENTRIES: Entry[] = [
     category: "community",
     added: "2026-12-10T02:10:00-08:00",
     title: {
-      en: "The family fundraiser passes $11 million — the biggest on GoFundMe this year",
+      en: "The family fundraiser passes $11 million, the largest on GoFundMe this year",
       zh: "家属筹款突破1100万美元，成为GoFundMe今年最大的一笔",
     },
     body: {
-      en: "The GoFundMe started by Jacky’s cousin, Jiming Wu, stands at $11,129,620 on the morning of 10 December, from more than 130,000 donations, against a goal raised to $12.1 million. Reporters call it the largest campaign on GoFundMe this year. The money is for his wife, his 11-year-old son and his 75-year-old mother — medical, travel and funeral costs, and living expenses. The total changes hourly; the fundraiser page has the current amount.",
+      en: "The GoFundMe started by Jacky’s cousin, Jiming Wu, stands at $11,129,620 on the morning of 10 December, from more than 130,000 donations, against a goal raised to $12.1 million. Reporters call it the largest campaign on GoFundMe this year. The money is for his wife, his 11-year-old son and his 75-year-old mother: medical, travel and funeral costs, and living expenses. The total changes hourly; the fundraiser page has the current amount.",
       zh: "梁杰财的表弟吴集明发起的GoFundMe，12月10日上午显示为11,129,620美元，捐款超过13万笔，目标已上调至1210万美元；有记者称它已是GoFundMe今年规模最大的一笔筹款。善款用于他的妻子、11岁儿子和75岁母亲，支付医疗、旅行、葬礼和生活费用。金额每小时都在变，请以筹款页面为准。",
     },
     sources: [
@@ -883,8 +883,8 @@ export const ENTRIES: Entry[] = [
       zh: "家属签证获批",
     },
     body: {
-      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed. The next day the family, through its attorney, says: “We are grateful to the mayor and president and thank them for allowing Jacky’s family to be together.” Twelve relatives have been cleared to travel — from China, Taiwan and Venezuela, according to the President — and Taiwan’s foreign ministry says it helped its citizens with the paperwork. On 9 December his cousin said the visas were largely arranged and the family was waiting on passports. His 75-year-old mother, who has trouble walking and has no smartphone, had still not been told he was dead.",
-      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。次日，家属通过律师表示：“我们感谢市长和总统，让杰财的家人能够团聚。”已有12名亲属获准来美——据总统说，他们来自中国、台湾和委内瑞拉——台湾外交部表示已协助在台亲属办理相关手续。12月9日，他的表弟说签证已基本办妥，正在等护照。他75岁的母亲腿脚不好、家里没有智能手机，家人至今没有把死讯告诉她。",
+      en: "Mayor Zohran Mamdani says he asked President Trump by phone to grant visas so Jacky’s relatives in China, including his son and mother, can come to New York, and that the President agreed. The next day the family, through its attorney, says: “We are grateful to the mayor and president and thank them for allowing Jacky’s family to be together.” Twelve relatives have been cleared to travel, from China, Taiwan and Venezuela, according to the President, and Taiwan’s foreign ministry says it helped its citizens with the paperwork. On 9 December his cousin said the visas were largely arranged and the family was waiting on passports. His 75-year-old mother, who has trouble walking and has no smartphone, had still not been told he was dead.",
+      zh: "纽约市长佐兰·曼达尼表示，他致电特朗普总统，请求为梁杰财在中国的亲人（包括他的儿子和母亲）发放签证，让他们前来纽约，总统已经同意。次日，家属通过律师表示：“我们感谢市长和总统，让杰财的家人能够团聚。”已有12名亲属获准来美（据总统说，他们来自中国、台湾和委内瑞拉），台湾外交部表示已协助在台亲属办理相关手续。12月9日，他的表弟说签证已基本办妥，正在等护照。他75岁的母亲腿脚不好、家里没有智能手机，家人至今没有把死讯告诉她。",
     },
     sources: [
       {
@@ -1117,8 +1117,8 @@ export const ENTRIES: Entry[] = [
       zh: "那张没坐上的机票",
     },
     body: {
-      en: "Jacky was due to fly to China on 3 December, eight days after the attack, to see his mother, his wife and his 11-year-old son for a month or two. He bought the ticket in September and came into the restaurant on a day off to tell a colleague about it. He was going back to take his mother for leg massages — “If there is a person who loves you in the world, it must be her,” he wrote in March under a photograph of himself rubbing her legs. The flight left without him: he died on 4 December, a day after he was due to go.",
-      zh: "杰财原定12月3日飞回中国，去看母亲、妻子和11岁的儿子，打算待一两个月。机票是9月买的，他休息日特意回餐馆，把这件事告诉同事。他回去是想带母亲去做腿部按摩——今年3月，他在一张给母亲揉腿的照片下写道：“如果世上有一个人爱你，那一定是她。”那趟航班没有等到他：12月4日，他去世了，比原定的出发日晚了一天。",
+      en: "Jacky was due to fly to China on 3 December, eight days after the attack, to see his mother, his wife and his 11-year-old son for a month or two. He bought the ticket in September and came into the restaurant on a day off to tell a colleague about it. He was going back to take his mother for leg massages. “If there is a person who loves you in the world, it must be her,” he wrote in March under a photograph of himself rubbing her legs. The flight left without him: he died on 4 December, a day after he was due to go.",
+      zh: "杰财原定12月3日飞回中国，去看母亲、妻子和11岁的儿子，打算待一两个月。机票是9月买的，他休息日特意回餐馆，把这件事告诉同事。他回去是想带母亲去做腿部按摩。今年3月，他在一张给母亲揉腿的照片下写道：“如果世上有一个人爱你，那一定是她。”那趟航班没有等到他：12月4日，他去世了，比原定的出发日晚了一天。",
     },
     sources: [
       {

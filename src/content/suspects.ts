@@ -57,8 +57,8 @@ export const SUSPECTS: readonly Suspect[] = [
       {
         label: { en: "In court", zh: "庭上" },
         text: {
-          en: "Sent to juvenile detention in the Youth Part. Justice Craig Walker told him the charges were “just charges” and that he had “high hopes” for him — remarks that set off the calls for a different judge.",
-          zh: "在青少年法庭（Youth Part）被下令羁押于少年拘留所。法官克雷格·沃克对他说这些「只是指控」，还说「我对你寄予厚望」——这番话引发了更换法官的呼声。",
+          en: "Sent to juvenile detention in the Youth Part. Justice Craig Walker told him the charges were “just charges” and that he had “high hopes” for him. Those remarks set off calls for a different judge.",
+          zh: "在青少年法庭（Youth Part）被下令羁押于少年拘留所。法官克雷格·沃克对他说这些「只是指控」，还说「我对你寄予厚望」。这番话引发了更换法官的呼声。",
         },
       },
     ],

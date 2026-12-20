@@ -339,8 +339,8 @@ export const strings = {
     zh: "指出错误",
   },
   ct_w1_p: {
-    en: "A wrong date, a misspelled name, a dead link, a claim we cannot support — open an issue and say where you read it. A free GitHub account is all it takes.",
-    zh: "日期写错、名字拼错、链接失效、某个说法找不到依据——请提交一个 issue，并写明你是在哪里看到的。只需要一个免费的 GitHub 账号。",
+    en: "A wrong date, a misspelled name, a dead link, a claim we cannot support: open an issue and say where you read it. A free GitHub account is all it takes.",
+    zh: "日期写错、名字拼错、链接失效、某个说法找不到依据：请提交一个 issue，并写明你是在哪里看到的。只需要一个免费的 GitHub 账号。",
   },
   ct_w2_h: {
     en: "Send the fix yourself",
@@ -395,8 +395,8 @@ export const strings = {
     zh: "为什么这一页小而谨慎",
   },
   ct_mem_p: {
-    en: "Jacky came to New York in 2022 to cook for other people's families and send money home to his own. He was 42, a husband and a father, and he died nine days after a beating on a subway platform. This page exists so his name is more than a headline — and so that the record stays accurate while the case is still moving.",
-    zh: "杰财在2022年来到纽约，为别人的家庭做饭，把钱寄回自己的家。他42岁，是丈夫，也是父亲。在地铁站台上遭殴打九天后，他离开了。这个页面存在的意义，是让他的名字不只停留在新闻标题上——也让案件仍在推进之时，关于发生了什么的记录始终准确。",
+    en: "Jacky came to New York in 2022 to cook for other people's families and send money home to his own. He was 42, a husband and a father, and he died nine days after a beating on a subway platform. This page is here so his name is more than a headline, and so the record stays accurate while the case is still moving.",
+    zh: "杰财在2022年来到纽约，为别人的家庭做饭，把钱寄回自己的家。他42岁，是丈夫，也是父亲。在地铁站台上遭殴打九天后，他离开了。这个页面存在的意义，是让他的名字不只停留在新闻标题上，也让案件仍在推进之时，关于发生了什么的记录始终准确。",
   },
   ct_thanks: {
     en: "Thank you. Every correction makes this a little more true.",
@@ -451,12 +451,12 @@ export const strings = {
     zh: "被控二级谋杀、过失杀人、谋杀未遂和袭击罪。二级谋杀罪最高可判25年至终身监禁。",
   },
   c1_next: {
-    en: "Next: Dec 14 · arraignment and hearing on keeping the case in adult court",
-    zh: "下次开庭：12月14日 · 提审，并聆讯是否留在成人法院审理",
+    en: "Next: 8 February 2027 · pre-trial, Brooklyn Supreme Court",
+    zh: "下次开庭：2027年2月8日 · 案件预审庭，布鲁克林最高法院",
   },
   c1_more: {
-    en: "Arrested December 1 and first charged with attempted murder. The next day, Youth Part Justice Craig Walker sent him to juvenile detention and said the allegations were “very serious charges but again, they are just charges.” A public Change.org petition later asked court leaders to assign a different judge; it is not from the family. On December 7 a grand jury upgraded the case to second-degree murder and related counts, and he was arraigned the same day. The December 14 hearing, under Raise the Age, decides whether the case stays in adult court. Prosecutors say they will argue to keep it there; in adult court, a second-degree murder conviction can carry life. He is the only one of the three charged in adult court.",
-    zh: "12月1日被捕，最初被控谋杀未遂。次日，青少年庭法官克雷格·沃克将其羁押于少年拘留所，并称这些“是非常严重的指控，但它们只是指控”。随后一份公众发起的Change.org请愿书要求法院改派法官，并非由家属发起。12月7日，大陪审团将罪名升级为二级谋杀及相关罪名，他当天完成过堂。12月14日的聆讯将根据《提高刑责年龄法》决定案件是否留在成人法院；检方表示将争取留在成人法院，一旦二级谋杀罪成，可判终身监禁。三人之中，只有他在成人法院受审。",
+    en: "Arrested December 1 and first charged with attempted murder. The next day, Youth Part Justice Craig Walker sent him to juvenile detention and said the allegations were “very serious charges but again, they are just charges.” A public Change.org petition later asked court leaders to assign a different judge; it is not from the family. On December 7 a grand jury indicted him on second-degree murder and related counts, and he was arraigned the same day. On December 14 Justice Walker ruled that the case stays in adult court. He is held without bail and is due back on February 8. He is the only one of the three charged in adult court.",
+    zh: "12月1日被捕，最初被控谋杀未遂。次日，青少年庭法官克雷格·沃克将其羁押于少年拘留所，并称这些“是非常严重的指控，但它们只是指控”。随后一份公众发起的Change.org请愿书要求法院改派法官，并非由家属发起。12月7日，大陪审团将罪名升级为二级谋杀及相关罪名，他当天完成过堂。12月14日，法官沃克裁定案件留在成人法院审理，他不得保释，2月8日再出庭。三人之中，只有他在成人法院受审。",
   },
   c2_who: {
     en: "13-year-old boy · 12 at the time",
@@ -471,12 +471,12 @@ export const strings = {
     zh: "面临以二级谋杀为首的指控，已否认指控。法官未将他转至封闭式羁押，他继续由儿童服务局（ACS）非封闭式看管。首次安置上限约为18个月，但ACS可逐年申请，直至其年满21岁。一名检察官在庭上称，他另有两宗未结案件。",
   },
   c2_next: {
-    en: "Next: Dec 10 · Family Court",
-    zh: "下次开庭：12月10日 · 家事法庭",
+    en: "Next date not public; he was not in court on 11 or 17 December",
+    zh: "下次开庭日期未公布；12月11日、17日两次开庭他均未到场",
   },
   c2_more: {
-    en: "Family Court is confidential under New York law, so filings and testimony are not public the way adult-court records are. He was 12 on the night of the attack and turned 13 on December 3. On December 7 he entered a denial through his lawyer. The city asked for a locked facility; the judge said no, and he remained in non-secure ACS custody. At the same hearing, prosecutor Meghan Poole said he had two other open cases: an attack on a homeless man on the Coney Island boardwalk that allegedly left the victim with a brain bleed, and a punch that allegedly broke a female classmate’s nose. His lawyer, Adam Starritt of the Legal Aid Society, argued that a secure facility would be unsafe for a boy his age. He denies the petition; the charges in the other cases are allegations too, and nothing has been proven. He is due back December 10.",
-    zh: "根据纽约州法律，家事法庭程序保密，案卷和证词不会像成人法院那样公开。他案发当晚12岁，12月3日满13岁。12月7日，他通过律师否认指控。市府要求转至封闭式羁押，法官未予准许，他继续由ACS非封闭式看管。同一次开庭中，检察官梅根·波尔（Meghan Poole）称他另有两宗未结案件：一宗涉嫌在康尼岛木板路袭击一名无家可归的男子，致对方脑出血；另一宗涉嫌拳打一名女同学，致其鼻梁骨折。其律师、法律援助协会的亚当·斯塔里特（Adam Starritt）主张，把这么小的孩子转入封闭式设施并不安全。他否认本案呈请；另两案同样只是指控，均未获证实。定于12月10日再出庭。",
+    en: "Family Court is confidential under New York law, so filings and testimony are not public the way adult-court records are. He was 12 on the night of the attack and turned 13 on December 3. On December 7 he entered a denial through his lawyer. The city asked for a locked facility; the judge said no, and he remained in non-secure ACS custody. At the same hearing, prosecutor Meghan Poole said he had two other open cases: an attack on a homeless man on the Coney Island boardwalk that allegedly left the victim with a brain bleed, and a punch that allegedly broke a female classmate’s nose. His lawyer, Adam Starritt of the Legal Aid Society, argued that a secure facility would be unsafe for a boy his age. He denies the petition; the charges in the other cases are allegations too, and nothing has been proven. He was not brought to the 11 or 17 December hearings.",
+    zh: "根据纽约州法律，家事法庭程序保密，案卷和证词不会像成人法院那样公开。他案发当晚12岁，12月3日满13岁。12月7日，他通过律师否认指控。市府要求转至封闭式羁押，法官未予准许，他继续由ACS非封闭式看管。同一次开庭中，检察官梅根·波尔（Meghan Poole）称他另有两宗未结案件：一宗涉嫌在康尼岛木板路袭击一名无家可归的男子，致对方脑出血；另一宗涉嫌拳打一名女同学，致其鼻梁骨折。其律师、法律援助协会的亚当·斯塔里特（Adam Starritt）主张，把这么小的孩子转入封闭式设施并不安全。他否认本案呈请；另两案同样只是指控，均未获证实。12月11日和17日两次开庭，他都没有到场。",
   },
   c3_who: {
     en: "15-year-old girl",
@@ -487,16 +487,16 @@ export const strings = {
     zh: "家事法庭",
   },
   c3_text: {
-    en: "Charges were reduced to attempted assault, theft of services and menacing. Police say she took part in the confrontation on the train but not the beating on the platform. The judge denied her lawyer’s request to release her to her mother; she remains in custody.",
-    zh: "指控已降为企图袭击、逃票（盗用服务）和恐吓。警方称她参与了列车上的冲突，但没有参与站台上的殴打。法官驳回律师要求将她交由母亲看管的申请，她目前仍被羁押。",
+    en: "Charges were reduced to attempted assault, theft of services and menacing. Police say she took part in the confrontation on the train but not the beating on the platform. On 17 December a judge released her to her mother, with conditions.",
+    zh: "指控已降为企图袭击、逃票（盗用服务）和恐吓。警方称她参与了列车上的冲突，但没有参与站台上的殴打。12月17日，法官准许她由母亲接回，附带条件。",
   },
   c3_next: {
-    en: "Next: Dec 10 · Family Court",
-    zh: "下次开庭：12月10日 · 家事法庭",
+    en: "Next: 11 January · Family Court",
+    zh: "下次开庭：1月11日 · 家事法庭",
   },
   c3_more: {
-    en: "She surrendered on December 2 and was first charged with attempted murder, gang assault and assault. Those charges were later reduced. Police say she was involved on the train, not in the beating on the platform. She has not been charged with murder. Prosecutors said she lives in Stamford, Connecticut, is the 17-year-old’s girlfriend, and had been reported missing ten times in the previous six months; the judge cited that record when she denied release to her mother. Family Court is confidential. December 10 is a fact-finding hearing, where a judge — not a jury — decides whether the charges are proven; they can be dismissed.",
-    zh: "她于12月2日向警方自首，最初被控谋杀未遂、结伙袭击和袭击罪，随后降级。警方称她参与了列车上的冲突，但没有参与站台上的殴打。她未被控谋杀。检方称她住在康涅狄格州斯坦福，是17岁被告的女友，过去半年内十次被报失踪；法官据此驳回交由母亲看管的申请。家事法庭程序保密。12月10日的事实认定聆讯由法官（而非陪审团）裁定指控是否成立，若不成立可予撤销。",
+    en: "She surrendered on December 2 and was first charged with attempted murder, gang assault and assault. Those charges were later reduced. Police say she was involved on the train, not in the beating on the platform. She has not been charged with murder. Prosecutors said she lives in Stamford, Connecticut, is the 17-year-old’s girlfriend, and had been reported missing ten times in the previous six months; the judge cited that record when she turned down release to her mother earlier. Family Court is confidential; at a fact-finding hearing a judge, not a jury, decides whether the charges are proven, and they can be dismissed. On 17 December the judge released her to her mother over the prosecutors’ objection. She goes out only with her mother or a guardian, attends school daily, is monitored by Good Shepherd Services, and she and her family may not contact Jacky’s family. The judge declined the city’s request for an order of protection.",
+    zh: "她于12月2日向警方自首，最初被控谋杀未遂、结伙袭击和袭击罪，随后降级。警方称她参与了列车上的冲突，但没有参与站台上的殴打。她未被控谋杀。检方称她住在康涅狄格州斯坦福，是17岁被告的女友，过去半年内十次被报失踪；法官早前驳回交由母亲看管的申请时引用过这一记录。家事法庭程序保密；事实认定聆讯由法官（而非陪审团）裁定指控是否成立，若不成立可予撤销。12月17日，法官不顾检方反对准许她由母亲接回。她外出须有母亲或监护人陪同，每天按时上学，由 Good Shepherd Services 远程监管，她与家人不得接触梁杰财的家属。法官还驳回了市府为梁家申请保护令的请求。",
   },
   law_eyebrow: {
     en: "The family’s lawyers",
@@ -627,7 +627,7 @@ export const strings = {
     zh: "查找你所在城市的活动 · 已列 {n} 个城市",
   },
   gat_small: {
-    en: "Each city links to its organizer’s page, or to the UCA directory where late details appear. Times can change — check before you travel. UCA: info@ucausa.org, 304-362-9935.",
+    en: "Each city links to its organizer’s page, or to the UCA directory where late details appear. Times can change, so check before you travel. UCA: info@ucausa.org, 304-362-9935.",
     zh: "每个城市都链接到主办方页面，或链接到 UCA 汇总页（最新详情在那里公布）。时间可能变动，出发前请再确认。UCA 联络：info@ucausa.org，304-362-9935。",
   },
   ft_memory: {
@@ -659,8 +659,8 @@ export const strings = {
     zh: "杰财，安息。",
   },
   ft_updated: {
-    en: "Last updated December 10, 2026",
-    zh: "最后更新：2026年12月10日",
+    en: "Last updated December 20, 2026",
+    zh: "最后更新：2026年12月20日",
   },
   fl_laid: {
     en: "You laid a flower today",
