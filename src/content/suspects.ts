@@ -25,20 +25,27 @@ export const SUSPECTS: readonly Suspect[] = [
     id: "s17",
     age: "17",
     status: {
-      en: "Charged as an adult",
-      zh: "按成人程序受审",
+      en: "Charged as an adult; held without bail, next in court 8 February 2027",
+      zh: "按成人程序受审，不得保释，2027年2月8日再出庭",
     },
     facts: [
       {
         label: { en: "Charges", zh: "罪名" },
         text: {
-          en: "Second-degree murder and related counts; a grand jury indicted him and he pleaded not guilty.",
-          zh: "二级谋杀及相关罪名；大陪审团已正式起诉，他在庭上不认罪。",
+          en: "Two counts of second-degree murder, first-degree manslaughter, attempted murder and assault. A grand jury indicted him and he pleaded not guilty on 14 December.",
+          zh: "两项二级谋杀、一级过失杀人、谋杀未遂及多项伤害罪。大陪审团已正式起诉，他12月14日作无罪答辩。",
         },
       },
       {
         label: { en: "If convicted", zh: "若罪名成立" },
         text: { en: "25 years to life.", zh: "25年至终身监禁。" },
+      },
+      {
+        label: { en: "Kept in adult court", zh: "留在成人法院" },
+        text: {
+          en: "On 14 December Justice Craig Walker turned down the request to send the case to Family Court. Prosecutors say Gaddist, the oldest and the largest of the three, was the first to chase Jacky off the train and the first to hit him on the platform.",
+          zh: "12月14日，法官克雷格·沃克驳回把案件移交家事法庭的申请。检方称，三人中年纪最大、个子最大的加迪斯特最先追下地铁，也是最先在站台上动手的人。",
+        },
       },
       {
         label: { en: "Prior record", zh: "此前记录" },
@@ -57,6 +64,14 @@ export const SUSPECTS: readonly Suspect[] = [
     ],
     sources: [
       {
+        name: "Brooklyn DA",
+        url: "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+      },
+      {
+        name: "CNN",
+        url: "https://www.cnn.com/2026/12/14/us/jacky-liang-case-whats-next",
+      },
+      {
         name: "New York Post",
         url: "https://nypost.com/2026/12/09/us-news/inside-the-violent-past-of-nyc-teen-accused-in-jacky-liangs-murder/",
       },
@@ -70,15 +85,15 @@ export const SUSPECTS: readonly Suspect[] = [
     id: "s13",
     age: "13",
     status: {
-      en: "12 at the time of the attack; turned 13 on 3 December",
-      zh: "案发时12岁，12月3日刚满13岁",
+      en: "12 at the time of the attack; turned 13 on 3 December; case in Family Court, not brought to the 11 or 17 December hearings",
+      zh: "案发时12岁，12月3日刚满13岁；案件在家事法院，12月11日和17日两次开庭他都没有出庭",
     },
     facts: [
       {
         label: { en: "Charges", zh: "罪名" },
         text: {
           en: "Second-degree murder and manslaughter in Family Court; he entered a denial through his lawyer. He also has two other open cases.",
-          zh: "家庭法院的二级谋杀与非预谋杀人指控，由律师代为否认。他另有两宗未结案件。",
+          zh: "家事法院的二级谋杀与非预谋杀人指控，由律师代为否认。他另有两宗未结案件。",
         },
       },
       {
@@ -125,15 +140,15 @@ export const SUSPECTS: readonly Suspect[] = [
     id: "s15",
     age: "15",
     status: {
-      en: "The 17-year-old’s girlfriend; lives in Connecticut",
-      zh: "17岁被告的女友，住在康涅狄格州",
+      en: "Released to her mother on 17 December; next in court 11 January",
+      zh: "12月17日由母亲接回，1月11日再出庭",
     },
     facts: [
       {
         label: { en: "Charges", zh: "罪名" },
         text: {
-          en: "Reduced to attempted assault, theft of services and menacing. Police say she took part in the confrontation on the train, not the beating on the platform.",
-          zh: "指控被减轻为企图攻击、盗窃服务和威胁。警方称她参与了车厢内的冲突，但没有参与站台上的殴打。",
+          en: "Misdemeanors: attempted assault, menacing and theft of services. She is accused of taking part in the confrontation on the train, not the beating on the platform. City lawyers say the charges understate her part.",
+          zh: "三项都是轻罪：伤害未遂、恐吓、逃票。她被指参与了车厢内的冲突，没有参与站台上的殴打。市府律师说这些罪名低估了她的作用。",
         },
       },
       {
@@ -151,10 +166,10 @@ export const SUSPECTS: readonly Suspect[] = [
         },
       },
       {
-        label: { en: "Release refused", zh: "不予释放" },
+        label: { en: "Released 17 December", zh: "12月17日获释" },
         text: {
-          en: "The judge would not release her to her mother, who had promised to bring her to court and told reporters her daughter acted in self-defence.",
-          zh: "法官拒绝让她回到母亲身边——她母亲承诺会确保女儿按时出庭，并向媒体称女儿是自卫。",
+          en: "A Family Court judge released her to her mother over the prosecutors’ objection. She goes out only with her mother or a guardian, attends school daily and on time, is monitored by Good Shepherd Services, and she and her family may not contact Jacky’s family. The judge declined the city’s request for an order of protection, saying there was no past harassment of the family.",
+          zh: "家事法庭法官不顾检方反对准许她由母亲接回。外出必须有母亲或监护人陪同，每天按时上学，由 Good Shepherd Services 远程监管，她与家人不得接触梁杰财的家属。法官还驳回了市府为梁家申请保护令的请求，说此前没有骚扰的前科。",
         },
       },
       {
@@ -166,6 +181,14 @@ export const SUSPECTS: readonly Suspect[] = [
       },
     ],
     sources: [
+      {
+        name: "The Guardian",
+        url: "https://www.theguardian.com/us-news/2026/dec/17/judge-release-teen-arrested-jacky-liang",
+      },
+      {
+        name: "NBC News",
+        url: "https://www.nbcnews.com/news/us-news/15-year-old-suspect-jacky-liangs-fatal-beating-released-rcna615170",
+      },
       {
         name: "上观新闻",
         url: "https://www.jfdaily.com/sgh/detail?id=4109185",
