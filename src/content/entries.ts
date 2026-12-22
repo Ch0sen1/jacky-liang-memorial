@@ -5,6 +5,62 @@ import type { Entry } from "./types";
 /** Timeline entries. Order does not matter; the page sorts newest first. */
 export const ENTRIES: Entry[] = [
   {
+    id: "queens-vigil",
+    date: "2026-12-20",
+    category: "community",
+    added: "2026-12-22T04:20:00-08:00",
+    highlight: true,
+    title: {
+      en: "Queens holds a vigil, and a warning against blame",
+      zh: "皇后区守夜，刘醇逸：不要把责任推给整个族群",
+    },
+    body: {
+      en: "Two days after the funeral, Queens Borough President Donovan Richards and state Senator John Liu hold a vigil on the steps of Queens Borough Hall in Kew Gardens. Liu says some people are using the grief to scapegoat whole communities, and that the vigil is meant to say no to that. “We are outraged at the violence, but that is not a reason to blame an entire community,” he says. He says the crowd wants protection, safety and justice for Jacky and his family, and for the other people hurt or killed this year. Carolyn Dixon, who lost a child of her own, tells NBC New York she came to show love and support. Prosecutors have said there is not enough evidence to charge the three teenagers with a hate crime.",
+      zh: "葬礼两天后的12月20日下午，皇后区区长多诺万·理查兹与州参议员刘醇逸在邱园（Kew Gardens）的皇后区区政厅台阶上举行守夜。刘醇逸说，有人正借这份悲痛去污名化整个族群，这场守夜就是要对此说不。「我们对暴力感到愤怒，但这不是责怪整个族群的理由，」他说。他说，大家要的是保护、是安全，是为梁杰财和他的家人，也为今年其他受伤或丧命的人讨回公道。自己也曾失去孩子的卡罗琳·迪克森对 NBC New York 说，她来是为了表达爱与支持。检方此前表示，现有证据不足以对三名青少年提出仇恨犯罪指控。",
+    },
+    sources: [
+      {
+        name: "NBC New York",
+        url: "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586400/",
+      },
+      {
+        name: "amNY",
+        url: "https://www.amny.com/new-york/queens/queens-vigil-for-unity-jacky-liang-murder/",
+      },
+      {
+        name: "CBS New York",
+        url: "https://www.cbsnews.com/newyork/news/vigil-honors-jacky-liang-killed-in-subway-attack-calls-safer-streets/",
+      },
+    ],
+    media: [
+      {
+        url: "https://www.nbcnewyork.com/news/local/jacky-liang-remembered-at-queens-vigil-nearly-a-month-after-deadly-subway-attack/6586400/",
+        date: "2026-12-20",
+        titleZh: "NBC New York：皇后区为梁杰财守夜",
+      },
+    ],
+  },
+  {
+    id: "jacky-liang-public-safety-bill",
+    date: "2026-12-21",
+    category: "officials",
+    added: "2026-12-22T04:05:00-08:00",
+    title: {
+      en: "An assemblyman asks the White House, the governor and the mayor to back a transit bill named for Jacky",
+      zh: "州众议员郑永佳致信总统、州长、市长，力推「梁杰财公共安全法案」",
+    },
+    body: {
+      en: "Brooklyn Assemblyman Lester Chang writes on 17 December to President Trump, Governor Hochul and Mayor Mamdani, thanking them for what they have done for Jacky’s family: National Guard members at more stations, $350 million for new fare gates, more officers in the subway. He tells them these are important steps but that more is needed, and asks all three to support his bill, A11222 in the Assembly and S9938 in the Senate. The bill would give district attorneys stronger tools and raise penalties for crimes on public transit. His amendment would make a person of any age answer for a violent crime on the subway, and the bill is to be named the Jie Cai “Jacky” Liang Public Safety Bill. He asks Hochul to press the Legislature to pass it early next year. “We have a duty to him, and to every New Yorker riding home on the subway tonight, to make sure this city is safe,” he writes.",
+      zh: "布鲁克林州众议员郑永佳（Lester Chang）于12月17日分别致信特朗普总统、州长霍楚尔和市长马姆达尼，感谢他们为梁杰财家人所做的一切：把国民警卫队扩展到更多车站，投入3.5亿美元安装新式闸机，以及增派警员进地铁。他说这些都是重要措施，但「我们必须做得更多」，并请三人都来支持他的法案：州众议会第A11222号、州参议会第S9938号。法案将赋予地区检察官更有力的执法工具，加重对公共交通上犯罪的刑罚；他的修正案让任何人无论年龄，在地铁上犯下暴力罪行都须承担责任。法案将以梁杰财的名字命名，叫「Jie Cai “Jacky” Liang Public Safety Bill」（梁杰财公共安全法案）。他请霍楚尔敦促州议会明年初通过。信中写道：「我们有责任为他，也为今晚每一位搭乘地铁回家的纽约人，确保这座城市是安全的。」",
+    },
+    sources: [
+      {
+        name: "侨报网",
+        url: "https://www.qiaobaous.com/article/220307.html",
+      },
+    ],
+  },
+  {
     id: "we-are-jacky-org",
     date: "2026-12-18",
     category: "community",

@@ -119,16 +119,16 @@ export const strings = {
     zh: "场已举行的悼念与集会，截至12月8日",
   },
   stat3_v: {
-    en: "$11M+",
-    zh: "1100万+",
+    en: "$12.9M+",
+    zh: "1290万+",
   },
   stat3_l: {
-    en: "Raised for his family, as of Dec 10",
-    zh: "美元善款，截至12月10日",
+    en: "Raised for his family, as of Dec 22",
+    zh: "美元善款，截至12月22日",
   },
   stat4_v: {
-    en: "130K+",
-    zh: "13万+",
+    en: "165K+",
+    zh: "16.5万+",
   },
   stat4_l: {
     en: "Donations from strangers and friends",
@@ -659,8 +659,8 @@ export const strings = {
     zh: "杰财，安息。",
   },
   ft_updated: {
-    en: "Last updated December 20, 2026",
-    zh: "最后更新：2026年12月20日",
+    en: "Last updated December 22, 2026",
+    zh: "最后更新：2026年12月22日",
   },
   fl_laid: {
     en: "You laid a flower today",
